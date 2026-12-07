@@ -38,8 +38,8 @@ def main():
                "SELECT tipo, MAX(quando) AS ultima, SUM(registos) AS registos FROM recolhas GROUP BY tipo")],
            "destinos": []}
     for d in con.execute("SELECT * FROM destinos ORDER BY cidade"):
-        voos = con.execute("""SELECT mes, noites, preco_eur, companhia FROM voos_mes
-                              WHERE destino=? AND visto_em>=? AND mes>=?""", (d["codigo"], desde, hoje_mes)).fetchall()
+        voos = con.execute("""SELECT mes, noites, preco_eur, companhia, semana FROM voos_mes
+                              WHERE destino=? AND semana>=strftime('%Y-%W', ?) AND mes>=?""", (d["codigo"], desde, hoje_mes)).fetchall()
         casas = con.execute("""SELECT mes, noite_eur FROM casas_noite WHERE destino=? AND visto_em>=?
                                AND ((nota_escala=5 AND nota>=4.3) OR (nota_escala=10 AND nota>=8.0) OR nota IS NULL)""",
                             (d["codigo"], desde)).fetchall()

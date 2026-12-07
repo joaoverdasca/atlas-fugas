@@ -64,8 +64,10 @@ CREATE INDEX IF NOT EXISTS voos_dest ON voos(destino, noites, ida);
 CREATE INDEX IF NOT EXISTS casas_dest ON casas(destino, noites, entrada);
 
 -- Voos ida e volta com o mês da partida, prontos para as medianas.
+-- O mesmo voo visto em semanas seguidas conta uma vez por semana (DISTINCT).
 CREATE VIEW IF NOT EXISTS voos_mes AS
-SELECT destino, substr(ida, 1, 7) AS mes, noites, preco_eur, companhia, fonte, visto_em
+SELECT DISTINCT destino, substr(ida, 1, 7) AS mes, noites, ida, volta, preco_eur, companhia, fonte,
+       strftime('%Y-%W', visto_em) AS semana
 FROM voos
 WHERE volta IS NOT NULL AND noites BETWEEN 1 AND 7;
 
