@@ -38,11 +38,14 @@ jobs:
       - name: Gerar atlas.json
         if: ${{ !cancelled() }}
         run: python scripts/gerar_json.py
+      - name: Construir a página
+        if: ${{ !cancelled() }}
+        run: python scripts/construir_pagina.py
       - name: Guardar no repositório
         if: ${{ !cancelled() }}
         run: |
           git config user.name "atlas-recolha"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dados/atlas.db docs/atlas.json dados/brutos || true
+          git add dados/atlas.db docs/atlas.json docs/index.html docs/sw.js dados/brutos || true
           git diff --cached --quiet || git commit -m "Recolha de $(date -u +%F)"
           git push

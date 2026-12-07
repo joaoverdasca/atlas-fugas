@@ -13,6 +13,7 @@ um guarda a fonte e a data em que se viu.
 - `scripts/recolher_voos.py`: Travelpayouts (Aviasales Data API), ida e volta de Lisboa.
 - `scripts/recolher_casas.py`: Google Hotels pela SerpApi, casas de férias com 2 quartos para 4.
 - `scripts/gerar_json.py`: junta tudo em `docs/atlas.json`, que o mapa lê.
+- `scripts/construir_pagina.py`: monta `docs/index.html` (o mapa, com o `atlas.json` embutido) e `docs/sw.js` a partir de `pagina/atlas.tpl.html`. No GitHub Pages a página busca ainda o `atlas.json` mais recente e funciona como app (manifesto, ícones e service worker em `docs/`). Os ícones desenham-se com `scripts/gerar_icones.py`.
 - `.github/workflows/recolha-semanal.yml`: corre às segundas e guarda o resultado aqui.
 - `consultas/exercicios.sql`: exercícios de SQL sobre a base.
 
