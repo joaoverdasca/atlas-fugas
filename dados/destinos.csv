@@ -1,0 +1,34 @@
+codigo,cidade,pais,iata_cidade,ids_pagina,lat,lon,transporte_eur,comida_dia_eur,eta_eur,passaporte,fonte_cabaz,data_cabaz
+MAD,Madrid,Espanha,MAD,MAD,40.42,-3.7,10,30,0,0,"página Fugas de dezembro (Natal), estimativa",2026-12-06
+BCN,Barcelona,Espanha,BCN,BCN,41.39,2.17,15,35,0,0,"página Fugas de dezembro (Natal), estimativa",2026-12-06
+SVQ,Sevilha,Espanha,SVQ,SVQ,37.39,-5.98,9,30,0,0,"página Fugas de dezembro (Natal), estimativa",2026-12-06
+AGP,Málaga,Espanha,AGP,AGP,36.72,-4.42,4,30,0,0,"página Fugas de dezembro (Natal), estimativa",2026-12-06
+VLC,Valência,Espanha,VLC,VLC,39.47,-0.38,4,30,0,0,"página Fugas de dezembro (Natal), estimativa",2026-12-06
+ALC,Alicante,Espanha,ALC,ALC,38.35,-0.48,8,30,0,0,"página Fugas de dezembro (Natal), estimativa",2026-12-06
+TLS,Toulouse,França,TLS,TLS,43.6,1.44,4,35,0,0,"página Fugas de dezembro (Natal), estimativa",2026-12-06
+MRS,Marselha,França,MRS,MRS,43.3,5.37,22,35,0,0,"página Fugas de dezembro (Natal), estimativa",2026-12-06
+BOD,Bordéus,França,BOD,BOD,44.84,-0.58,12,35,0,0,"página Fugas de dezembro (passagem de ano), estimativa",2026-12-06
+PAR,Paris,França,PAR,PAR|BVA,48.86,2.35,34,45,0,0,"página Fugas de dezembro (Natal), estimativa",2026-12-06
+LON,Londres,Reino Unido,LON,LON|STN,51.51,-0.13,20,50,23,0,"página Fugas de dezembro (Natal), estimativa",2026-12-06
+MAN,Manchester,Reino Unido,MAN,MAN,53.48,-2.24,17,45,23,0,"página Fugas de dezembro (passagem de ano), estimativa",2026-12-06
+BRS,Bristol,Reino Unido,BRS,BRS,51.45,-2.59,29,45,23,0,"página Fugas de dezembro (passagem de ano), estimativa",2026-12-06
+EDI,Edimburgo,Reino Unido,EDI,EDI,55.95,-3.19,13,45,23,0,"página Fugas de dezembro (Natal), estimativa",2026-12-06
+DUB,Dublin,Irlanda,DUB,DUB,53.35,-6.26,16,45,0,0,"página Fugas de dezembro (Natal), estimativa",2026-12-06
+BRU,Bruxelas,Bélgica,BRU,CRL,50.85,4.35,34,40,0,0,"página Fugas de dezembro (passagem de ano), estimativa",2026-12-06
+LUX,Luxemburgo,Luxemburgo,LUX,LUX,49.61,6.13,0,45,0,0,"página Fugas de dezembro (passagem de ano), estimativa",2026-12-06
+CGN,Colónia,Alemanha,CGN,CGN,50.94,6.96,14,35,0,0,"página Fugas de dezembro (passagem de ano), estimativa",2026-12-06
+BER,Berlim,Alemanha,BER,BER,52.52,13.4,25,35,0,0,"página Fugas de dezembro (passagem de ano), estimativa",2026-12-06
+ZRH,Zurique,Suíça,ZRH,ZRH,47.37,8.54,34,60,0,0,"página Fugas de dezembro (passagem de ano), estimativa",2026-12-06
+MIL,Milão,Itália,MIL,BGY,45.6,9.4,20,40,0,0,"página Fugas de dezembro (Natal), estimativa",2026-12-06
+ROM,Roma,Itália,ROM,ROM|FCO,41.9,12.5,14,40,0,0,"página Fugas de dezembro (Natal), estimativa",2026-12-06
+NAP,Nápoles,Itália,NAP,NAP,40.85,14.27,10,40,0,0,"página Fugas de dezembro (Natal), estimativa",2026-12-06
+VIE,Viena,Áustria,VIE,VIE,48.21,16.37,15,35,0,0,"página Fugas de dezembro (passagem de ano), estimativa",2026-12-06
+PRG,Praga,Chéquia,PRG,PRG,50.08,14.44,10,30,0,0,"página Fugas de dezembro (passagem de ano), estimativa",2026-12-06
+BUD,Budapeste,Hungria,BUD,BUD,47.5,19.04,11,25,0,0,"página Fugas de dezembro (Natal), estimativa",2026-12-06
+KRK,Cracóvia,Polónia,KRK,KRK,50.06,19.94,5,25,0,0,"página Fugas de dezembro (Natal), estimativa",2026-12-06
+POZ,Poznań,Polónia,POZ,POZ,52.41,16.93,5,25,0,0,"página Fugas de dezembro (Natal), estimativa",2026-12-06
+MLA,Malta,Malta,MLA,MLA,35.9,14.51,5,30,0,0,"página Fugas de dezembro (Natal), estimativa",2026-12-06
+RAK,Marraquexe,Marrocos,RAK,RAK,31.63,-7.99,7,20,0,1,"página Fugas de dezembro (Natal), estimativa",2026-12-06
+FNC,Funchal,Portugal,FNC,FNC,32.65,-16.91,10,30,0,0,"página Fugas de dezembro (Natal), estimativa",2026-12-06
+PDL,Ponta Delgada,Portugal,PDL,PDL,37.74,-25.67,10,30,0,0,"página Fugas de dezembro (passagem de ano), estimativa",2026-12-06
+OPO,Porto,Portugal,OPO,POR,41.15,-8.61,4,25,0,0,"página Fugas de dezembro (passagem de ano), estimativa",2026-12-06
