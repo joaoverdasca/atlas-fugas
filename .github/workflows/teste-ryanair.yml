@@ -1,0 +1,20 @@
+name: Teste Ryanair (fase 0)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/teste_ryanair.py
+        env:
+          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: teste-ryanair
+          path: saida/
