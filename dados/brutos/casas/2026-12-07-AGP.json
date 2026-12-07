@@ -1,0 +1,2632 @@
+{
+ "search_parameters": {
+  "engine": "google_hotels",
+  "q": "Málaga, Espanha",
+  "gl": "pt",
+  "hl": "pt",
+  "currency": "EUR",
+  "check_in_date": "2027-03-12",
+  "check_out_date": "2027-03-15",
+  "adults": 4,
+  "children": 0,
+  "sort_by": "3",
+  "vacation_rentals": true,
+  "bedrooms": 2
+ },
+ "search_information": {
+  "total_results": 6521
+ },
+ "properties": [
+  {
+   "type": "vacation rental",
+   "name": "Malaga Andes Holidays Beach - Two-Bedroom Apartment with Balcony",
+   "link": "https://br.bluepillow.com/search/67a234815a2dfa15b1836414?dest=bkng&cat=Apartment&lat=36.72088&lng=-4.35673&language=pt",
+   "property_token": "ChkQ9fPW6rj6rN9IGg0vZy8xMXAzNnZka2ptEAI",
+   "serpapi_property_details_link": "https://serpapi.com/search.json?adults=4&bedrooms=2&check_in_date=2027-03-12&check_out_date=2027-03-15&children=0&currency=EUR&engine=google_hotels&gl=pt&hl=pt&property_token=ChkQ9fPW6rj6rN9IGg0vZy8xMXAzNnZka2ptEAI&q=M%C3%A1laga%2C+Espanha&sort_by=3&vacation_rentals=true",
+   "gps_coordinates": {
+    "latitude": 36.72087860107422,
+    "longitude": -4.356729984283447
+   },
+   "check_in_time": "15:00",
+   "check_out_time": "11:00",
+   "rate_per_night": {
+    "display_price": "€ 83",
+    "extracted_display_price": 83,
+    "lowest": "€ 83",
+    "extracted_lowest": 83
+   },
+   "total_rate": {
+    "display_price": "€ 249",
+    "extracted_display_price": 249,
+    "lowest": "€ 249",
+    "extracted_lowest": 249
+   },
+   "prices": [
+    {
+     "source": "Bluepillow.mx",
+     "logo": "https://www.gstatic.com/travel-hotels/branding/190ff319-d0fd-4c45-bfc8-bad6f5f395f2.png",
+     "num_guests": 4,
+     "rate_per_night": {
+      "display_price": "€ 83",
+      "extracted_display_price": 83,
+      "lowest": "€ 83",
+      "extracted_lowest": 83
+     }
+    }
+   ],
+   "images": [
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW39Ax_CA2P7nLwbA1Eqor38oq1wJejuTcAv15CkplBEmREAcaA5wkTlqLGrEp3FDw3Nb8OfvIiWzu6piqAjuHLQF_WNAdEgCsMAu1og6eQ0X6-a53Chg4wRqGgv22iEvzLvP30Cp_rpE6bNRIhJoz1Mn5qvDIqlFUdpwlAFuY5GmFDB7pReXQ6R=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/639488517.jpg?k=2ca5b4704842536b7bee72afb24e544f34db63e02490176ea0eac9aebbbc541f&o=&a=1538557"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3cJ9Uw4kTa2FxspVg71dMrfflTRMdvosOfOg8Rpv1wM2vEVYA11GA4Umdb33VzqDW1z51TPeaBTdyfcAD_3wz9_e0dfGXMLFUTsDH5dhL8rfb_oeycstZxLYnnqw4X9kPe_6kZ3Y-5LN4N_IpC48FdnqLrhS_lo-7dZ-PBcyj1pQBf51T2mJOQ=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/639488514.jpg?k=59228fc789912c5a516518e78a05ce78aa05a43c9bdcb1bd1331e3a6f8eb6514&o=&a=1538557"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW24ty_8ASyD8SEN4E6mMsEeHrR_eXKB7R6KHqGjt-apkzY7GPjaT3Dh4s10d9pjBre7PRfyUlzdls1J88LLSEb-G7QiBW54vyImLHe5J3Z_irXij3J8MxAwAA-AYdhFCnUyxBAN95jeVFr2RQFJM7zJraUzcDBvNF_7T-4Wk-TjYIW7spoOl1V9Mw=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/639488505.jpg?k=a49a6f4ae356f788e1bf4ebd308df901c1fbffd5f0b2fd81960e0b0a4e60e420&o=&a=1538557"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0Ivf_cb5B-TPyWl8zFBZAB6hfasHsotGENdOTDKXbF8Hrz_kJ5VP3TfgPEde3W87fhQW0JLiRhOgOqjRqlWX6fZZUQpMVYV4Qot7L11-1KtRh19wr2n7SzvtBJVYnlxBbjkyckDxcHJ5tM2m1gO5JK_WKg346kWMvdFL3ax1aMXah16ZE-UBxk=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/639488508.jpg?k=95df5bd4c4b3a48c60375136b47531bc49fd511452deff336d2e67acb46203be&o=&a=1538557"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1kvUXVj7GUfvH4EVB0pY20G_YoBzjaaLTWH01wjwtacjjXDSmozuYLTR8w52UknECi_GBqW9cmu3fUL2zriAwkwK4nKnkKaCqelIMCeCHTScuMqQMlDvHiMPSaHqRra8wG-BOns7J6bePkaFvrykTvgv3a43TJu2v2mNF2B8HXGBa9M2OvmX_lYQ=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/639488533.jpg?k=505d6069405050929eb03b91d08fe40d0bee9e775a4906fc1b3eefd127b96e0f&o=&a=1538557"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3bwl0kR3R5_9Ic-1zcGO-2AynQKp2JEBscQnosHnIR7ulR1XvEZmHZdh0zxUAz88hPcXvCWiIs6EejXJ6ncExFOpFWz0BoeH5Ewrpl72bmf9bcpAb-KCpi3iRMD1ZyjCQYArNOmjygCX_B59PWDJW5TYa7r1fadXZRziMOesGMl8LmT4TG3LE=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/639488506.jpg?k=9470a6320ddda3b1707aa4d12b4e86c9e14cb2106022cca1554739f84b9d45e6&o=&a=1538557"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3hOh9q2LbEJkhTwF1QwYiBko-3wtKc6biFbis3fqPBG-JF5rHpdvhMceb12HSTtuT8fp9t0maudcJkcI21iTqi8djjfq9m96QyVVdVb0KbdSZjpn-wyYFxWnITDwLZSpBIr_zsoP9vZOBUWRzBx5D73ZatVjWPt5qXYHegpLKhrBFYF-aEyLEHIw=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/639488529.jpg?k=edfee1c7203302ad1a9a884f8fc21b287d9f635c1da9ad72a720884fa0bf898b&o=&a=1538557"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3db1a_xu099HK9wC2T6K3yPjAkXMybySd8_23pMJR_Is8vAeDKOy-Ei1E0r2WxSf4Lb-XdgYzUBad0MT4U6emrT7NWtEEod--CEraRFJdfNUYzBegMz8ljE3Rf9MSen8iwXLPjofgnVXvTLE6EAy3xVtGZ7P7WWneCbFDb6S_352rh32-7Ximk=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/639488507.jpg?k=b1feaa4254ddc1f400608e089785c086f1d42e68322acda9cb67d79020e0c5de&o=&a=1538557"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0latEBCPvG3s5sl5JqOrw8DWspDmpqlZT1EsfvQWnBUqU9zbit2Qi3DYOyVL2M1Tu9bb0vCE0FKpyKqrFaiIlkDct_ipX_x5pZucr6jOPfrAQBAFC0Ko01ibsUATIq2RCTiBnDLpRM1alYPfblU67oYMOwTStjfIaRTiGpJUJvpkUfv8kAyv72=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/639488509.jpg?k=ed8f31afc61bb4f7bdbf6a89128bae23993b254f8a9bf157a2205ebdac7354c2&o=&a=1538557"
+    }
+   ],
+   "amenities": [
+    "Ar-condicionado",
+    "Traslado do aeroporto",
+    "Berço",
+    "Elevador",
+    "Aquecimento",
+    "Tábua de passar roupa",
+    "Cozinha",
+    "Microondas",
+    "TV a cabo",
+    "Máquina de lavar roupas",
+    "Acessível para pessoas em cadeira de rodas",
+    "Estacionamento grátis"
+   ],
+   "excluded_amenities": [
+    "Sem Wi-Fi"
+   ],
+   "health_and_safety": {
+    "groups": [
+     {
+      "title": "Minimized contact",
+      "list": [
+       {
+        "title": "No-contact check-in and check-out",
+        "available": true
+       }
+      ]
+     }
+    ]
+   },
+   "essential_info": [
+    "Todo o apartamento",
+    "Acomodação para: 5",
+    "2 quartos",
+    "1 banheiro",
+    "3 camas"
+   ],
+   "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkQ9fPW6rj6rN9IGg0vZy8xMXAzNnZka2ptEAI",
+   "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkQ9fPW6rj6rN9IGg0vZy8xMXAzNnZka2ptEAI"
+  },
+  {
+   "type": "vacation rental",
+   "name": "La plaza",
+   "link": "https://br.bluepillow.com/search/65c9ddc0671b07d23c67cf3e?dest=bkng&cat=Apartment&p_id=589df8c37c00cb10c8da8dd2&language=pt",
+   "property_token": "ChoQ7qqh0_Del_-YARoNL2cvMTF2eHpjeTI0MxAC",
+   "serpapi_property_details_link": "https://serpapi.com/search.json?adults=4&bedrooms=2&check_in_date=2027-03-12&check_out_date=2027-03-15&children=0&currency=EUR&engine=google_hotels&gl=pt&hl=pt&property_token=ChoQ7qqh0_Del_-YARoNL2cvMTF2eHpjeTI0MxAC&q=M%C3%A1laga%2C+Espanha&sort_by=3&vacation_rentals=true",
+   "gps_coordinates": {
+    "latitude": 36.705650329589844,
+    "longitude": -4.4372100830078125
+   },
+   "rate_per_night": {
+    "display_price": "€ 95",
+    "extracted_display_price": 95,
+    "lowest": "€ 95",
+    "extracted_lowest": 95
+   },
+   "total_rate": {
+    "display_price": "€ 285",
+    "extracted_display_price": 285,
+    "lowest": "€ 285",
+    "extracted_lowest": 285
+   },
+   "prices": [
+    {
+     "source": "Bluepillow.mx",
+     "logo": "https://www.gstatic.com/travel-hotels/branding/190ff319-d0fd-4c45-bfc8-bad6f5f395f2.png",
+     "num_guests": 4,
+     "rate_per_night": {
+      "display_price": "€ 95",
+      "extracted_display_price": 95,
+      "lowest": "€ 95",
+      "extracted_lowest": 95
+     },
+     "free_cancellation": true,
+     "free_cancellation_until_date": "15 de jun.",
+     "free_cancellation_until_time": "02:00"
+    }
+   ],
+   "nearby_places": [
+    {
+     "name": "Princesa - Huelin",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "5 min"
+      }
+     ]
+    },
+    {
+     "name": "Aeroporto de Málaga",
+     "transportations": [
+      {
+       "type": "Taxi",
+       "duration": "16 min"
+      },
+      {
+       "type": "Public transport",
+       "duration": "18 min"
+      }
+     ]
+    },
+    {
+     "name": "Canela&Limón",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "1 min"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0VIlY7m20JabuDFUeN17-dpN0lOreLgeT5LH60Z-NL8IvvEYer1945xOc9vlOqpNG10fpUTZajLT0QE_lbaknLN9Dr91vtKlcxUUTbnYY-Om2ixW5xNN2YI9x-wrNIuH6bysqiM9AMCnBW2Z2tSJmcjj3KpzvtgNl2a_-AiADDV2HO9mQQlGNvBw=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/474404199.jpg?k=91b8320b941b6d5e68663d6b484275584a8622a48f57abb52d3cc0816cc0808a&o="
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2bxhrgPuvN56V1s20SBQtD3xogZl6lqNoHcyaSnsm2UWmBk8GcMWHqfesxfi2PBZhOY11KKAYJ0oGJxY_e3jYqczW_PRP7Z2Dxq4x3ONqo52TGf8JeHB_RuGHrjFYUesz3L9K4ZMFifInMcAinn5sDjmULtvbR8zLVFpGFsTG4ySrSGRVO_ww=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/474404182.jpg?k=67db005004c82b3b7b3b691d9762db245f83baf2f4c88d2887ef5be0f2d2e62a&o=&s=312x"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3R7dgSW2LUJiUFFVZRBJK6j276ZaBWBa3T_2ZTXl8xVwcBbqwnkITc6crJ6UzuNlz777B9OK4dkmlVqxOuilyyLrc_4z4a-6zx_kV0-JceeNV1_6meDAZ-SpviOM4DXLbwzoUnoBnIN-2WmpAOhe4UUl1J5zStpbhfjPYIyT50v-DQmVuk3bU=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://static.cupid.travel/hotels/474404204.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW07_U6gNx674heBEVp6rqRT499tAoKkw-QtToNujxrwZX-kEmfDQl2WkjV0MVYPVyqLHCZmM1CuxhYOLI2vzbOTFVmDsc1R2DtTdBixM6E2n6Y-i_fFjU9FHJVFKjShrIx92Tovq5wNjnF0EiU5hqZrNbn6mDvX5h7d0ODVSBjKsFs2CdLrdyA=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/474404194.jpg?k=cc4f0f03281399ced35e2909958b8e8d787f2fd8b1271697332ea719749fc229&o=&s=312x"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW14fnchd2kXMNrEFfMJOnywOFQcY8lvznK4aTbRFB8sX62z3eyaaQiwc7vaxiXID6LkaqKWJ0tsa1I1XfRlzQq2lfeTmm69Njzgx3QIQ5i_r_S_l-ddAtjO_6S8HOH1n4V8mx68JsZ7ZyJ5wJrLTwM5EA_8DyPE_ffoaIVywNZmM8By6h2q6z0Z=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://static.cupid.travel/hotels/474404126.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1hmFtpm8eavSZlZMzFGC1DZdCspicXIk_KgDG6QKvCOTBgwRaobeFRlmVhNH16LRcxsZDnBQ3fCre46URCXpGywelzAePUbvCry__WflvFonBOWU3KRS_uT4PLw623ETASeGPyEMdlhfPcCNjykdxIgfE7qvp9GF-grA0wmCHp3ggbp8zVfhZI4g=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/474404187.jpg?k=dc71f5522884aaa1c82a78b4efe43ad6bc036f37fe0955debafd2bf9eca2f706&o="
+    }
+   ],
+   "overall_rating": 4.9,
+   "reviews": 8,
+   "location_rating": 3.7,
+   "amenities": [
+    "Ar-condicionado",
+    "Cozinha",
+    "Proibido fumar",
+    "TV a cabo",
+    "Máquina de lavar roupas",
+    "Acessível para pessoas em cadeira de rodas"
+   ],
+   "excluded_amenities": [
+    "Sem traslado do aeroporto",
+    "Sem Wi-Fi"
+   ],
+   "health_and_safety": {
+    "groups": [
+     {
+      "title": "Minimized contact",
+      "list": [
+       {
+        "title": "No-contact check-in and check-out",
+        "available": true
+       }
+      ]
+     }
+    ]
+   },
+   "essential_info": [
+    "Todo o apartamento",
+    "Acomodação para: 4",
+    "2 quartos",
+    "1 banheiro"
+   ],
+   "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoQ7qqh0_Del_-YARoNL2cvMTF2eHpjeTI0MxAC",
+   "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoQ7qqh0_Del_-YARoNL2cvMTF2eHpjeTI0MxAC"
+  },
+  {
+   "type": "vacation rental",
+   "name": "Renovado y muy cerca del centro urbano",
+   "property_token": "ChkQvqXvgsyViOAEGg0vZy8xMWtqNXBzdzRwEAI",
+   "serpapi_property_details_link": "https://serpapi.com/search.json?adults=4&bedrooms=2&check_in_date=2027-03-12&check_out_date=2027-03-15&children=0&currency=EUR&engine=google_hotels&gl=pt&hl=pt&property_token=ChkQvqXvgsyViOAEGg0vZy8xMWtqNXBzdzRwEAI&q=M%C3%A1laga%2C+Espanha&sort_by=3&vacation_rentals=true",
+   "gps_coordinates": {
+    "latitude": 36.728599548339844,
+    "longitude": -4.421500205993652
+   },
+   "check_in_time": "14:00",
+   "check_out_time": "11:00",
+   "rate_per_night": {
+    "display_price": "€ 96",
+    "extracted_display_price": 96,
+    "lowest": "€ 96",
+    "extracted_lowest": 96
+   },
+   "total_rate": {
+    "display_price": "€ 287",
+    "extracted_display_price": 287,
+    "lowest": "€ 287",
+    "extracted_lowest": 287
+   },
+   "prices": [
+    {
+     "source": "Booking.com",
+     "logo": "https://www.gstatic.com/travel-hotels/branding/61aadbe1-e141-4d2e-a831-b6a18727e130.png",
+     "num_guests": 4,
+     "rate_per_night": {
+      "display_price": "€ 96",
+      "extracted_display_price": 96,
+      "lowest": "€ 96",
+      "extracted_lowest": 96
+     },
+     "free_cancellation": true,
+     "free_cancellation_until_date": "15 de jun.",
+     "free_cancellation_until_time": "02:00"
+    }
+   ],
+   "nearby_places": [
+    {
+     "name": "Calle Capuchinos",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "2 min"
+      }
+     ]
+    },
+    {
+     "name": "Aeroporto de Málaga",
+     "transportations": [
+      {
+       "type": "Taxi",
+       "duration": "22 min"
+      },
+      {
+       "type": "Public transport",
+       "duration": "35 min"
+      }
+     ]
+    },
+    {
+     "name": "El Gastronauta",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "6 min"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW02bGVW7ZqxWfVCfxjDDDNqGQ-vzOmwbdQqqbxKmXbgTPmGVa7t7Vhd3kZA1TBXEzwc10Uxye-mJHn4ShmYzBuuBFYh4ppxNIQRWVzeIp17gMLH5tS0B8_hY4bURIm6EyyGv3nMXSoP8S8-NS6q8QlpHxehoviG2FVEQ09lMlVfUjDfGZ9K7eqwHQ=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://freecancellationscdn-hsbgcwfragasdpfe.z01.azurefd.net/remote/q-xx.bstatic.com/xdata/images/hotel/max1024x683/205072037.jpg?k=2d5d8d72c4785c254fc26953e5b1bf599c9eff4a79e7930f67fa16f7d947a941&o=&a=2344045&w=1024&h=683&mode=crop&scale=both&anchor=middlecenter&quality=80"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2n3T27FFzeGKCKxi2gkXNBIuueyTsHlGikPj21L9YyyFf09eCEf-cKAJq8wl7Zlg9gss4utNZNIKShrmw8fr3Thq_GfhdmvHtRRPCpU-w18VZUF6uY5Xis6RjMEBvg9NMrs9o12XmUzPTpAwzB-7c5FUgtidh1eNIZ09Uy59ACiGWiU4dgj6xwQA=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard/UlYQ71XUYidBU5SU5QZNmHrjUnEpDvCRh3RCbb-_Q2Coq_KuToyiIvB2AW2XxEdT04i1VUeiETN580hPBdSk-Tc-KvvYifUCl1SPBDXqCDKs8lP91YdW7g==.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0xKKrnGTIFWoo7B6jBf7WcH6TT0h6sflRQBjHi-gBsPrgRLp_gYnrwZ5X6h2FiiTN5T1WacFIQsD0qT67Vd6-uSj8kr7qkIb5oRq4Tg5nKOYWjyDY9rJsB1YnKwPt0Flzn-kHI4n60TKKCI7QM2W3LNLOkYnkWhYPcwpxc1zkXtr-issMSId-L=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://static.cupid.travel/hotels/205071880.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2Ay0yexJELkNrUvMvcXvxTAN8p3wuSTq8GrFFFpJlO_zktrb7o4q907semqwzeDjfqrAuzLHzltOuceaqQptujGcJJQl3BeQ-cF4QV0C5NaMwHW9eJxmcK14lu4ru16uywRq7uc46zOVBKBf-oy-emTGzlrfk8pRZcrYpQ2FFDguAjWFF28xBZ=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://static.cupid.travel/hotels/207733450.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1Cp7RcH6IQjeUljHKMbQ2hqSPHbuA3IYZqxPVLw_foi_Da6iOHP1JDayLnyoFEmgK-WoEFIGs-K1KFrprNVP4wCOOKYd_U8sXmRBPqwASo0y8oJc8puDPTpCT25sgmDHx-9cvaPmEz2ENWz_qO6ARhDZb7_XupTrasnIHOpwennNZE5-GPADjDxQ=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://freecancellationscdn-hsbgcwfragasdpfe.z01.azurefd.net/remote/static.cupid.travel/hotels/207733450.jpg?w=1024&h=683&mode=crop&scale=both&anchor=middlecenter&quality=80"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0ImSYjXo-M1RAUW3NlrbKpa0Lh4PyH_-JthYYE3MTthDDPWx1r-J6-3H1dxajwHNSYOGPyfIEmsrjOhR1-HQhq2ywI4Xkv3kScwYSc-W85Vi615DINC3byIcJm_Q2vTv_JR0xXrGinEcPUp9NNjcdsYdqBrljIoYXNAJT2mcfSnFVVFg4tdiQ=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0Zqb-Rkxoe42MrczzfVIJ27Svek2HbKL--9iqFHqvot5ijDQtKrZDCG0_-GzF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sGo49Z2b1nwIPEqcX5doOh48WcaYrFWg9PxHTD41ErdDckxtX0HDKmO8hFsvczXcKZe053F4d5oLvgYhqL2eBi4St2MmTfVlL1Ohum_WEUVNQOwNwLSmqWrkSatx9RyBA5w45dwBcNTG2X18Euk712rfMdjAmMXi8U_SHMFL2PbvbKN3bpV92514XmcAo0kVFNZG1cEO-BKz4JNlG"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3IYEN9r3m-NN6F21vxSrGxp-HhGA21bo6_SIO20RhIjLeqnEKmyt07r-ra1UTq-1cvaAzxpvJT5w8pMArAFEyCUQkWOaCdaP9hSW3S2W08ncVOeoBQiLyhz_hcwyyR-DOBmDzGaLjTcVuNXzIo64HnmV3D79BEba7iKO09Mwp7P-evrWm5pTCQ9w=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0ZpYCH5XgL80liHBaVY4xT8mnbj2KMB46EukGFNpGjuouNOBRz3JD7M2j-AzF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sGo49Z2b1nwIPEqcX5doOh48WcaYrFWg9PxHTD41ErdDckxtX0HDKmO8hFsvczXcKZe053F4d5oLvgYhqL2eBi4St2MmTSWZttP1Wi6-3emV9Fz5oEzSPVcQ9a8BUUDFc_DlNTSlWNhOsRgIp_3SAzqn7XzM6BnegcvmUHnz5E7vbKN3bpV92514XmcCiDAKI6VVZs_B9kJo-sq4X"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1YQ1Q7ikbQmLVIORU9DNoNsCf5-wWCQyF6D9WxIadaZfTQh87c-MuN6X7uuO-Yra9F9ewxOyTPMF7LI4o5jahQu7jyB_n-w9rntGv_Rh7cKCK7y1EYFATKIKUUj4FbdK9vPPxw10P5o6z8ekarL4YrrGIfFNxkzREAaNRkkQpt_hyE13Qhp_X0NQ=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0Z2pOS4BAq92ITaxS0RrtJ1TPtkUfhEp6CqijnP4-jo_GCLCkT0rTWInzCdjF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sGo49Z2b1nwIPEqcX5doOh48WcaYrFWg9PxHTD41ErdDckxtX0HDKmO8hFsvczXcKZe053F4d5oLvgYhqL2eBi4St2MmTfkhI-uhLtq62d3lCDhN8KSCPXfopaplMaFRhoz9lPiFXaXy2UQA6uWPmtbfAX043P3agTvmXOHD6E7vbKN3bpV92514XmcAPlH7pOZwSNQTxavv3cTrF"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0yAkCeTw1w2AdvRhaIPACVxGsMpja-SQDWCIzpP57zEY3tHFn9FdLeQIBrJXSdrMDq-bb5UzyGymoP05Cz5kKpwIJ4zVuYb1KmSgOEtfIcFFV8pmMEswh-fapFEoBNX_Uqh5CX1WFgqtIqXN3FwKlzUZMwQP-oAqhdoLUS_hhecm0lyy4oPc1N=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://freecancellationscdn-hsbgcwfragasdpfe.z01.azurefd.net/remote/static.cupid.travel/hotels/205072033.jpg?w=1024&h=683&mode=crop&scale=both&anchor=middlecenter&quality=80"
+    }
+   ],
+   "overall_rating": 3.7223907,
+   "reviews": 297,
+   "location_rating": 4.4,
+   "amenities": [
+    "Ar-condicionado",
+    "Traslado do aeroporto",
+    "Elevador",
+    "Aquecimento",
+    "Tábua de passar roupa",
+    "Cozinha",
+    "Microondas",
+    "Fogão (com forno)",
+    "Aceita animais de estimação",
+    "Proibido fumar",
+    "TV a cabo",
+    "Máquina de lavar roupas",
+    "Wi-Fi pago"
+   ],
+   "excluded_amenities": [
+    "Sem berço",
+    "Sem academia",
+    "Sem churrasqueira",
+    "Sem quintal",
+    "Sem acessibilidade para pessoas em cadeira de rodas",
+    "Sem estacionamento"
+   ],
+   "essential_info": [
+    "Todo o apartamento",
+    "Acomodação para: 4",
+    "2 quartos",
+    "1 banheiro",
+    "3 camas",
+    "85 m²"
+   ],
+   "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkQvqXvgsyViOAEGg0vZy8xMWtqNXBzdzRwEAI",
+   "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkQvqXvgsyViOAEGg0vZy8xMWtqNXBzdzRwEAI"
+  },
+  {
+   "type": "vacation rental",
+   "name": "Charming Apartment with Terrace Beach and Sun",
+   "link": "https://www.booking.com/hotel/es/charming-apartment-with-terrace-beach-and-sun.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-14058031&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-14058031_grp-3_gendate-20261202",
+   "property_token": "ChkQtIO2197i98gYGg0vZy8xMXo5bjB6cHEwEAI",
+   "serpapi_property_details_link": "https://serpapi.com/search.json?adults=4&bedrooms=2&check_in_date=2027-03-12&check_out_date=2027-03-15&children=0&currency=EUR&engine=google_hotels&gl=pt&hl=pt&property_token=ChkQtIO2197i98gYGg0vZy8xMXo5bjB6cHEwEAI&q=M%C3%A1laga%2C+Espanha&sort_by=3&vacation_rentals=true",
+   "gps_coordinates": {
+    "latitude": 36.72107696533203,
+    "longitude": -4.372066020965576
+   },
+   "check_in_time": "17:00",
+   "check_out_time": "11:00",
+   "rate_per_night": {
+    "display_price": "€ 98",
+    "extracted_display_price": 98,
+    "lowest": "€ 98",
+    "extracted_lowest": 98
+   },
+   "total_rate": {
+    "display_price": "€ 295",
+    "extracted_display_price": 295,
+    "lowest": "€ 295",
+    "extracted_lowest": 295
+   },
+   "prices": [
+    {
+     "source": "Booking.com",
+     "logo": "https://www.gstatic.com/travel-hotels/branding/61aadbe1-e141-4d2e-a831-b6a18727e130.png",
+     "num_guests": 4,
+     "rate_per_night": {
+      "display_price": "€ 98",
+      "extracted_display_price": 98,
+      "lowest": "€ 98",
+      "extracted_lowest": 98
+     }
+    }
+   ],
+   "nearby_places": [
+    {
+     "name": "Ángel Guimerá",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "5 min"
+      }
+     ]
+    },
+    {
+     "name": "Aeroporto de Málaga",
+     "transportations": [
+      {
+       "type": "Taxi",
+       "duration": "30 min"
+      },
+      {
+       "type": "Public transport",
+       "duration": "45 min"
+      }
+     ]
+    },
+    {
+     "name": "Restaurante Kanaloa Pedregalejo",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "5 min"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2Rs3kaybmjIWlDbuCntcWeaS30kE362vqBeBlui546A7V9MVGLmAWMfZmAR8j3eQwQxzWhdl7INDnLsni1dC6Clfe_NwVUVwJqjSPqe93ObX2BkVN8fKVdAGe_YJ-zny4wwujVSbizyO9bYe9QnwChwwMOFnCrlnWHCzUAhqOiAdweHOgZW30Y=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard/UlaMSN6C-2uMwInyPHRNbwXSJHlS-VB2r8JgttcGntdYqBbgaQMvJ86I-QWvTZG0Dv_G_GhpOge_cT7lFSRzAzXVa7n7nEHassLcljFznoSk2p-diHjk3g==.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1-HOaq3lnUpoAmOgNNq98dcO142BukXoMEZB2hNwzFc3n9T00-cBivpGlAFektoBYAA8_eAZG0S2cuwL0aYKuM9bvwy7iCTIRIxCb3LDs-RKq-wLXeNsDyxZG7U0kvxoiqLyrvpqUhKLo11ifWds7NxV_Od-hCY_Xw-iYYSHM23924bL6qhe9GIA=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard/UlaMSN6C-2uMwPXeJ2i_n3CsSBY-ePW8EwwZNM4gF3AurbY_DsxbgrpV3lKujgg-hAz_tc1eWb7j5bGtbQHbVZ5sbr3rvl2ob1B_xHh01RyxUN0C0drHhw==.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1RiKWns7U4WiN2CeajZ2mzIGJz162OvpMu0nDJHHVH_9wxtRX4D4glez7spbxJ6GwD_LWTte1pN6Fcodp910IJNg3DTOxYCgwx96LVqifSQjZLgVvkjBNAmqFQ0wRzNQD3ncZjTDe2W5zocfF5yjaGyOcavbWzp4qx6KU4BudaEp5NX_hokjz_=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard/UlaMSN6C-2uMwC5K9x6NV1JBCQzHUTtf5yN-cO8AHBzACSdVUUW3lJC3uTPmy-qN3O9FzB6UQEW5UR4XUXp51ZBVKcNFUQkFOAjgu13pu9z0WLHnx8mugA==.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW10MxjhfJg9xQk3vc6UvGDB_FdocPWnIlKC70opXlTDFCkUOzUymTZgkpbs8tMS2_G1quyahuhvCAgbgYdlhJsEI8QBbtiOl8bug1GSVOBjhhJ7s76INYNpCDHGVpyZnccBMCKnYSGPuVDFo1lRkFtsb_mZlmcgDNyU70cKZJgnbwZG9fBnLRtz=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard/UlYQ71XUYidBUxBevFnh4W536COQHBg05VvzqLjttHr-2gaj2mreMqZXuZdhYM4jc0Ns-SMF6XR-gOH8Kt4lTlp4OVLUn-ofFtzVoF7yeXZ0R9psxIRLXQ==.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3r0t-24OC0UkymHPCZJUOVdlFrytilKKhU-e8cC2-_a3ugyF1-OZHALxMUKMJCRQ2EGdVC7IpMOebNE6rbwDmps9mG_F-nxNGQAdCfbOWvd1XhYLgTa5R2kKrSpko66ZCvKdG3itpM6H3nmv9F3P3Vr3vDQ-G7zFmfKd-9ffEQx45BjMcToYcP=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard/UlaMSN6C-2uMwMRcBJ4RTunNLb8JLrlg0iWBWjzzprZkx9o241Qv9N-RZ_JOAAFug0Gs6UNx93sBdMrTaY-UDaQYOlaxiicZ7kbfMkDcEOEhZNt054ptwg==.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3vRo3_9if3rDekmNRmtkkWfwacAWbD7c_RIhnM5l8VJpzX6wHcDZxzqgiDSF2AuZLl2XzhmyyTgh3OqtJOL_3kJfP9_uyN9hdYOVqNhjYZcPkha6rUE4JJhiy9AIEo8x8--Do6HAtDRqPCpy8hpY_LuH0aEMHDERiJnKh402im66UD238EaswC=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard/UlaMSN6C-2uMwC3_39yy1oLseEkKQDw7liPwieyth12Oup2PII18fsx6rMMPeObO2noLzUGfk7OSf4epNjd8cpT13yIEyjGNR3Gl-S34FN_NLXrMAyJbog==.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2yxToG2TjatKgoP1LMQ420JepsgKi6rfTPXWzg778cgJ0w43VLu3v15a0NsBeXW4YbuBIGdb2H4WVJqLf79vGTeXIwosWEIgPIipDnjW4LworenCl2TBlxCQOYzz_SJdYPGyI1-O46tHiSBj2rk8y61hbxAbJiKE5G4KeV0Rs1Vv6Yx33hmeWb=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard/UlaMSN6C-2uMwHsQqwFWf-1Y8B5__jAhDxCa-ABp2asdA2IGDagLln4rzbYD7aJpkoGqUbj6q8JQuAriZ2XTPkGfQ70dw1RVSgxDOUo9gUuhu6e9nxanUA==.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0ZMDNJaBxJJ6YcfW-hkwccX8SLTunpn0EBth8O8lnbysYOFDePDfUuBFLZ9QwJG9275zoYNb5_uk0Z017PRsqTrPl3Oxsc5kjh2EjEjk74RKFNSy4xZuBUDDrywBSzFx_ioSvAqc83gTiL8LIZVGpkasq4Ha_u99mvvhPI5HHG4GgJtab268M=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard/UlaMSN6C-2uMwJUcwoaHnWAfOdkiSXV0LWBa3MrDr-asYQGMRHCPg4Q5tReRoQcVzZ6ouu7hvOKVMC2jw6M_JfH0bazJRAzrlZADrPLblx4xRve5uZSbRQ==.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2n6IcMitlObb4QVLLnVdFk16uHJcRnDzsnClDFLj29VL7LWfYcWLZvqp9HqwaWZCES3jcRuD5PspPlK7pX3y4tIk2FGhoB7EqU51O52JA7u3iJ_Svohh_Lu6Rm2cpd3tPlhukx50JBDBk4W-YQeM1l3kujc2MKzX-7P1T0uUQa6-5r5TGqiqYU=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard/UlYQ71XUYidBU8j_rJw1dUtfxsWIFODq8Ma2XdPqEu3ZGZQB7dG5Ltna0ffJjvgD4hwHBlgGoS3YnoSQoWprwScqGItgGuDGLnQ9Ef3YlotV1bQMw02IQw==.jpg"
+    }
+   ],
+   "overall_rating": 3.7999997,
+   "reviews": 42,
+   "location_rating": 4.2,
+   "amenities": [
+    "Ar-condicionado",
+    "Aquecimento",
+    "Cozinha",
+    "Microondas",
+    "Churrasqueira na área externa",
+    "Proibido fumar",
+    "TV a cabo",
+    "Máquina de lavar roupas"
+   ],
+   "excluded_amenities": [
+    "Sem berço",
+    "Sem elevador",
+    "Sem academia",
+    "Sem tábua de passar roupa",
+    "Sem fogão (e forno)",
+    "Sem quintal",
+    "Não aceita animais de estimação",
+    "Sem acessibilidade para pessoas em cadeira de rodas"
+   ],
+   "essential_info": [
+    "Todo o apartamento",
+    "Acomodação para: 4",
+    "2 quartos",
+    "1 banheiro",
+    "3 camas",
+    "52 m²"
+   ],
+   "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkQtIO2197i98gYGg0vZy8xMXo5bjB6cHEwEAI",
+   "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkQtIO2197i98gYGg0vZy8xMXo5bjB6cHEwEAI"
+  },
+  {
+   "type": "vacation rental",
+   "name": "Apartamento 'A 2 Min De La Playa, El Palo' con Wi-Fi y Aire Acondicionado",
+   "link": "https://www.holidu.es/d/66886010?ref_source=google_vr&utm_source=google_vr_holidu",
+   "property_token": "ChkQnZvlw4aSlL1DGg0vZy8xMW5ibXJ3OGg2EAI",
+   "serpapi_property_details_link": "https://serpapi.com/search.json?adults=4&bedrooms=2&check_in_date=2027-03-12&check_out_date=2027-03-15&children=0&currency=EUR&engine=google_hotels&gl=pt&hl=pt&property_token=ChkQnZvlw4aSlL1DGg0vZy8xMW5ibXJ3OGg2EAI&q=M%C3%A1laga%2C+Espanha&sort_by=3&vacation_rentals=true",
+   "gps_coordinates": {
+    "latitude": 36.72087860107422,
+    "longitude": -4.357242584228516
+   },
+   "check_in_time": "15:00",
+   "check_out_time": "11:00",
+   "rate_per_night": {
+    "display_price": "€ 99",
+    "extracted_display_price": 99,
+    "lowest": "€ 99",
+    "extracted_lowest": 99
+   },
+   "total_rate": {
+    "display_price": "€ 297",
+    "extracted_display_price": 297,
+    "lowest": "€ 297",
+    "extracted_lowest": 297
+   },
+   "prices": [
+    {
+     "source": "Vrbo.com",
+     "logo": "https://www.gstatic.com/travel-hotels/branding/icon_1850600648__Vrbo.com%2528es_MX%2529.png",
+     "num_guests": 5,
+     "rate_per_night": {
+      "display_price": "€ 107",
+      "extracted_display_price": 107,
+      "lowest": "€ 107",
+      "extracted_lowest": 107
+     },
+     "free_cancellation": true,
+     "free_cancellation_until_date": "15 de jun.",
+     "free_cancellation_until_time": "02:00"
+    }
+   ],
+   "nearby_places": [
+    {
+     "name": "Ctra. Almería - Edif. Bahía",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "1 min"
+      }
+     ]
+    },
+    {
+     "name": "Aeroporto de Málaga",
+     "transportations": [
+      {
+       "type": "Taxi",
+       "duration": "23 min"
+      },
+      {
+       "type": "Public transport",
+       "duration": "39 min"
+      }
+     ]
+    },
+    {
+     "name": "Boze Ramen",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "1 min"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0yhs2EqcSs3bkR3fVrTO1iuP_fJ5niu2RCTNhNKsNPT8DgWFqqxZsGvv8odK1-3bk28eCSDTOE_b6Ql-jsJ3QWzccRxVT_o-q_jZz5kdh3F0Mvb94SJCXG9b0hE8yF_Qw-nRm_eT7ngT5RZluTiIoE2Y0yuEKHDpuFnkuGzLp9Q1UVKIAo4ZY=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/4b9d2a6e-415d-4b58-83c5-55220b38eead/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0jjaboemGSLfzztrdoQGWPqi3ipL6-LwahJHCt5wU8fglnJtW61VCm6m8ycd5fEpLSAR6kd4depVXQmSwjOEm6Pho_6jwwweJ-LV9etNgf8q2scbtwhfWhXQKt4dJc9ua4GCWvFZUZz-drZoMrYrQAUY-ZA-qU7Mm9Lgg-kytPjvAV7vQhGdFQWg=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/127000000/126980000/126978900/126978851/da200506.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3Mr7dj2ajskzIDV5FF-VdaCcZE5TdFLnMzq2T1qLQd1x8FloFnwZ7wUaAoYAlukgJ5X41XGKr8ubDmIa2mDxiANdDmsr01j9JLNwpa7WqUSdBraGjAkBrQM72ouY6JP9XHxwfhxJbXmBLJL84z8yejfh5KvoqW5xoXVgF62FxzusslK2feq6LY=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/127000000/126980000/126978900/126978851/493e2028.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0mnm1fjmCgc4xgrIJHApHAY6mTTthek7-yLIpMLaofZbqEAIBfNrCBhDnS239PRNjlERrYGgmj4fVF4LSI_jAR3SL9qe86ab4cTek0Phk4oays_1iYzEXLfqx0ZC1yrlKQdjfwl21e_PyznijA2dhSIp5_r6vDgG8ahoZEUm8xDHigvWxM4mBE=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/8210dd2f-59bc-4a7c-a81f-0180dec6aca5/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW27IoRgNQsbdq8eAt1KfEjU_8q-9jtKnAcNptua-5zsWJ1HA76hv_Luv1LA3azZrz9TRaTpxVsr16mkbZ_9qJWuoojyb9OJLaxW7s8hlciz9RepTdVK0nKiZN1yGclCzRJOWgz5HYfnqbvPq4tRu_8j7qT3sE22lgML8XYeuHNGNaiK24ebj4Or=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/9ed38e30-1bfb-409e-899f-4eda6e359866/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2Nh_XHoP-b0YUzDOQ_gGzQSo7J-EupBZjsqYXw_IF1VHc9roMTdinEOYC7rhRGB1p2gn3zmFjYvIx3VYh1nj8kYfxwHPPkMVI7jC58dgeBQmtukGiMoFlezsmMllbR47RDnBf3wsHbGBCWIVvdwdjEsxs-Zb3PJZQgfwCCBKiXFu0kLcSQLVj0=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard/UlYQ71XUYidBU--PgY94--Dx9J_rCTN28jFZexbZH3xcMtF63yEgMeehybp2VzefDB5qY5yCcHYJv_9IQ35Gy2HUmNnl7o7jfQL8R7Ie1BlYywgy4oXvdA==.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2wM9E_8hvlyqNbq6VkaTsXkptR6EqXQnqkQop9vCIC9fL4Ba8HJHmYLDVAECJnm5UCSE4j-p7NuJzMdsnQZEyiimlrWBs3Lvb3HVfm5l42ue80IFPYYdchvsYm3CMBg3HjDAlZfSCyz5e8cmHBO0RQj_PFg--xakFHDKaWElTDWFuqY-PnGzr2=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard/UlaMSN6C-2uMwAbbBDbRBJkbn0XZEccPCfJN3Mpf3N3Hym0u-jbZdvm8MEuxnNB6VM3Zrk5xKEuIml_S2JLP-ErRH-lKZBGfLkshnrxj3ViJodDd2rUb0Q==.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0UBrcG6i77TJdP58M5KL86ZrvCiyftsTt5Qfd9udMTZFADL7Pbw83AAIuwx576ufAG5tPSVq_OEJFfYneZNd9zqtdF139yDlYNjFEViIV0e57WoDzx16_dMfpYaC8QMxe4o1lYFFyA1n7Tbyi0_Ns9t8CWcZHq6pLyAASA5GQWVb4TfcKol2Ai=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://media.vrbo.com/lodging/127000000/126980000/126978900/126978851/5d34016f.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2uaOn4t28mWHm-Y4rrOxH0T1Tp-wjzhehK1_ayESq3RVEJ08p569AkZhMG_u-3OaPtswEpKKzCfA4D5YwPtDxfvQYFL9lDRx_XagZZQWzgwnE491qcTEzIneQd4pl85WddCdRNXLly3j_vzu7xssnQTHnFxqntbQ8jhbP-XakH4tPCBP501njr=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/853054401.jpg?k=19d88f7936c28cb33fda9d2674873877ebb1ea125dde37246956fe7c4426139e&o=&a=1538557"
+    }
+   ],
+   "overall_rating": 4.5093026,
+   "reviews": 43,
+   "location_rating": 3.9,
+   "amenities": [
+    "Ar-condicionado",
+    "Ideal para crianças",
+    "Berço",
+    "Aquecimento",
+    "Tábua de passar roupa",
+    "Cozinha",
+    "Microondas",
+    "Fogão (com forno)",
+    "Aceita animais de estimação",
+    "Proibido fumar",
+    "TV a cabo",
+    "Máquina de lavar roupas",
+    "Wi-Fi gratuito"
+   ],
+   "excluded_amenities": [
+    "Sem traslado do aeroporto",
+    "Sem sacada",
+    "Sem acesso à praia",
+    "Sem elevador",
+    "Café da manhã não incluído",
+    "Sem academia",
+    "Sem banheira de hidromassagem externa",
+    "Sem churrasqueira",
+    "Sem quintal",
+    "Sem acessibilidade para pessoas em cadeira de rodas",
+    "Sem estacionamento"
+   ],
+   "essential_info": [
+    "Todo o apartamento",
+    "Acomodação para: 5",
+    "2 quartos",
+    "1 banheiro",
+    "3 camas",
+    "70 m²"
+   ],
+   "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkQnZvlw4aSlL1DGg0vZy8xMW5ibXJ3OGg2EAI",
+   "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkQnZvlw4aSlL1DGg0vZy8xMW5ibXJ3OGg2EAI"
+  },
+  {
+   "type": "vacation rental",
+   "name": "Holidays2Malaga Alta en centro renovado con WIFI",
+   "link": "https://www.holidu.es/d/49258292?ref_source=google_vr&utm_source=google_vr_holidu",
+   "property_token": "ChkQ3f7r7aDSpftLGg0vZy8xMXNzZ2J0MDIxEAI",
+   "serpapi_property_details_link": "https://serpapi.com/search.json?adults=4&bedrooms=2&check_in_date=2027-03-12&check_out_date=2027-03-15&children=0&currency=EUR&engine=google_hotels&gl=pt&hl=pt&property_token=ChkQ3f7r7aDSpftLGg0vZy8xMXNzZ2J0MDIxEAI&q=M%C3%A1laga%2C+Espanha&sort_by=3&vacation_rentals=true",
+   "gps_coordinates": {
+    "latitude": 36.726402282714844,
+    "longitude": -4.421770095825195
+   },
+   "check_in_time": "15:00",
+   "check_out_time": "11:00",
+   "rate_per_night": {
+    "display_price": "€ 103",
+    "extracted_display_price": 103,
+    "lowest": "€ 103",
+    "extracted_lowest": 103
+   },
+   "total_rate": {
+    "display_price": "€ 310",
+    "extracted_display_price": 310,
+    "lowest": "€ 310",
+    "extracted_lowest": 310
+   },
+   "prices": [
+    {
+     "source": "Vrbo.com",
+     "logo": "https://www.gstatic.com/travel-hotels/branding/icon_1850600648__Vrbo.com%2528es_MX%2529.png",
+     "num_guests": 4,
+     "rate_per_night": {
+      "display_price": "€ 115",
+      "extracted_display_price": 115,
+      "lowest": "€ 115",
+      "extracted_lowest": 115
+     },
+     "free_cancellation": true,
+     "free_cancellation_until_date": "15 de jun.",
+     "free_cancellation_until_time": "02:00"
+    }
+   ],
+   "nearby_places": [
+    {
+     "name": "Calle Capuchinos",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "3 min"
+      }
+     ]
+    },
+    {
+     "name": "Aeroporto de Málaga",
+     "transportations": [
+      {
+       "type": "Taxi",
+       "duration": "22 min"
+      },
+      {
+       "type": "Public transport",
+       "duration": "31 min"
+      }
+     ]
+    },
+    {
+     "name": "El Gastronauta",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "3 min"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW04jy1lZd51wXBgx4HXUvKWSedmsqjzVJwYMmC0mG8LylTDl5B_5k9Gwj7iRHWZoH6h1347a-KXgSW1jwd7FB_OoWaZ8aQnRK5B0RP-BHRbR6goMXTbZxns8LKIooBrfEu0R0q9qZcStFrE3lWSOaXupNlg8-JFB5ZFpQ1S95eJUIxU1lXOOH4=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0Z26bspGIg5lUBFzygHJx6s3LijyGOFfSJizrhMIPlnJ6KAjxx2Yv-NWrQejF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sHrY9VmP2oVtSPacx5dpRpY0tdfs0O2klORT9A5pSgN-avBhQ3nG9m-EPX_aZ2GQFa_hO30Ey8reqqptTI0q_-8O4z5bQY1h2-P1Hqq-ZRW5xFS1RWzWlf-AoDMd7awtI-XJidwhi6vM3U9TtZlVaHA2EtdRIfQ"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW22S2SzWewOkl-x0y5crTUU2PmGC6sjxAGQydoJ9JMTQfrHlpTGke3x-KtQJtXxYq-9iST-UnRgU3fUImUYO-4S0-Vlg6LdAqIWWd8lXBOFRWLZ_9HCK3rqq03c_099V4G9V6jwkcK-7RjHwe-s5wtWZelROq7B8jviu_eB6hcbJy5s9JkxwMQ=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/50c9f143-d995-42d4-92f3-6df1072d13c8/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3IqVpbKtaf6d-V32fx2pHce_IAe5FYG5PwFD6UebDPD6jqXZqdpu40nuZ0_6--ZImNQT4AIF2VkSMXBdFpZChODpaut4hTNbYFql4nnmNdkdDWM1mWpp7nu-OV06TUs1OVsixsNgrZNptR8RwKHVlO4hRTxTQXTEUyjgf_1Fm54KEbwB0iC1MN=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0ZrYeN7wMS8FsxOBTRf55X4hnijGvjOJyxhhjRL6Cno6-6SBVi1Y3KKE30BzF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sHrY9VmP2oVtSPacx5dpRpY0tdfs0O2klORT9A5pSgN-avBhQ3nG9m-EPX_aZ2GQFa_hO30Ey8reqqptTI0q_-8O4z5bQY1h2-P1Hqq-ZRVRxAC18ADelYLkoDMd7awtI-XJidwhixy08pFMZzE7z6nDl-SChrg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1fiqvHlgB5GXy7HcU2I-RsZnhxWQ9dCr27hc1cclV9qXwgSMfxvXS3w0FsWwYnmwr2bqMGto-I23QIHrm0bJ7MYil3IfE2AAoRJOputyg69qxW7XeqWlnxeF1k8Yiya7TPUdU1BFhbNzeLaFH_r8khXrvVp3n0Yx2W7yCxvDxt3uO3Gd-DiWK6=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://cdn.hometogo.net/large/v1/533/e73/67649906d0516b18f720ed725e.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3SPmuiCVPYrzS5_wUdLNAEvAV2KxMJU7rBEkaZ-b8NjhOwpPbHRAS0qmZ5XTyvXJO2kX5ifhTyhS6dNII7WR0c1wod5sclBcb3Ec0kEvYkapuwo_-vSY5qV9VMSjQGvl0rNAte8gQxNLtOxiBd8XJSLPC9iVRwIuIynfucovFJe_sv8efjs5g9kg=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/d51db67c-5d40-4571-bae7-77b55633f7a4/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2qKaSBdeoDdEyBUQMmX7Agz4fzCr__xUnee_xflk-M_JoDrSi99zNMrxpMhR9H5vWrU2ruBUFniAwP_qpE-7wh-NowsvhoEgD69yMVLT9rJ6y5OwxGWmAuxPU--3AVGwPqhJf1-3F5BjRomAfG_zKrgvnQkSpDbtFClgVV_z5lRU3q7RFTTTOp=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://media.vrbo.com/lodging/90000000/89960000/89953900/89953868/52ebec92.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0hYtBtnWvaBliS59EqzrxtoWWD-NVdToZMh8SxQYUjIQRJlGuBAeg-TqTH-xqUj4YEKrWFK_gHJTbsWRR-5uC4-MSt8UNqBXAUcnYI4xb-3cwnCZl-MhgeMFdI9rk4WjoEpheRzQ4wx6JzHqfPJHZXqdzVCAQVCUYtq1bYn8A3h9iLwmweQwBpfQ=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/0aef7695-d68d-44dd-a1ee-c23271f63bc3/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0fl-QLknNBfBvFsyJt_Ws6d2Ik2o6jS2mQZMyjn8fNdjX6PUucS40aNCMBpn_Xy7WSa4KBlVg-Fw8mUKaPGAlOnOLa8lT0EVq16DBMrSs5W1vuMPyVXh249VCv_oRu_vYsJRwAsUU9RjrIFDNHZnAmZVaSbNVhHVX2traTTxqnGEy75_SSY53x=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0Zp7OTnigF6n8QbhilX7MXyReGsSb8PIC9hkH8E6jepLKHJCBo6ay9CnnTITF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sHrY9VmP2oVtSPacx5dpRpY0tdfs0O2klORT9A5pSgN-avBhQ3nG9m-EPX_aZ2GQFa_hO30Ey8reqqptTI0q_-8O4z5bQY1h2-P1Hqq-ZRWVkFS5oBzWmY-QoDMd7awtI-XJidwhiXyYfR1iNIipVUx8aI3KnUQ"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2XQwYqOvenLt-4YrWE5F0b6wdcSgrnR8mCj28idUFBV43ZOfOLh_ibzav1ruBt1VTVZ0ZNbIZlT-0X62UIptIyfFMfLI3n7-R1wIqjmTc0BhXkAL12RcLqHKVws37u_by5CLjRjymkNnwePN0W_iGYgYadl-YuQTbUv5R23mURh2Oe4tiw8PCSKw=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://media.vrbo.com/lodging/90000000/89960000/89953900/89953868/68c09003.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    }
+   ],
+   "overall_rating": 2.5,
+   "reviews": 6,
+   "location_rating": 4.5,
+   "amenities": [
+    "Ar-condicionado",
+    "Berço",
+    "Elevador",
+    "Tábua de passar roupa",
+    "Cozinha",
+    "Microondas",
+    "Fogão (com forno)",
+    "Aceita animais de estimação",
+    "Proibido fumar",
+    "TV a cabo",
+    "Máquina de lavar roupas",
+    "Wi-Fi gratuito"
+   ],
+   "excluded_amenities": [
+    "Sem sacada",
+    "Sem acesso à praia",
+    "Não é ideal para crianças",
+    "Café da manhã não incluído",
+    "Sem aquecimento",
+    "Sem banheira de hidromassagem externa",
+    "Sem piscina coberta",
+    "Sem churrasqueira",
+    "Sem piscina externa",
+    "Sem estacionamento"
+   ],
+   "health_and_safety": {
+    "groups": [
+     {
+      "title": "Enhanced cleaning",
+      "list": [
+       {
+        "title": "Disinfectant used to clean the property",
+        "available": true
+       }
+      ]
+     },
+     {
+      "title": "Minimized contact",
+      "list": [
+       {
+        "title": "No-contact check-in and check-out",
+        "available": true
+       }
+      ]
+     }
+    ]
+   },
+   "essential_info": [
+    "Todo o apartamento",
+    "Acomodação para: 6",
+    "2 quartos",
+    "1 banheiro",
+    "2 camas",
+    "78 m²"
+   ],
+   "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkQ3f7r7aDSpftLGg0vZy8xMXNzZ2J0MDIxEAI",
+   "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkQ3f7r7aDSpftLGg0vZy8xMXNzZ2J0MDIxEAI"
+  },
+  {
+   "type": "vacation rental",
+   "name": "Apartamentos Málaga 1",
+   "link": "https://www.booking.com/hotel/es/apartamentos-malaga-1.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-15572602&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-15572602_grp-2_gendate-20261202",
+   "property_token": "ChkQwYvqqay60tBzGg0vZy8xMW5obGhicDVrEAI",
+   "serpapi_property_details_link": "https://serpapi.com/search.json?adults=4&bedrooms=2&check_in_date=2027-03-12&check_out_date=2027-03-15&children=0&currency=EUR&engine=google_hotels&gl=pt&hl=pt&property_token=ChkQwYvqqay60tBzGg0vZy8xMW5obGhicDVrEAI&q=M%C3%A1laga%2C+Espanha&sort_by=3&vacation_rentals=true",
+   "gps_coordinates": {
+    "latitude": 36.72856140136719,
+    "longitude": -4.436928749084473
+   },
+   "check_in_time": "15:00",
+   "check_out_time": "11:00",
+   "rate_per_night": {
+    "display_price": "€ 103",
+    "extracted_display_price": 103,
+    "lowest": "€ 103",
+    "extracted_lowest": 103
+   },
+   "total_rate": {
+    "display_price": "€ 310",
+    "extracted_display_price": 310,
+    "lowest": "€ 310",
+    "extracted_lowest": 310
+   },
+   "prices": [
+    {
+     "source": "Booking.com",
+     "logo": "https://www.gstatic.com/travel-hotels/branding/61aadbe1-e141-4d2e-a831-b6a18727e130.png",
+     "num_guests": 5,
+     "rate_per_night": {
+      "display_price": "€ 103",
+      "extracted_display_price": 103,
+      "lowest": "€ 103",
+      "extracted_lowest": 103
+     },
+     "free_cancellation": true,
+     "free_cancellation_until_date": "15 de jun.",
+     "free_cancellation_until_time": "02:00"
+    }
+   ],
+   "nearby_places": [
+    {
+     "name": "Malaga Hospital Civil",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "10 min"
+      }
+     ]
+    },
+    {
+     "name": "Aeroporto de Málaga",
+     "transportations": [
+      {
+       "type": "Taxi",
+       "duration": "20 min"
+      },
+      {
+       "type": "Public transport",
+       "duration": "40 min"
+      }
+     ]
+    },
+    {
+     "name": "Fuego y Carbón - Restaurante Colombiano",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "10 min"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0Xy7rG2kG_HhMG2BhI4lnyt5esKvjxZMvun3abeawRdiUbPOlURie6jpllxlq5DYixFbvrKQ9mbSk0PYJIGzyLHES-hbLqMIHWSmA30E01P_x6FR7N9snnWCkw9HrkEi4N_p-7JZn9TzItVeAYhiWS4hFxGX2YTjyCi0eWfzvbzV5mxIU7r9kcNw=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard/UlaMSN6C-2uMwF5iruqJ49_O9IwbiHBjpef-Gl_upl5DsXaazIvUskr0ihE1QtoMx70w5AKj4qSRDhb8atTLcFSFIHDoegoqqRiMKysgoyvOqFT6wTnEbw==.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0U6qOD2NUVrfn4x1xJiOeErWGMKVZE5Tfih_kFjgaztzzTII9mFhDTRWAUL2ZRSkPNzHlNkbz5ebNyTDH0Z9NPBwQDkcHclWGL_tD8F9fbwHgOeGUcaujsXkYjkBnOF4V6xb1eEoDJ0BbXopNt97P2EjQyKZjppWCvtutp_nNDjY_83fvdg9CdHw=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard/UlYQ71XUYidBU2pBPidCY6wChF0bXqDcdbI2q8nftihYwJrYcJPAfB-dpAM0wK7orEoiFwuIpZkKYUzJzs4qITjtRgXqBiQ74l2Xr88uYdPn9ZuH_2A3eQ==.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW09AUrIWlJihVrUpk0QkRHKb3KWREapdrSP5h-CX-My9YUF1AkFoCEt0azI9TGDU8L79bFg8tPc7gtmB28yS3YQieC1ONOst54bI7GXDXD34E6LnCgJyPeDKXM3FHAh2GDuwqiFppIXE4zgjF10AkgF3qtaFmK_J86l-rLvudeOYUf2M9XW8pkl1Q=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard/UlaMSN6C-2uMwIjV9t_BFP4j3ePgYsJPhEscj26NQJuJcTF4uKk7WfX92snwJB-uCNZAAYxgrN64xgD6aZ16wnkkPxE7slYTGtdnfOM1x_DJFCzTz2Chsg==.jpg"
+    }
+   ],
+   "overall_rating": 3.75,
+   "reviews": 33,
+   "location_rating": 3.5,
+   "amenities": [
+    "Ar-condicionado",
+    "Berço",
+    "Aquecimento",
+    "Cozinha",
+    "Microondas",
+    "Fogão (com forno)",
+    "Quintal",
+    "Aceita animais de estimação",
+    "Proibido fumar",
+    "TV a cabo",
+    "Máquina de lavar roupas",
+    "Acessível para pessoas em cadeira de rodas"
+   ],
+   "excluded_amenities": [
+    "Sem elevador",
+    "Sem academia",
+    "Sem tábua de passar roupa",
+    "Sem churrasqueira"
+   ],
+   "essential_info": [
+    "Todo o apartamento",
+    "Acomodação para: 5",
+    "2 quartos",
+    "1 banheiro",
+    "3 camas",
+    "40 m²"
+   ],
+   "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkQwYvqqay60tBzGg0vZy8xMW5obGhicDVrEAI",
+   "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkQwYvqqay60tBzGg0vZy8xMW5obGhicDVrEAI"
+  },
+  {
+   "type": "vacation rental",
+   "name": "Sunstay Pedregal A Flat I Málaga",
+   "property_token": "ChoQ4J245Mb807aaARoNL2cvMTFudHExbjRoNhAC",
+   "serpapi_property_details_link": "https://serpapi.com/search.json?adults=4&bedrooms=2&check_in_date=2027-03-12&check_out_date=2027-03-15&children=0&currency=EUR&engine=google_hotels&gl=pt&hl=pt&property_token=ChoQ4J245Mb807aaARoNL2cvMTFudHExbjRoNhAC&q=M%C3%A1laga%2C+Espanha&sort_by=3&vacation_rentals=true",
+   "gps_coordinates": {
+    "latitude": 36.71962356567383,
+    "longitude": -4.367186069488525
+   },
+   "check_in_time": "16:00",
+   "check_out_time": "11:00",
+   "rate_per_night": {
+    "display_price": "€ 104",
+    "extracted_display_price": 104,
+    "lowest": "€ 104",
+    "extracted_lowest": 104
+   },
+   "total_rate": {
+    "display_price": "€ 311",
+    "extracted_display_price": 311,
+    "lowest": "€ 311",
+    "extracted_lowest": 311
+   },
+   "prices": [
+    {
+     "source": "Expedia.mx",
+     "logo": "https://www.gstatic.com/travel-hotels/branding/384478467102568077.png",
+     "num_guests": 4,
+     "rate_per_night": {
+      "display_price": "€ 104",
+      "extracted_display_price": 104,
+      "lowest": "€ 104",
+      "extracted_lowest": 104
+     },
+     "free_cancellation": true,
+     "free_cancellation_until_date": "15 de jun.",
+     "free_cancellation_until_time": "02:00"
+    }
+   ],
+   "nearby_places": [
+    {
+     "name": "Las Acacias",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "5 min"
+      }
+     ]
+    },
+    {
+     "name": "Aeroporto de Málaga",
+     "transportations": [
+      {
+       "type": "Taxi",
+       "duration": "35 min"
+      },
+      {
+       "type": "Public transport",
+       "duration": "50 min"
+      }
+     ]
+    },
+    {
+     "name": "Las Palmeras",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "5 min"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW24mIXTcoDb310AJQHHD3aA1UJ3Je4SFuE0vAH_LmN3G20OfKG9sx1Zv5cakdd6Oq2YgjDrbECw17xSYcZGA_xXX1i8WNTWHrGr9TZtMkqKIWkFbs79-POfhoQeHPvXV2JFzO2PBoGWAUiyuI_O12vP9SA4kiXzHvHbTC0gOxzBHkXIR6BkL5wJuw=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/134000000/133780000/133776400/133776314/aa02c6b6.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3FHe8m7dtXdIMtTyqjMgkGO9opXbQVDu2mufKeQbtREc_i4Ao9NMltEUGxxcLdWKAFQbDFZLyLRq6cg4uLa-4F_zU4p7AlfoUmJIal0wScvXYYzocWzL7dM988Y1SLpAVUNmiARDXoysFrSdo02MHt1ZGQjV1mG2LkTMRRtaJ4mb8FZGuJsdPt=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/134000000/133780000/133776400/133776314/6eb55ea9.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2RrzW_4YaDm_RBNrwMnpwpK1CdVN8MMEzd_fMyDf5Ao33N6IEsGfwZbw-riQpcVZJPMXTKl8Yp-mygLz4bfgdOaKmbhAFYQ69ukCCpWP6baIpT7eZ3HB2bbxVt-NEXAKuls_H5UyioRfv9HNDiSerhT6ENgPD6Lh0Dsga8iF27FOkF8xtnt2smBw=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/134000000/133780000/133776400/133776314/a20eb913.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1OitO_aXoQiaETY_k1SiQRrYItlX3lE9DCMElImv5B9apLe8ZLDNvMphJZrCD2BY6ySJSJE-XNGwSqby8a7WelvnOE3mz6V-twjQ_fTD8UaiOcRbzxN3doMmE5q4CY79wKWMRwkhSDjIHyh3FSF4MrxmGWqhOxdbS4LPpKMj7LHO2uEpq-9K7d-g=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/134000000/133780000/133776400/133776314/58173915.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3jV-InSLmLcf6Uww4bZhwIHx80BDz84uppCViiCltnFGRX00WUg0KHsSWBUitpwJoHNNqPNrYf9Xg9NJCee0n2SN5n2MEwRE8N5723-PORb4enitbYtly5sBKV46SztFSwTe3TZm-yz9aRU1VhXyYK-Yfb_BkWYy_qcGSWcddk73IGdnFkQgA=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://media.vrbo.com/lodging/134000000/133780000/133776400/133776314/99c420f6.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1QmAiwLagzGuyBfF2XoBhF-V2dEI0TZeriCc8_J7nE_4wQ-Z8wGqplrrZICldsQfm7AkML4fNwbZ-51D6Mo69PWGjrg8-qB1skWlyRGNmERaTNGA3WS9MkRgSRvK-FSYpr-mdEbzC6eGoZoJcj2fVilJ5EzHJ46czwtQqPWxhjI6RvhV9i_GL-GA=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://media.vrbo.com/lodging/134000000/133780000/133776400/133776314/684b6ece.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3kisVoHcX54toCOV_7Tlb3f3CsqsMstshpqqzxE_8lP9qwPEsQel0MqVNai93dvfBcZ0RhDroBpjdtSVDuyA3KovA4CSHkyq7N-jEU3E4NFbfTxMqyJ894bkjpnCe4tWPip8u3awoI1uxZMg5lvSB7nHtIRlNvy8r_rECtjnrzMDn36zGuKE-Big=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/134000000/133780000/133776400/133776314/6c8c601b.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1yAEEPyzCqFv7RXGIxx_kfQTj2wsQemoHIg5i1jfmbV3207MIKQfXCZ6Hy9ygcTWklcj-TYWB1mbtZFKEZLV6lcHf0IbfywKtl6zn3lWIaQK3cPhkJ5JRvTcU7oAxtGh9Ta1dL_cNOSLBGfYJQHd1HBs5TS4iMspMrqKHMY5o0aob5O8BYhV4S=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/672c53c2-6db2-4b4d-a6e4-b4e9a39877a0/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0wzrwer6t13ILyAEPpo9BW8FEYVDSai9WSoNNOtPqRPeCYRuqlGGJb_4E4GGWyBkuw4iUkstcqGFmYGrgR3WfCTc1GLqHaOR--AfO16xPT1b9E5f1fZEWVy5U4DVFleeYu32_UMF8L1s83q8zVDgyZH1dhlzU8a82UvpAxzubOOF5f1TUf8og=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://media.vrbo.com/lodging/134000000/133780000/133776400/133776314/726caef9.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    }
+   ],
+   "overall_rating": 4,
+   "reviews": 1,
+   "location_rating": 4.2,
+   "amenities": [
+    "Ar-condicionado",
+    "Aquecimento",
+    "Tábua de passar roupa",
+    "Cozinha",
+    "Microondas",
+    "Proibido fumar",
+    "TV a cabo",
+    "Máquina de lavar roupas"
+   ],
+   "excluded_amenities": [
+    "Sem sacada",
+    "Sem acesso à praia",
+    "Não é ideal para crianças",
+    "Café da manhã não incluído",
+    "Sem banheira de hidromassagem externa",
+    "Sem piscina coberta",
+    "Sem churrasqueira",
+    "Sem piscina externa",
+    "Não aceita animais de estimação",
+    "Sem estacionamento"
+   ],
+   "essential_info": [
+    "Todo o apartamento",
+    "Acomodação para: 4",
+    "2 quartos",
+    "1 banheiro",
+    "2 camas",
+    "45 m²"
+   ],
+   "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoQ4J245Mb807aaARoNL2cvMTFudHExbjRoNhAC",
+   "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoQ4J245Mb807aaARoNL2cvMTFudHExbjRoNhAC"
+  },
+  {
+   "type": "vacation rental",
+   "name": "Beautiful and modern apartment in the center of Malaga.",
+   "property_token": "ChoQreyJj-mZppDWARoNL2cvMTF6X2dfdHRnehAC",
+   "serpapi_property_details_link": "https://serpapi.com/search.json?adults=4&bedrooms=2&check_in_date=2027-03-12&check_out_date=2027-03-15&children=0&currency=EUR&engine=google_hotels&gl=pt&hl=pt&property_token=ChoQreyJj-mZppDWARoNL2cvMTF6X2dfdHRnehAC&q=M%C3%A1laga%2C+Espanha&sort_by=3&vacation_rentals=true",
+   "gps_coordinates": {
+    "latitude": 36.72456359863281,
+    "longitude": -4.427370071411133
+   },
+   "check_in_time": "17:00",
+   "check_out_time": "12:00",
+   "rate_per_night": {
+    "display_price": "€ 105",
+    "extracted_display_price": 105,
+    "lowest": "€ 105",
+    "extracted_lowest": 105
+   },
+   "total_rate": {
+    "display_price": "€ 314",
+    "extracted_display_price": 314,
+    "lowest": "€ 314",
+    "extracted_lowest": 314
+   },
+   "prices": [
+    {
+     "source": "Vrbo.com",
+     "logo": "https://www.gstatic.com/travel-hotels/branding/icon_1850600648__Vrbo.com%2528es_MX%2529.png",
+     "num_guests": 4,
+     "rate_per_night": {
+      "display_price": "€ 105",
+      "extracted_display_price": 105,
+      "lowest": "€ 105",
+      "extracted_lowest": 105
+     },
+     "free_cancellation": true,
+     "free_cancellation_until_date": "15 de jun.",
+     "free_cancellation_until_time": "02:00"
+    }
+   ],
+   "images": [
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0cLBxGo6docHz9AFhQi_QEKRAK9uYFnx3s542FMkvwpJRCmkrM-zlY9xxe6_mJiyr5HPt4O8vqhDxmy0SYwck02RHyBK3lmIcxJ9aSPVlu8zJLBxmiQd_ss0G-wC38A1MNla7MFhLukWMXUkyDQ-H8lV-S4sceSoipvD3TGTCPNMIHose_gFOM=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/32000000/31770000/31765500/31765413/98b22f16.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1w_zlXQygKmA5Wb_Q8ZWm_clBv8qIuWduqW_hVI7ymELG58QlQMEZJ2VH3mNDRKBS9PKQRvWprRoCeaz71savzJ8IgsyhgloIHtvCduOucpatLFyiRAZd6zgD0s1jIQBMCbPIaF-Lp2lKVZjUJ8m96jg0J3cxxOpDOJCbIVUTISOtDEwlM76-HAQ=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://media.vrbo.com/lodging/32000000/31770000/31765500/31765413/e1a3c0ce.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1YE2z5BQ625OO4_y_wBfqF2mGuizX7N4UdP2AJkvqvewZCQQYtO-oze3GBshv6jDoke9at9Aa_6AibNZXCT1YYVnkn6P0IKJnFzE7pHH_GCvZzfwry6Rd1RaiaursIgFyw7Xd7TYQf_ljrv86BvcA3VbbMJEUBsjZ5_XeepTpFZym1Q6pkP3G3=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/32000000/31770000/31765500/31765413/d99f9a91.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2xEp9BdFarjhOhVhq62d9sd-XSvgdV7OUGBPiSrpJxCG4DkVikdSgXkqmLetjfCCoRv7CZQEz1cqnF72S3MUxlVIEmRpTBtblM3uZf3BOgL0oBkCXdhDtdHLXeMw8xQZYhS8ukl_Jo8E90g3EvFfW-dcjPqWzP2Jr7wvIRhsMzblcc1-OprYvg=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0Z37DngQYN8mwzOyC1Yaly9w_GpVbxMoqcgTDqC7fVipKkIi5J5pHrK1bWBzF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sHrY9VmP2oVtSPacx5dpRpY0tdfs0O2klORT9A5pSgPmUvBhQ3nG9m-EPX9zU2Uo_a_hO30Ey8p3nq7VfaEu_-8O4z7ydYnZ6s_xHtuGZRXY4AxR4BzSmd-AoDMd7awtI-XJidwhirVkiKEYVy-MWq69o30X4bA"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW02eDkWgOjOuzYP62cY7wcjTvLfd1q8PLtWV1Vek433wD2cNkTeqZTxg2-oqxETnQpPzSHDJkRX6Thr66o7K8c7R-CfBxH-Q0um1LBqF9Bk2R35LTYD8UDIcsxBBdV9IutvFgVo48VzbgkmEMQtdtShyebzgzLEjq8tlmp0fI7FfAvuOui8axBPOQ=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0ZjJe5viMC90IjbzbXXZ922xbblmTTRKv9vzf9CYLpt4iHLzZ2yLbCNnbtejF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sHrY9VmP2oVtSPacx5dpRpY0tdfs0O2klORT9A5pSgPmUvBhQ3nG9m-EPX9zU2Uo_a_hO30Ey8p3nq7VfaEu_-8O4z7ydYnZ6s_xHtuGZRXVkFC1aAzWmf-EoDMd7awtI-XJidwhirefhBtXO8QNkwKsTclBtCg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3gyzuoRzd2UGbaqwNIpIY_HcQUhftsvL88CJzyuBAUMj9D_hlAjuGhfpnQw3NBynAbzDjpeoPthj2JnYXOR85SpsfcIhrfdhpxt8SDwxHevFwDcGhc31QPwPtCn6FgQkPo9MNKMBWKaVLqqDSTQoGlOp_ykOglzycbYA1felUFlyNA0HbqagtP=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/32000000/31770000/31765500/31765413/bf97e683.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1kTwd3_pBSrfAfHwDG9mO4VsPuk9oPifMBiCY4gISSVnkK6kPfKnzAnmtJL_3_EKEf2G_ueGsVyVP5WTIueMa_8U-S265CXoIKMLO6s67FAKuuVqqal9-zbjqO0EPMJ3-fr_h2_z_JBU1uCrWnZZi8sVN_VR2wMUdJg634OU5Kbg9c70glUmQ7yA=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/32000000/31770000/31765500/31765413/fd746c11.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0tBIyW-zbRhI74ma8rUD8WCnjTgpL6L2q_v2jM67JWpk0Fojv65tBET0Z9DOBV2V8LSb4lyUTiopqejCPdkAB4117zTk2H0Se5TYaa4Kat4pZ-lr-E5Ru26VkO1Mms5-uikuHEdSl3GbURiVPue4UlU80Gk5cu6_eIsA0v8B5YgmS3HZ82SWM=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0Z28Wwrio7734AaQemXMMS8B7u7HbQBIiSnx_BCqihheTmPQhjp6y6MnD0PTF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sHrY9VmP2oVtSPacx5dpRpY0tdfs0O2klORT9A5pSgPmUvBhQ3nG9m-EPX9zU2Uo_a_hO30Ey8p3nq7VfaEu_-8O4z7ydYnZ6s_xHtuGZRVhwFxR3EzeYa-AoDMd7awtI-XJidwhikP3bQYp4SO_3UWjIfxJsKA"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1vkjOJklna720Gv9f1Ol48Vw4i0bCsP2Mi2cH1Fvbb06E-KFulSM2MlSfinfKK7ProBcJSWptHhge2lsU4cy4KLa__prUC7jivhbHMEoaVWgUqpPP6vhRvqu5W8ujeWONN32i1QtRUBSNerYAPKaCYCWxbRG0o0U6aFG8Iwxd-oo_yHFy049uJVA=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/32000000/31770000/31765500/31765413/2f14e3a3.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    }
+   ],
+   "overall_rating": 4.4,
+   "reviews": 109,
+   "amenities": [
+    "Ar-condicionado",
+    "Sacada",
+    "Elevador",
+    "Aquecimento",
+    "Tábua de passar roupa",
+    "Cozinha",
+    "Microondas",
+    "Fogão (com forno)",
+    "TV a cabo",
+    "Máquina de lavar roupas",
+    "Wi-Fi gratuito"
+   ],
+   "excluded_amenities": [
+    "Sem piscina coberta",
+    "Sem piscina externa",
+    "Não aceita animais de estimação"
+   ],
+   "essential_info": [
+    "Todo o apartamento",
+    "Acomodação para: 4",
+    "2 quartos",
+    "1 banheiro",
+    "3 camas",
+    "90 m²"
+   ],
+   "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoQreyJj-mZppDWARoNL2cvMTF6X2dfdHRnehAC",
+   "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoQreyJj-mZppDWARoNL2cvMTF6X2dfdHRnehAC"
+  },
+  {
+   "type": "vacation rental",
+   "name": "Apartamento 'Heroes De Sostoa 3' com vista para a montanha, terraço privado e acesso Wi-Fi",
+   "link": "https://www.holidu.es/d/53660007?ref_source=google_vr&utm_source=google_vr_holidu",
+   "property_token": "ChoQ2cLXvcPWtPOWARoNL2cvMTF2bTBmajB4chAC",
+   "serpapi_property_details_link": "https://serpapi.com/search.json?adults=4&bedrooms=2&check_in_date=2027-03-12&check_out_date=2027-03-15&children=0&currency=EUR&engine=google_hotels&gl=pt&hl=pt&property_token=ChoQ2cLXvcPWtPOWARoNL2cvMTF2bTBmajB4chAC&q=M%C3%A1laga%2C+Espanha&sort_by=3&vacation_rentals=true",
+   "gps_coordinates": {
+    "latitude": 36.708831787109375,
+    "longitude": -4.434439659118652
+   },
+   "check_in_time": "15:00",
+   "check_out_time": "11:00",
+   "rate_per_night": {
+    "display_price": "€ 107",
+    "extracted_display_price": 107,
+    "lowest": "€ 107",
+    "extracted_lowest": 107
+   },
+   "total_rate": {
+    "display_price": "€ 320",
+    "extracted_display_price": 320,
+    "lowest": "€ 320",
+    "extracted_lowest": 320
+   },
+   "prices": [
+    {
+     "source": "Vrbo.com",
+     "logo": "https://www.gstatic.com/travel-hotels/branding/icon_1850600648__Vrbo.com%2528es_MX%2529.png",
+     "num_guests": 4,
+     "rate_per_night": {
+      "display_price": "€ 106",
+      "extracted_display_price": 106,
+      "lowest": "€ 106",
+      "extracted_lowest": 106
+     },
+     "free_cancellation": true,
+     "free_cancellation_until_date": "15 de jun.",
+     "free_cancellation_until_time": "02:00"
+    }
+   ],
+   "nearby_places": [
+    {
+     "name": "La Isla",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "2 min"
+      }
+     ]
+    },
+    {
+     "name": "Aeroporto de Málaga",
+     "transportations": [
+      {
+       "type": "Public transport",
+       "duration": "15 min"
+      },
+      {
+       "type": "Taxi",
+       "duration": "16 min"
+      }
+     ]
+    },
+    {
+     "name": "El Tapeo",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "3 min"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0PIZezKGuM73O0DTPZVGaWYSGwp1nw9c6fXUlhjbVKYeLK8p6C5iEwRFmfmzRp4gDq9kUsR-8rXn6hdscBJHecVnGY_2Kp05iF7V-WjRL-3w_KXK_Fr4Ptbuf_485tBRg0xf1-1KwmdRrxguYXwwQMB6dfLGfWq0hjgF2WQuHXY-fK-vfOqOhs=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/b3352e96-b028-484e-956e-fbb4a85f16a0/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1CWiU_S9eOGdtZOdLGGGh-KjPdSco9lsvfi_hgVWPFiaavScNCA4u972fW8_sEmPcFsh2kpZQwHiGigsHsZK0HdKhHwKv0QAKogdYXOfZL4qaCDn6kT6XRmukpvfNOAlQwuL--vmJ2Cq5M79Z3Vx0UQiyM3KWviRtStbkEOo9cXmh1Y1YMHAzg=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://media.vrbo.com/lodging/97000000/96660000/96650400/96650304/798e26e1.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW31PaRix_MS7QsN25caK2xd3eKbDnO-s2IqEuFEls5rGugUvIpAz89plw6bKGPn0rXcJRwdfQOvtKB05sF5Gxq9c0eET3Jw8Hl7Rc-0W97sKdFgsv09gQPZ2aKYKidq36TzaWNRWnhhwnxbR-QtuO_Em6KX3zCPMO6QEG-VTJbMZ5qKa6xBBQ2G=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/97000000/96660000/96650400/96650304/2086bc8c.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0y04iGiVOu2SXqyNqkSkqukhrMGbWK_STn2VoUi0rGGH3Onq0lTt01zFppF24vJWnq4HWE9BbBQbs8niqMCtCV97McHZEFBi_Wh3xOxR2aknA-kimEOCWJ0CiEy4QmxKDfMBxcoUw8oFJpNcHcWHJQ4IJkUWCky6Xeq8o31GmlkxLPpC-cTyXNvg=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/4fa32748-fc35-4e7e-b859-8cce6d76004f/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2lBMeSyJqlia3hdi79g0v_CeomEyqtNj3QpqhB--y37K-RatYsw6UKAvfKBFn6gwY_EOofKNvVR9-R3WbX2fie_ZbW4gsa2pikZQ3hYKyYFoncGObEV67dLs72ZM3K3s6VFBzQt9AXW12R15ENtZZs0gn9CJxV_sHHuCqdFP3B5U-cAxU3Qg=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://media.vrbo.com/lodging/97000000/96660000/96650400/96650304/805397bb.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2eIpztSWaA5blxuKjchCNj2GxOMNh-vHGgVMqbDT6yMB4t4IdWDAWUGwrrEXa1V2jply3a-1KPPmc6sjRz2xuw794W9nfA3JXA1n70jNow_3MJoFeGUacrgEKu5mDe_DAS2aIfbIRVb7nnECNWEG4d2b-xSIh-3HwTK7Bs65WGY_ks9hiBDNs=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/17ccc722-8af4-4d46-89d3-deb562d11b10/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3nAqtLL29S6nYloS9orA74InaEAvlpx0hY15TG2IXxnUSd3dl_aCD_gCpCiai6PhXuNSzKBOiKZP5BGFeq84D3intNteXty5VbzKDz6arvDX0whNcaiZYoEout3bsIef_CPinbgKyvRiHJOsaCueZ_Lfg4WOeH8E94EYmLbxMJuc_LAG6sgcMQ=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/66dc25fb-eb9a-46bd-a3f9-113e9c3c9568/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW081S2jC5YWh97-ijQaEjlbsWSKGOMk76LDoAklxjxCktURjrY0VD17I3s-XT4WYRsoH8grJ42nISt2arddWfCAV98azkuJbey43Cmxjd52CthuUONsBK6DRxZi5d6OSavOM2RQOJCIv7q9ku5gORQWr9VDI_whIraEvlb0MEnxfr-dP0wCpq10=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard/UlaMSN6C-2uMwCQET9lrUTGeB0OfjP_4V7Tx8LcdIDrYcOkjmq_RAQfjgeiP7Q_llWuhb_Rx6JT--cPG-V3JGgZvnbBnNUdXEwdeG02v2_GUe7hEUAk5Qg==.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1pBMCwGW5SLnGRIAotHR1xx5xQl8AklM8rLX1_Ls4Ly26mioXvxURqHWOaJ255bcY8MjO7CV3q3105ADBKg__DOS-t_SjUvk0bAWgfFYq9SA3vX_dEqAdysSrm-iuScTjLpqQNECtbCUZDxIkYIBlsI3LuvmLcoiP7ydDoTfy2AXepKBnycBii=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0ZubGSkHsG12cgMwWFfK55xhLO8k78Rbqz_hPhGaLThOqQIwJ7zZfmE2PkDzF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sHrY9VmP2oVtSPacx5dpRpY0tdfs0O2klORT9A5pSgN_evBhQ3nG9m-EPX_qe2VoFa_hO30Ey8rutq6VTLkuv-8O4z5rXYmZ29f95squZDW46F0t3WSClbL4oDMd7awtI-XJidwhiIi4HmLh9FTIN8pvtH3njLg"
+    }
+   ],
+   "overall_rating": 3.1101384,
+   "reviews": 434,
+   "location_rating": 4.0,
+   "amenities": [
+    "Elevador",
+    "Tábua de passar roupa",
+    "Cozinha",
+    "Microondas",
+    "Fogão (com forno)",
+    "Proibido fumar",
+    "TV a cabo",
+    "Wi-Fi gratuito"
+   ],
+   "excluded_amenities": [
+    "Sem ar-condicionado",
+    "Sem sacada",
+    "Sem acesso à praia",
+    "Não é ideal para crianças",
+    "Sem berço",
+    "Café da manhã não incluído",
+    "Sem academia",
+    "Sem aquecimento",
+    "Sem banheira de hidromassagem externa",
+    "Sem piscina coberta",
+    "Sem churrasqueira",
+    "Sem piscina externa",
+    "Sem quintal",
+    "Não aceita animais de estimação",
+    "Sem lavadora de roupas",
+    "Sem acessibilidade para pessoas em cadeira de rodas",
+    "Sem estacionamento"
+   ],
+   "health_and_safety": {
+    "groups": [
+     {
+      "title": "Enhanced cleaning",
+      "list": [
+       {
+        "title": "Disinfectant used to clean the property",
+        "available": true
+       }
+      ]
+     }
+    ]
+   },
+   "essential_info": [
+    "Todo o apartamento",
+    "Acomodação para: 4",
+    "2 quartos",
+    "1 banheiro",
+    "2 camas",
+    "60 m²"
+   ],
+   "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoQ2cLXvcPWtPOWARoNL2cvMTF2bTBmajB4chAC",
+   "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoQ2cLXvcPWtPOWARoNL2cvMTF2bTBmajB4chAC"
+  },
+  {
+   "type": "vacation rental",
+   "name": "Sunstay Eslava Flat I A Malaga",
+   "property_token": "ChoQ-sjer_nY-uzaARoNL2cvMTF6MjFrM3RybBAC",
+   "serpapi_property_details_link": "https://serpapi.com/search.json?adults=4&bedrooms=2&check_in_date=2027-03-12&check_out_date=2027-03-15&children=0&currency=EUR&engine=google_hotels&gl=pt&hl=pt&property_token=ChoQ-sjer_nY-uzaARoNL2cvMTF6MjFrM3RybBAC&q=M%C3%A1laga%2C+Espanha&sort_by=3&vacation_rentals=true",
+   "gps_coordinates": {
+    "latitude": 36.72810363769531,
+    "longitude": -4.4355292320251465
+   },
+   "check_in_time": "16:00",
+   "check_out_time": "11:00",
+   "rate_per_night": {
+    "display_price": "€ 108",
+    "extracted_display_price": 108,
+    "lowest": "€ 108",
+    "extracted_lowest": 108
+   },
+   "total_rate": {
+    "display_price": "€ 323",
+    "extracted_display_price": 323,
+    "lowest": "€ 323",
+    "extracted_lowest": 323
+   },
+   "prices": [
+    {
+     "source": "Expedia.mx",
+     "logo": "https://www.gstatic.com/travel-hotels/branding/384478467102568077.png",
+     "num_guests": 4,
+     "rate_per_night": {
+      "display_price": "€ 108",
+      "extracted_display_price": 108,
+      "lowest": "€ 108",
+      "extracted_lowest": 108
+     },
+     "free_cancellation": true,
+     "free_cancellation_until_date": "15 de jun.",
+     "free_cancellation_until_time": "02:00"
+    }
+   ],
+   "nearby_places": [
+    {
+     "name": "Malaga Hospital Civil",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "10 min"
+      }
+     ]
+    },
+    {
+     "name": "Aeroporto de Málaga",
+     "transportations": [
+      {
+       "type": "Taxi",
+       "duration": "25 min"
+      },
+      {
+       "type": "Public transport",
+       "duration": "40 min"
+      }
+     ]
+    },
+    {
+     "name": "La Grillera Malaga",
+     "transportations": [
+      {
+       "type": "Public transport",
+       "duration": "10 min"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1LlSY_bJqr4XtvjbSSyA6ZYbjTtDv_RKimsZ5WtESYPT62Piqh5l86qxYLTnSTzwHHR8D4rEI2XAEZ51v6jz7sXl9mfCERE2IUICsssfj_rv7vIH7TJ7S2pIlXkqox-ENlv4wOyRVMc2__ns4XU9aRba3pjhe3J-mKvn1RNfusHQfptEW4lJzArQ=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/115000000/114210000/114200200/114200123/1e6870c1.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW26fD-RWfEaDiG0y4uKU0Q95I8zV1sQTkvlo9zYtbiEs4SC0-yIde5BrBXWykRQnSPI5j4ieYFPZYNmc8Wmvu3rfcQAKUZWmK0yHFL1-wQgr6B-1WEyvQQIi8hjOBL_ds-ivVgdXmfPkuBJ6LeaJ5ZI09wP7NaqWtxM-D0mLOdOI2cJbXhHRQjGlg=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/115000000/114210000/114200200/114200123/d9f7af4a.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3KI_qxkHiXvQitCDHICnFCDFXkqkSDAu5XCgzsDsvVRK-U0raPZrE0FmnPHrteMn0k_jqBlXCr5tw6RDqkfNY1DoaKHs_Xqh0NtFsHvHirtEA7xaeBC2v6JbarzRrAzRfhKXoRK4p-cMmHi7BI-rRhUpKMIZj6znaaM50tnTwGweoi4XLmJTM=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/115000000/114210000/114200200/114200123/1787ed98.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1N63r_vJjbdjGEWwWxVvOVzDhAvfz_ye58qXam9OgpCOKcH0aS04aLkpXu7MktqT7Jq6SaGS1YkgvgfxdXiD0xiUpDm18Smz2fcgKw2dvh99RUvxKzPIryDD8YLzDclpoksalyYJfAvSqUWcLvlcMwx17TlJSmbsVQ8GQ-itJUaD037H9B7Z_X=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://media.vrbo.com/lodging/115000000/114210000/114200200/114200123/f68cfa5b.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2zykRUr3VYcfqOgXnhmkDspObSzt_YsUL7JqA-f8Wc2zKoowA0Z-_y-URLWx8wSlArhqyPNaLagqiz2zW_sVah0CEq79h6UvISa4Oa9wwHwoYGI6jqQ8aPEwpZbZXg83_kaqB4N85SAFZRN8jaCVaa7aN-UYp-oz4sIrqx0LSOwFPqTikacJo=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://media.vrbo.com/lodging/115000000/114210000/114200200/114200123/196eeafa.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW226SZlO4RHCCS7o9HrmbF7JnPcDFobDCyyTEcrULajaN-l49wBIQ-wIlhnCzG3upNLqfw26LaUlJ64UW6OjDg4P0O2VzawgHnKnYDwfZeqJB3pjCqfg69x_IlX5jw_sFRYknD5ja7GtsvFmcl92zSwwGLbPEfDQvrzdnkLFykKRdFVoV0qVGz8=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/115000000/114210000/114200200/114200123/2b917c77.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2AbaDpn7QSjKUpidAxL-U2AM-dhAZjfR_kqbmVUEM0_4-SLz1rMu9IdzKmH3sVyOpSeeqTo_o5yNGiNNAaCjg2moIqylAYC87TsRT13n7gjgOqgaH_NpbCMrOTS8OZ2q2nZqsxL78cUHZJjWlrA_YIcg4iNlkgFrie6A_UIpmeUa8nb80PhiFQcQ=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/115000000/114210000/114200200/114200123/893eebba.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2g6U1NkGgjlSDBTnMaVZinJte7HG9wY9IMrH1T-0wtRsW0hDGda0eCCLrEaIzTw02CpNyy8sLbXX5RE1rArgalRMZBAVZVvidH8nh6cQHI0aul5Kl0WERvkpsusjn-bRZt1UL9CRrnqVINVTkni6bJoZTKg-NgMWTo7EE9-1yn077esFSRy3Wa=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/115000000/114210000/114200200/114200123/c0cb9618.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2Zt4ucE9BtAhm2NOQxS5SwcFHaXZi6E_FgGtdB4HdrujgP50tc7SUuDcZSWSAKqPAjt7I9-kIh6m4YeLKkLgiaussDvY6QJZEPddlkKIOTi0ksesT9meW8Rhneo_NLPFAaXJ96sEGoEwEvdL179CtjBV5MCbK32cuGwY2O0myzhXHoQY8u9ZgCmw=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/115000000/114210000/114200200/114200123/affea40b.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    }
+   ],
+   "overall_rating": 2,
+   "reviews": 2,
+   "location_rating": 3.6,
+   "amenities": [
+    "Ar-condicionado",
+    "Tábua de passar roupa",
+    "Cozinha",
+    "Microondas",
+    "Aceita animais de estimação",
+    "Proibido fumar",
+    "TV a cabo",
+    "Máquina de lavar roupas"
+   ],
+   "excluded_amenities": [
+    "Sem piscina coberta",
+    "Sem piscina externa"
+   ],
+   "essential_info": [
+    "Todo o apartamento",
+    "Acomodação para: 4",
+    "2 quartos",
+    "1 banheiro",
+    "2 camas",
+    "46 m²"
+   ],
+   "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoQ-sjer_nY-uzaARoNL2cvMTF6MjFrM3RybBAC",
+   "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoQ-sjer_nY-uzaARoNL2cvMTF6MjFrM3RybBAC"
+  },
+  {
+   "type": "vacation rental",
+   "name": "Holidays2Malaga Los Negros RoofTop for common use",
+   "link": "https://www.holidu.es/d/57918926?ref_source=google_vr&utm_source=google_vr_holidu",
+   "property_token": "ChkQvP61ka6U-bFdGg0vZy8xMXlucjR5N215EAI",
+   "serpapi_property_details_link": "https://serpapi.com/search.json?adults=4&bedrooms=2&check_in_date=2027-03-12&check_out_date=2027-03-15&children=0&currency=EUR&engine=google_hotels&gl=pt&hl=pt&property_token=ChkQvP61ka6U-bFdGg0vZy8xMXlucjR5N215EAI&q=M%C3%A1laga%2C+Espanha&sort_by=3&vacation_rentals=true",
+   "gps_coordinates": {
+    "latitude": 36.73676681518555,
+    "longitude": -4.411778926849365
+   },
+   "check_in_time": "15:00",
+   "rate_per_night": {
+    "display_price": "€ 108",
+    "extracted_display_price": 108,
+    "lowest": "€ 108",
+    "extracted_lowest": 108
+   },
+   "total_rate": {
+    "display_price": "€ 324",
+    "extracted_display_price": 324,
+    "lowest": "€ 324",
+    "extracted_lowest": 324
+   },
+   "prices": [
+    {
+     "source": "Holidu",
+     "logo": "https://www.gstatic.com/travel-hotels/branding/11990325038571485069.png",
+     "official": true,
+     "num_guests": 4,
+     "rate_per_night": {
+      "display_price": "€ 108",
+      "extracted_display_price": 108,
+      "lowest": "€ 108",
+      "extracted_lowest": 108
+     }
+    }
+   ],
+   "nearby_places": [
+    {
+     "name": "Colmenar - Los Antonios",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "1 min"
+      }
+     ]
+    },
+    {
+     "name": "Aeroporto de Málaga",
+     "transportations": [
+      {
+       "type": "Taxi",
+       "duration": "21 min"
+      },
+      {
+       "type": "Public transport",
+       "duration": "50 min"
+      }
+     ]
+    },
+    {
+     "name": "Mesón El Buco",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "10 min"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW05brqn_yyJHL8e0pokDqejDWU_EGuQqx6wl9K1XkTUJx1VsREX6UKiwUhXbNlUK7FkrOQxPCGh9WZkDDqh9No5Iruf7QhgGlzKLfLOGJBgqHUFP5Cp8ZaJQOlXmy_FLsf_JE8NwEFJD9AReBxcSSSw0kFTkqweQmn9VcNSjZNcUM5qno7PPuepew=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/ac967f74-746e-49f8-be87-6c26c6381270/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW13o5bugmfpWtVg-vdQxSyRFdLZXxIF_LqkejgC1elM71XGxzcBXxJvafsGf6qDbmCHJA4_qlXDNSzichc3RPnxL-L1BhwinlPujQ6vSknCWxWdqos1ltIsZu-u4TL5SH4fIaZQbUwMMTkMfcwc_Ai42MXuhFCckMLu1zsQWADeroaDs48P2KYJWg=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/190b4f4c-165c-4147-901b-8ccf4e92e1c8/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0YhG0jW2w6_gDS_Gjrv94pZxx4-7T_zLPZSSo9XSEkAlQrbieTczBAtN0iYWtQ6cPhnRD5D8z-lc2PoAMGiQT7v-CCeBw3zNKix15Uwqm2eN6Vs8lsGT9n-1lW4lSJIGe6CfnfSlFxWNmQHcIeMRUdvT_ZZ4pz9XALRC1ODOAL4LW_qswpMTy5GA=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/e6206c18-f444-4f3e-824b-2c3e1657fa33/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1ookbsqgX6306eb9RIMi-zscrXa14r1X3Y5qfgyiXM077Kegr8VzIIkwc-XIwGVKSBtsiwAZMxFoNZKaMK6CpMWvCD1r6ecAY5EYJD40nEHokZVGJCn4RHaMh9vEo-GHyF2AAGa-GITNY-t-62l1a19hMAB_SBUudlxhlYJ2RNT_wPOe9JurSw=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/2f3e561b-2888-4478-b4c9-99729e6f4a1d/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3lguc5ML0XDQV3IGih-0XaB99Z4-deoUfDkjB-dqsaszX99CAwXT_cIw9B4CO-NNJb3jqEmTfvT-vaMQfqEqTgAtBYkiTjXdfEODGkLwHk0X63DAk9HniAKTQx7VAktB9-xG3tLtdLgNr-rp2mllRUoIBq88Kmo9bHUhPREAYKXzr6Eit6u1KFoA=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/7f8ef863-29e3-4c04-929b-408392ad7939/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2DKf6M7Bl30L7YzGgEkEBsgjX7NfvHlWtg1aMJhlBJSZavCX1OfeXDF5qxZTDfYV0MAwHZx0hJ-2rgV4gnyWceHKL-yXtbamlun6p7NKmcFbMV3NQfjaWHB8E6_CWMYoj3YjdxY24RmUTB5cBE18_ly37DF6XJOg-xOqsO4y_K0ixfkpEc2PX1xA=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/f35bfbb3-b825-490e-93c6-2a392b13c7a6/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1q7gMBONHZjz9JKxnVxRbtkga4wzeeaBXTPV4z6Xx7YKqbcvb-cGktMT5ksmjAh5YzX5jQYKG-OQ8tAoGVW5b98GqudXeCpUZib650NaWJyw33-lelUvcsiFWL3l9Ely0cN9aZt6Rn5OavhJqJGER1k8rSdxpDNK-KAz4SKWv94H-Jbqx4BFCi=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/0218c539-bd6f-42e5-a776-c752b301db6c/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2rB9EQo76uAd9f8rJZKLlSF8Cj8TD6s3jnJUZijaSzSpjfkL0zq-ZFP69e5DLCZ48GOdxP3IcIVb4COJx6lxJUxlHfkszCHYIZrb-dlw4UwYc0BURyvX-pCzebADL-DqZbM4CZiXBvn2AQEP3VAnfRX8iM0v32_4RyDSyYG2tuyCqTs1iWrGLPzw=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/9dc5435b-6d52-4b40-b834-e879d84ae13d/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2oF_tsYmo_KmxE6fnaBksbzF-l2jUtqpJwoJtiJLq4Xgl2X3IvWUy7rMNz_43HICv0Z32GMEhyj6JvD5f6t2lBCs7vjTNOhpcLVAWgjSQJoo7FUaVS2TST83dy6TXYPMwLq_1XPnHYAzIxKMBrTrLrQtdSdifiGPLISdTFlx_qcr1g8YQNxXgygA=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/65356769-628c-447e-8c8b-3392859f5ca0/l.jpg"
+    }
+   ],
+   "overall_rating": 3,
+   "reviews": 2,
+   "location_rating": 3.5,
+   "amenities": [
+    "Ar-condicionado",
+    "Sacada",
+    "Ideal para crianças",
+    "Aquecimento",
+    "Cozinha",
+    "Microondas",
+    "Aceita animais de estimação",
+    "Proibido fumar",
+    "TV a cabo",
+    "Máquina de lavar roupas"
+   ],
+   "excluded_amenities": [
+    "Sem acesso à praia",
+    "Café da manhã não incluído",
+    "Sem banheira de hidromassagem externa",
+    "Sem churrasqueira",
+    "Sem estacionamento"
+   ],
+   "essential_info": [
+    "Todo o apartamento",
+    "Acomodação para: 4",
+    "2 quartos",
+    "1 banheiro",
+    "2 camas",
+    "50 m²"
+   ],
+   "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkQvP61ka6U-bFdGg0vZy8xMXlucjR5N215EAI",
+   "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkQvP61ka6U-bFdGg0vZy8xMXlucjR5N215EAI"
+  },
+  {
+   "type": "vacation rental",
+   "name": "Málaga Apartamentos - Nuño Gómez, 24",
+   "property_token": "ChoQpNietdrz-MmZARoNL2cvMTFrajVwbTR0cBAC",
+   "serpapi_property_details_link": "https://serpapi.com/search.json?adults=4&bedrooms=2&check_in_date=2027-03-12&check_out_date=2027-03-15&children=0&currency=EUR&engine=google_hotels&gl=pt&hl=pt&property_token=ChoQpNietdrz-MmZARoNL2cvMTFrajVwbTR0cBAC&q=M%C3%A1laga%2C+Espanha&sort_by=3&vacation_rentals=true",
+   "gps_coordinates": {
+    "latitude": 36.72325897216797,
+    "longitude": -4.424610137939453
+   },
+   "check_in_time": "15:00",
+   "check_out_time": "11:30",
+   "rate_per_night": {
+    "display_price": "€ 108",
+    "extracted_display_price": 108,
+    "lowest": "€ 108",
+    "extracted_lowest": 108
+   },
+   "total_rate": {
+    "display_price": "€ 324",
+    "extracted_display_price": 324,
+    "lowest": "€ 324",
+    "extracted_lowest": 324
+   },
+   "prices": [
+    {
+     "source": "Bluepillow.mx",
+     "logo": "https://www.gstatic.com/travel-hotels/branding/190ff319-d0fd-4c45-bfc8-bad6f5f395f2.png",
+     "num_guests": 4,
+     "rate_per_night": {
+      "display_price": "€ 108",
+      "extracted_display_price": 108,
+      "lowest": "€ 108",
+      "extracted_lowest": 108
+     },
+     "free_cancellation": true,
+     "free_cancellation_until_date": "15 de jun.",
+     "free_cancellation_until_time": "02:00"
+    }
+   ],
+   "nearby_places": [
+    {
+     "name": "Puente de la Aurora",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "2 min"
+      }
+     ]
+    },
+    {
+     "name": "Aeroporto de Málaga",
+     "transportations": [
+      {
+       "type": "Taxi",
+       "duration": "23 min"
+      },
+      {
+       "type": "Public transport",
+       "duration": "42 min"
+      }
+     ]
+    },
+    {
+     "name": "Casaamigos | Restaurant in Malaga City",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "4 min"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1kBFbMQ4TF9inEZ_9jo-uMtMctEmWieuJadumWyd1SSV7y0-Kbee5iLIDi0vTVhwV_CIii26GkZcOF7krIinZuvhwrSDte8_rttG9LrlT7utSnIWj-kdLPxX8fKCeiAYRDGGwiP8DyYeYKXjFfl8GB9nwAO7CF8Q8QLqSv6fwEjSopxWAEm2ML=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0Zq8annywF4kUCLTOXf5BR-TuZplbdDur4iDbiDq2omoWhFiVzyrLhVgzIOTF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sEIgtPWr2pQoMEqcf5fQOj4gVcYQwOAM6IiyYD4BSyNyblRtH2nCutuIacvXA9EltddFd0EQk0IHphIg_aV-8ws64z5LRY0hmsf9qw-KYRW45FS53WSCOALo8Uth5UBIk_SxtYE0bF9-WbWF3wbhwZOKPpr0"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3Z5foHybHRpzY5h9smHSzPGCc9rLjqXDSsDjM7VvIWMHXn0duHuTvQ6FyyOWBqOrmR9ZiGLxDxAi3VYPzE5bgx294Ixv464uPCzhZf03FqF6QUfsRMV_WhA0GTMFuWPRBY8oJP6O1sLHqv2par2Hzy5Nl9KQbK3LHxjglnQ8athz42Xx6CDF6-zQ=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0ZnqOLuToe8CJgNRauSpN89Q__8iP3OIizoDHwfqTHgYuKDCVWpou9UkziPTF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sEIgtPWr2pQoMEqcf5fQOj4gVcYQwOAM6IiyYD4BSyNyblRtH2nCutuIacvXA9EltddFd0EQk0IHphIg_aV-8ws64z5LRY0hmsf9qw-Gba3o7AD1oBzW0ALo8Uth5UBIk_SxtYMQabBhi75CNf99tW4QvKFE"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0wUigt5LqSDxjz2x8KUhufog4QzgpEqKrP7XqU1VhKxlrMRgXREHu4WhMGdkd2LzK3PRGu90_v9b2onBDuCJLbsAsr6WE8QALb1Ylh9Z6_VJBAeWvg-7d070zG5F0M9yFkOYXLxCAzI7zgkupmdd-HHnVn1ifJLxL_arz-dT5Fupu6LpaY4EdI=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0ZkpiU5SML41U4MC6QWK9u1yeTnlvfNa6Upi76M9fngO6bSjJQ9o-4FX6-JTF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sEIgtPWr2pQoMEqcf5fQOj4gVcYQwOAM6IiyYD4BSyNyblRtH2nCutuIacvXA9EltddFd0EQk0IHphIg_aV-8ws64z5LRY0hmsf9qw6-MDWVhFy1VEjfTALo8Uth5UBIk_SxtYD3RKViqQxsysYEIA-CVnzw"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW28DofPutiuLB1DXKMH9dph_iYoBbinMDSjp_q3dVqGeaBZwD1PdbodLTgcmef1DCEySzCZsr4ducx1grHK_7X6RHpP_X6WX1CY13NXaw8uvqo_yVy0AZcZvCmInz4roFTUa4OBVrsZlKqTsP7x7PA5JC3d5LMIifboxs6MQOUJCXPi21OCItGP=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0ZhMe6owJ0_yAGFyihcYRI-SrHo0LwR56luU7vF7XGg4bsGQFxpqncVEr_KTF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sEIgtPWr2pQoMEqcf5fQOj4gVcYQwOAM6IiyYD4BSyNyblRtH2nCutuIacvXA9EltddFd0EQk0IHphIg_aV-8ws64z5LRY0hmsf9qwvaYDXlkFC13XyC0ALo8Uth5UBIk_SxtYGqSDC59tJXfvu_A-PnExEQ"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3ztAdOf9jHNJ4IqBCpsd0WM154CnTnm25l1shgYaqTx7-2RRqtLi9_SeAc86y65379_RCHmyCZMZluqsQrXdJMGrx09Upj5GQMaDJIm0oodjD0BYRU5xr8K6_H35jB70LSCLPM8u2T6Jq1MDYcIgasVbXI4jkrgpg6Rf1-9yOK4cBdDLjEqNFJ=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0Zm4SYtCRwtmwqMCerGLp38W_xiXD8RpqUrxf3Loz6942WDTxJ2I3iV0LtITF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sEIgtPWr2pQoMEqcf5fQOj4gVcYQwOAM6IiyYD4BSyNyblRtH2nCutuIacvXA9EltddFd0EQk0IHphIg_aV-8ws64z5LRY0hmsf9qwvKMaHo4Fz5nWiCOALo8Uth5UBIk_SxtYPUkPFUEJfzVoFoL8OScbYQ"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3vH318n1rAqmDsVFZuCl2UHWsSB_nRX0j0LkwTFzwyiq98fnhbOzsFFCkKdIXFQcgaczVIoBHzRwCWv2XaPKCQumF0I4H7SNWtP-snpyBNAgvFJk5t-bVDRyVdEfMSrNg-JwTfeSTS2dOzWU4JUQ1MX4BIkvrxuceOAdvggdEsY8StjQliXdtu=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0ZubOerSQHxU9rHR69b8EW5nLo8UjbQpaxqRqYKt_g_ayHIQxK2ZD-Flu1BzF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sEIgtPWr2pQoMEqcf5fQOj4gVcYQwOAM6IiyYD4BSyNyblRtH2nCutuIacvXA9EltddFd0EQk0IHphIg_aV-8ws64z5LRY0hmsf9qw6-be3lgFS5_EjWkALo8Uth5UBIk_SxtYCrV4BYkV_ypY_mmKPPx4Z0"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0htw2rODlqT-TKkBhccclRwoLobqtxqJ2OR02rHV2GNMp-4-KK6GWG7ut2Stu0Cb8D2LEBwp28RCZrhi73kiqiJtkSnCT9oZBiZoFmUqgD0B7EXVbPOwZH7Q3LSSuQkWu0J9oX4PbaJs9k3mc1Jmu4fgWGXwMx7PnJxUNwl1Na_qPzYJ0sccQyQw=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0Zn5SKlQQi_0ZiKwiSf5164C7CjlvTNJaMmxbZLp7Q_L_mNB9Wsq29LXXtdjF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sEIgtPWr2pQoMEqcf5fQOj4gVcYQwOAM6IiyYD4BSyNyblRtH2nCutuIacvXA9EltddFd0EQk0IHphIg_aV-8ws64z5LRY0hmsf9qwvGPe2p_AC5oBjWkALo8Uth5UBIk_SxtYOp1dy12m5WNlGqlR9qX9B4"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1cv2lHlVlXj8AxqPuvsxISi1vMLHUwRVbe3Er-pevaYIg0p1z749HjoyQpc8f2SKzuxV44cEkgZ-HifBvEa-Rj2DnVPB7cqEStPPqj6N6mJq7iMnB7376S4F5sjz9_1Q6s1X8wjwmltPmN0ls9E5MeAePzW5wsZbdv6ZOsKoit24xgA-EdFo4v=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0ZuLuw4Qh3zVQVDE-eHp1zwBXKt1_6FL-ptjreF9X6nImNFh5T0Y_1Kk3MLTF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sEIgtPWr2pQoMEqcf5fQOj4gVcYQwOAM6IiyYD4BSyNyblRtH2nCutuIacvXA9EltddFd0EQk0IHphIg_aV-8ws64z5LRY0hmsf9qw6ubRW48AD5_HCPTALo8Uth5UBIk_SxtYE6G5YUGRtn_5w98BtkBsUg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0m16vMNtEH1-cRo83xPQIwOfVKMWynpMeHWsttd5gDNs6Nhera9MEkyOij56ldzP3-c09woRoIAQZWuocjzLJKvQHiTEfe6kzq21yCXCUb9r1HAow-7Zggm2hBCLVzdLIfe0MFxgZaeG0DhkY_6mAKwVuSTLbNy4NFW2tQEXappJRjN9TXPHNo=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0ZsKuPkRApt3l_OhiOG78S7wfSqlKATquvuhXrAbzrhIOfDAJj7JfqFXvOAzF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sEIgtPWr2pQoMEqcf5fQOj4gVcYQwOAM6IiyYD4BSyNyblRtH2nCutuIacvXA9EltddFd0EQk0IHphIg_aV-8ws64z5LRY0hmsf9qwveae1x_AxRjXjekALo8Uth5UBIk_SxtYBweszZoNLzBDYe9yqaOnRk"
+    }
+   ],
+   "overall_rating": 4.232487,
+   "reviews": 197,
+   "location_rating": 4.6,
+   "amenities": [
+    "Ar-condicionado",
+    "Ideal para crianças",
+    "Tábua de passar roupa",
+    "Cozinha",
+    "Aceita animais de estimação",
+    "Proibido fumar",
+    "TV a cabo",
+    "Máquina de lavar roupas",
+    "Acessível para pessoas em cadeira de rodas",
+    "Estacionamento grátis",
+    "Wi-Fi gratuito"
+   ],
+   "excluded_amenities": [
+    "Sem traslado do aeroporto"
+   ],
+   "health_and_safety": {
+    "groups": [
+     {
+      "title": "Enhanced cleaning",
+      "list": [
+       {
+        "title": "Disinfectant used to clean the property",
+        "available": true
+       }
+      ]
+     },
+     {
+      "title": "Minimized contact",
+      "list": [
+       {
+        "title": "No-contact check-in and check-out",
+        "available": true
+       }
+      ]
+     }
+    ]
+   },
+   "essential_info": [
+    "Todo o apartamento",
+    "Acomodação para: 10",
+    "5 quartos",
+    "4 banheiros"
+   ],
+   "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoQpNietdrz-MmZARoNL2cvMTFrajVwbTR0cBAC",
+   "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoQpNietdrz-MmZARoNL2cvMTFrajVwbTR0cBAC"
+  },
+  {
+   "type": "vacation rental",
+   "name": "Sunstay Pedregal C Flat I Málaga",
+   "property_token": "ChoQlMPLi_GMs-myARoNL2cvMTFudHEwbjVwbhAC",
+   "serpapi_property_details_link": "https://serpapi.com/search.json?adults=4&bedrooms=2&check_in_date=2027-03-12&check_out_date=2027-03-15&children=0&currency=EUR&engine=google_hotels&gl=pt&hl=pt&property_token=ChoQlMPLi_GMs-myARoNL2cvMTFudHEwbjVwbhAC&q=M%C3%A1laga%2C+Espanha&sort_by=3&vacation_rentals=true",
+   "gps_coordinates": {
+    "latitude": 36.71962356567383,
+    "longitude": -4.367186546325684
+   },
+   "check_in_time": "16:00",
+   "check_out_time": "11:00",
+   "rate_per_night": {
+    "display_price": "€ 108",
+    "extracted_display_price": 108,
+    "lowest": "€ 108",
+    "extracted_lowest": 108
+   },
+   "total_rate": {
+    "display_price": "€ 325",
+    "extracted_display_price": 325,
+    "lowest": "€ 325",
+    "extracted_lowest": 325
+   },
+   "prices": [
+    {
+     "source": "Vrbo.com",
+     "logo": "https://www.gstatic.com/travel-hotels/branding/icon_1850600648__Vrbo.com%2528es_MX%2529.png",
+     "num_guests": 4,
+     "rate_per_night": {
+      "display_price": "€ 108",
+      "extracted_display_price": 108,
+      "lowest": "€ 108",
+      "extracted_lowest": 108
+     },
+     "free_cancellation": true,
+     "free_cancellation_until_date": "15 de jun.",
+     "free_cancellation_until_time": "02:00"
+    }
+   ],
+   "nearby_places": [
+    {
+     "name": "Las Acacias",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "2 min"
+      }
+     ]
+    },
+    {
+     "name": "Aeroporto de Málaga",
+     "transportations": [
+      {
+       "type": "Taxi",
+       "duration": "25 min"
+      },
+      {
+       "type": "Public transport",
+       "duration": "45 min"
+      }
+     ]
+    },
+    {
+     "name": "La Mar de Fría Echevarría Del Palo",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "4 min"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1wC93RTKPUer3Bpde55QmVvCNLRo1HZy4U7V5L2lK_a_NX2vLwMqMQHyL4YvzpmqFE_nXL9uA181B5dMFOsE4MaeGUW7CWm71mzz4wbd6SkH1ljFPAIVmRawLuoxm_cTl1VALd--JRu2CmvzHgrExExiPB53091j5Y-xjaWYJ3EdGM2hoMdVnC8Q=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://media.vrbo.com/lodging/134000000/133780000/133776400/133776326/9e8f3732.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2RjxLAnFITnICoGLzGmrQ0rVTpANV8l6HAlG_i-KWofIXPjCZjsNuo_c2UhmHqJpTbfnDqWf8dbwS9Zn2j0AxPjOsJ7uZIKNZmMsTy7qjDzRTAp9eecb14hp0-X_qgmGqAjKfD9RR7KEPqqJQfval-PjI_h7BzoXoabnrT3hCzC1VWG3f7mrSB=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/caccf291-dde8-4cd7-bd1f-4cb909862acb/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW21EpEiGFMfDn19NxkzS8UsKlXRENB8dttt7g0ClTsqukqG9gNHA6ltDG0B87SiQnynGzK1ZtnEdm0RrMLZ2k2VAzpYka1on6sucLiLQ86FKStXYdYovV7pszPmNqLnORTNsq2RToglPSfLqRv3Xtr5FmAFen7TZyMEgtibWeQfvnwRYuJ4sCR0rA=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://media.vrbo.com/lodging/134000000/133780000/133776400/133776326/da74496c.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2kMrph31Bh9ilXdUncKfZvdWc1f8sOcjApnTH-hu0Vu0ULvYiF7Z60F1r0Tlp9dIuRBChSYI2VMKDcUGGRBwdUsae5hiV9hq9xRVItukSl00ShUvuj--udc8mOEQ8nvgZWPsPkBhBy9QxxdNgdqeqA4cfty0XSKCud_lSyuM62kPhcdoz5ioK9=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/50376933-1731-473d-ad99-538020fd4366/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW02sOsmL1pLC9y7NJY2yxQ6oAUXeiyhrr-d8JNS0t9XOE92uR_ZuO9KKG3AD34ouNutu0vTiNMIkULhf_JgO691t_0Xa-3sqDNxqiUCflcHJ6D99oVnSe3F4HukYvzQyrv-FHoCoDWN6WFg-zhUG1Y9aoCKjAYFnVeah4EkLXUe6IlNEkZYuEex=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/134000000/133780000/133776400/133776326/2dee4f96.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3IkIxaEiFOw3JIgQ17KiL71gAlMhWBlDVMngD_8K19AnpQ2UMUMaAg75mzK8nIhdTRNG5DZXT0FM-CLG-KP6aJrYUh3pJv19YGjCEESNBveTx9YSBiDzayOxdrblGC8lVazmAkoLZuDsOAWMLNZ4E4unQMTBkZzR_ylP4bohS9aiybC5MHKZ9VOw=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/7e481863-23b8-4aa3-becb-e49df1642e24/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1wNdgTWm8EyBw3pMzP6n5P7T-FmSKVB8UQ9JybEAynogkXOqhQtQgGLTpuLnvyVAHVjmkGXaFmTq-XarcTNY1eBsWN0hzX0Oj3sVkV17rkl22QJ2xvoqUSyRQfNXoh2nGGOipQLm8gqgfn3BcBSXVy2JiszogBMInPZKhk_BRJIlVUJ6LqsOR8ow=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/134000000/133780000/133776400/133776326/31fd1045.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2YzjsiS6PwOxuVjzndh2UY4uq7L4XTLKap2KF1ZRRZLv-rAXYQL9w802fFcxDL20TYUG2IGgVLQ991oUtB5rNYGxIVp7U9LTszm7IVbel3VDosXXAWvRozOwh_C34A1IEe2uvjCyFDh3bgcgGvXlpUStrPyGr_BdcCunf3EZ2WR_IIodi6MIDlYg=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://images.trvl-media.com/lodging/134000000/133780000/133776400/133776326/9c96b722.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0sekSRdKXZ0Ks-BaZbVhgXbAcMIATqU20hm9T7V3E2XC23kmPuxI-NS56xh0wGNWrT1aO850z2ZxghtskO437vxFMhYKXmeh1YFMO6Egnk-qf_1sqjLuERJxKIR5Wj9K7MGxTWSQL2dOqojhFsqrrlaVtAcXlYOGPdOab1PmCPQkeJvmV1f1oB=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/aa98d342-c61b-4dce-836b-12c9901f411b/l.jpg"
+    }
+   ],
+   "location_rating": 4.2,
+   "amenities": [
+    "Ar-condicionado",
+    "Aquecimento",
+    "Tábua de passar roupa",
+    "Cozinha",
+    "Microondas",
+    "Proibido fumar",
+    "TV a cabo",
+    "Máquina de lavar roupas"
+   ],
+   "excluded_amenities": [
+    "Sem sacada",
+    "Sem acesso à praia",
+    "Não é ideal para crianças",
+    "Café da manhã não incluído",
+    "Sem banheira de hidromassagem externa",
+    "Sem piscina coberta",
+    "Sem churrasqueira",
+    "Sem piscina externa",
+    "Não aceita animais de estimação",
+    "Sem estacionamento"
+   ],
+   "essential_info": [
+    "Todo o apartamento",
+    "Acomodação para: 4",
+    "2 quartos",
+    "1 banheiro",
+    "2 camas",
+    "45 m²"
+   ],
+   "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoQlMPLi_GMs-myARoNL2cvMTFudHEwbjVwbhAC",
+   "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoQlMPLi_GMs-myARoNL2cvMTFudHEwbjVwbhAC"
+  },
+  {
+   "type": "vacation rental",
+   "name": "CASA LANUZA",
+   "link": "https://www.booking.com/hotel/es/casa-lanuza-malaga.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-11946459&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-11946459_grp-3_gendate-20261202",
+   "property_token": "ChkQr6egzaKbiIFMGg0vZy8xMXc4MDVtcW02EAI",
+   "serpapi_property_details_link": "https://serpapi.com/search.json?adults=4&bedrooms=2&check_in_date=2027-03-12&check_out_date=2027-03-15&children=0&currency=EUR&engine=google_hotels&gl=pt&hl=pt&property_token=ChkQr6egzaKbiIFMGg0vZy8xMXc4MDVtcW02EAI&q=M%C3%A1laga%2C+Espanha&sort_by=3&vacation_rentals=true",
+   "gps_coordinates": {
+    "latitude": 36.722259521484375,
+    "longitude": -4.434066295623779
+   },
+   "check_in_time": "15:00",
+   "check_out_time": "11:00",
+   "rate_per_night": {
+    "display_price": "€ 109",
+    "extracted_display_price": 109,
+    "lowest": "€ 109",
+    "extracted_lowest": 109
+   },
+   "total_rate": {
+    "display_price": "€ 327",
+    "extracted_display_price": 327,
+    "lowest": "€ 327",
+    "extracted_lowest": 327
+   },
+   "prices": [
+    {
+     "source": "Booking.com",
+     "logo": "https://www.gstatic.com/travel-hotels/branding/61aadbe1-e141-4d2e-a831-b6a18727e130.png",
+     "num_guests": 4,
+     "rate_per_night": {
+      "display_price": "€ 109",
+      "extracted_display_price": 109,
+      "lowest": "€ 109",
+      "extracted_lowest": 109
+     }
+    }
+   ],
+   "nearby_places": [
+    {
+     "name": "Gamarra",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "10 min"
+      }
+     ]
+    },
+    {
+     "name": "Aeroporto de Málaga",
+     "transportations": [
+      {
+       "type": "Taxi",
+       "duration": "25 min"
+      },
+      {
+       "type": "Public transport",
+       "duration": "45 min"
+      }
+     ]
+    },
+    {
+     "name": "La Rifeña",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "10 min"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1VnCT8Mr8oLImpO4UdM6SGwdyyziOCE3T8Y3IFV-5vFuY2_MoiCU5b8ByihSGcD8ELgOb-T8P7hS0HkxtYL0L7FGhWWr58wAUdcCF_Hib8Ohjy7brl-yZdrZQ2eVoSSQEjeNMxE9QNtLpODB1R7Xm_0HSFzyz_ZFlDPYrwkoRZguZUv_u1CmFuiw=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard/UlaMSN6C-2uMwAJp3s9uAPiCwZRER6jFoMqosI1SuN78ddGD3BAB5iLOdGcdXWV8IRVNpp4ow3358EFOkczSQJZ6kmuI_zwH2_xL9HsSascKuXIrqdzksw==.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1ZykESZfwDQDy-45jq_COEgIFlRWK5w1j5H1C_uL2wWOKdEhWnToTL5IamQZuk_qtOOCy7DrgTalr-PRMW1s6cwNgNzmp3l-4XZ9qlNM9g5MsE81VEssFVdqf2QW80ulz2m3wZ5J2P23ILkpzKaXwKGLrfPRm9DSC2g19kxRyHJDt0Zm4CfOuB=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard/UlYQ71XUYidBU63irgSi8VWizOzQsLUT-zoPBBzNgn_bTnFz2LisD-yALtf_5F7zSRwN4-J_zaNFzx9Xb9rKNj4Hee_iyimtRCaBi3dYCe-Fcrf870LoWA==.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3TmOREhYtM6xg9CNkr3vkc-rwo_sNjptY6HvtgYdTCB5c6ReXmfC27kSV1NVRS9b4Ov9pPLOd4iO3YT1fxJ6g6aWFRKvnsIAbASOSh2r5tCApM9OqYMWQ46RI3nsEYybivAUZQrX5jISoIHIwlbUHV-YA1N9CiS3Dcd9LrS1MiuYm9lUizTdt6=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://static.cupid.travel/hotels/549777594.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1BYc4hdtWUJpvFMdXnCovA3I9xMjuOt3ozKCZozAaX4VSD38P1Adviksmdk5-p23I1KU2WeFIe1mqX69LJ3v2kuY7DFV38vhbYCJshg4uLJPLq7iGW4CE0cSg3gPE66Cq3aSTRWXuM7QhiB4llAMQNrCpkQiXAk0yTiIOfUp5vC6YPutfLbF_Icg=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard/UlYQ71XUYidBUxDKZO4Hvz1ZBcyF1rV58i1QOsyjpBUrDUsrjjgNzmmmHeXNXYJhbfz4VYUTOK9tTooAsqf3MkglZNrpoPxWYOkCuw0b-RmDP0XeE1PaEA==.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3prXWhldyIhsBLhPEc4fw4-wEIZKLmVsOEPh3JwG8kMIAluiOYNHUL_ah-h5rWWpgWVuXVoJdISrLccDtMX6lZXKNDLarI6C4zpqIfpb2JDUnjOgkwqpJl0_7NPbJxMm26XgXfOw0O5c7rCZlM6kI5MZxCOzD9Aa5y258RMHvEp_D1e561_40=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard/UlaMSN6C-2uMwH-_-qFptymmVvXIAmIHgpacuHTE1c5rO_Jbd6dxJTDeWzYhi0HmAPEkcgfWehgVvqCuce5xwog_3i-rrXy2ye5Zl8ysKaU4g0ykhsktQQ==.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2PcwQaNyEZozHDPxlcjF-ycpZS5Q9ZAmhMTNjToNdWlx8PUsyRqRvAiwN_VItBIA3ruSuszF14TdNpOS0xMMnecIIsrVeZ4iJGilIK4IujIQBF8IliQu8D9cJaL9hoONDgDU6TsxKMRE7Lqu7f065g7wFjkZAl88SRTQqmmshi3IlX_N32gB3S4w=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://static.cupid.travel/hotels/549777562.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3hBFE_YEpiFD6ikWa8XMOLcsh9_DDrX2yKP51bdYU4fzwJSHBdyW4e-hf86miA_HIk2ZKTlTZ_STu9SC0sMoZ8j1BKl0RDsxJQx1B_jwZcYtmDrNwE9DjN81VMPsGQ3pp6unVrNBnlHT63naU0NigJvapzWtufL39k9Q2be1dKedOtLFJ-yW9bHg=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://static.cupid.travel/rooms-large-pictures/549777562.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0PdcAJMLd97IybvtD_6GaumQYExb0zj4-aNbXmDzKEBmsQfjP5mIfpYdYy_UZOur-deBrJeq4h0HAGcb5_EHwpDFSneH8FwLx-JOSCWZ2WCWBqhJRPHKzfHDakomKjIP5K11mrbAzy81zmHQ23dk6GLUIHNpeJXHlQ8WkVtXN6kw38KYgNE5Ca=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://static.cupid.travel/hotels/549777614.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2WV8CTeNjFI4Xk3RNm3Uf5Gj-mzJYVCYkc2m3kJlwICLRS6auxkEjN-eG1gxz6mxSr-SmDuElgiSwolKzuovMdMvpxIXVwobz1pb-NMn9e9m70qOx8EGuUpifSIfiEFu7LeQPGVmCzFDdc_NXEWtDX-K1TQ5lq49C7khfgMnS-XVYh2MCYM96DGg=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://static.cupid.travel/hotels/573838773.jpg"
+    }
+   ],
+   "overall_rating": 4.4,
+   "reviews": 105,
+   "location_rating": 3.8,
+   "amenities": [
+    "Ar-condicionado",
+    "Berço",
+    "Aquecimento",
+    "Cozinha",
+    "Proibido fumar",
+    "Máquina de lavar roupas"
+   ],
+   "excluded_amenities": [
+    "Sem elevador",
+    "Sem academia",
+    "Sem tábua de passar roupa",
+    "Sem microondas",
+    "Sem churrasqueira",
+    "Sem fogão (e forno)",
+    "Sem quintal",
+    "Não aceita animais de estimação",
+    "Sem TV a cabo",
+    "Sem acessibilidade para pessoas em cadeira de rodas"
+   ],
+   "essential_info": [
+    "Todo o apartamento",
+    "Acomodação para: 4",
+    "2 quartos",
+    "1 banheiro",
+    "2 camas",
+    "85 m²"
+   ],
+   "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkQr6egzaKbiIFMGg0vZy8xMXc4MDVtcW02EAI",
+   "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkQr6egzaKbiIFMGg0vZy8xMXc4MDVtcW02EAI"
+  },
+  {
+   "type": "vacation rental",
+   "name": "H2M Moreno Carbonero 2 dormitorios",
+   "link": "https://www.holidu.es/d/44122510?ref_source=google_vr&utm_source=google_vr_holidu",
+   "property_token": "ChkQ1vbB-b-u_ZJTGg0vZy8xMXZ3d3I4eGY1EAI",
+   "serpapi_property_details_link": "https://serpapi.com/search.json?adults=4&bedrooms=2&check_in_date=2027-03-12&check_out_date=2027-03-15&children=0&currency=EUR&engine=google_hotels&gl=pt&hl=pt&property_token=ChkQ1vbB-b-u_ZJTGg0vZy8xMXZ3d3I4eGY1EAI&q=M%C3%A1laga%2C+Espanha&sort_by=3&vacation_rentals=true",
+   "gps_coordinates": {
+    "latitude": 36.719398498535156,
+    "longitude": -4.424102306365967
+   },
+   "check_in_time": "15:00",
+   "check_out_time": "10:00",
+   "rate_per_night": {
+    "display_price": "€ 109",
+    "extracted_display_price": 109,
+    "lowest": "€ 109",
+    "extracted_lowest": 109
+   },
+   "total_rate": {
+    "display_price": "€ 327",
+    "extracted_display_price": 327,
+    "lowest": "€ 327",
+    "extracted_lowest": 327
+   },
+   "prices": [
+    {
+     "source": "casamundo.com",
+     "logo": "https://www.gstatic.com/travel-hotels/branding/398a7cad-8a56-4425-864d-2bbeafca5448.png",
+     "num_guests": 4,
+     "rate_per_night": {
+      "display_price": "€ 119",
+      "extracted_display_price": 119,
+      "lowest": "€ 119",
+      "extracted_lowest": 119
+     },
+     "free_cancellation": true,
+     "free_cancellation_until_date": "15 de jun.",
+     "free_cancellation_until_time": "02:00"
+    }
+   ],
+   "nearby_places": [
+    {
+     "name": "Plaza de Arriola",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "2 min"
+      }
+     ]
+    },
+    {
+     "name": "Aeroporto de Málaga",
+     "transportations": [
+      {
+       "type": "Public transport",
+       "duration": "17 min"
+      },
+      {
+       "type": "Taxi",
+       "duration": "22 min"
+      }
+     ]
+    },
+    {
+     "name": "Restaurante Esquina Plaza Camas",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "2 min"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1rRThu6_lHPNWS-ovEryVgu6B8bqfMtkMsOxsq58KDpqREKRSDhxUt8NqsfNdY076Axkd7j5Ln093gB96LBjXTDUG29Z2kA_aQhDmEb5pWRpjFNUgpt8InxBvgWvESMVHftnzJhB97reTenZSCeFCnm1FfNJSf_ti3sYqMt0eXHN6E8tKCZn_G=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/3974d440-a295-420d-9211-e528ac925e03/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1QQFaXVEtrYcHdzE2jxd3SjzkXLh3SCwLzYbZstTG8RjL4HMAqZw7VUnuExzxEeVJR3ZTeTLCOIQoHartjW_mNuTj3AXGx56Db3mxz93xbLBzroeIUiYapyuL9auLUQYmdc9jJaXhYELvXpOzKz_c3mzdBA3CM8AeKCP1bJF5qARM_ChRntEbI=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/f9d119e6-1657-4920-a715-f45af95659ba/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1GJmFqNRZeWEf7bws913hZCC8RnBgzAWwlG7aaFRdJAQKzFHRwm8EDRIAC--EWVVcqHGu1f1rZhoM0eS4KT3XtAgAyoHOO4ic3z43BCZXlXo9KUV5fVZfcsDfcN6CJ6EDQdzc_qhHLUk1VzMq6OZCbjmOAPD_1iftVznUiHK8NUw1E5keuLmlA=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/9ef516a4-71c6-4c7c-83f9-d84b421720b2/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3eeO7AlOB-epvMg85IYZksiY8iyLigkchKIuGWqJPEQ9ucyFbP-ISoInS0xJi_ocorJFv21ZGROSwhGyM9Pj5P-N4ViFU5Ohqjv0FxikOni4wreto2OcMRYLbyRUwZo9MA0_br15K85JbHrXNj975CCa99Z_6jN0JQZQwjIWThpaFW3U-OZd8=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://ws.icnea.net/img1/E1506/imgs/E1067F3x2100_imgs_637378715140094725.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3TUy_QvAJ48iZSS8gDpibFnoeMLN5WPaf6_p0AH3Rv9vfI5iAuIheClC1vIW4K4qgrmLvjZqfnigiaavIUWPE3eVGjpY1omWsCr2r_7ymJLr_y-NoY5cN8BkN35NavaMSmCUhVz330q8merDxVFuSraFN7gRNM2v2RcECatfxuprqflqb8BRKD=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://media.vrbo.com/lodging/34000000/33090000/33086300/33086273/495d5fc5.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2L4P8npZCYjHF2QZGRkZlcSQxi4phU-Sk73kQGXShyNVD4fVui5kULGbWT9yUApi9TTekYAMtpWl7cyeiZHNKMcShDcsU47C037vV_Vp4J4it8zAULVwG0g32iz0N-76SbcxZZAUS0j1vSmK4YNs1wvufZnohQnGxS_2ulk8HdQbqgWEEhrtIY=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/35259ebc-7f3f-487b-a4f4-2ccf91e298f5/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW05RJbLXlQxZQSw0Sxwm9UhVt4qPz2hGs3GbgELpDfj-DF26lNaDZmI8y3ZseAe6yYfgHE5Su5OSsD5OIdXUT-5wfnBiiUbyN1vylg5rXcIUQiEwVB6qtxDKCXPh5afsn4T-JjVhuWxQ7yhaHnW9rhFSA03PrUm2MEnJ5Y79iLZdgGgfKQkswRq=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0ZurS9uyMz0VNqMT6Tfb1M4nLGmSXbWon6mTqYH970upmxEwUT6-_kN1T1AzF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sHrY9VmP2oVtSPacx5dpRpY0tdfs0O2klORT9A5pSgPndvBhQ3nG9m-EPX9zW2nQ3a_hO30Ey8p3lqItha0iR-8O4z7yfYUhEsP9pkOGZRXY8FBNRWTSma-YoDMd7awtI-XJidwhitsZ_rYX43hiDQZ6eKidr8w"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1lPLrEwv-WgxolUxQJEJFq3TQ-E-EWpU1zGeplDjWysHY59N1sNOv-cm039fC6XtpA10cz-Qf3sUhQEqXPXHYyrfl8DA6hf5gUfxEGGmZ-_0vhK26MFbIcLEYUJO7bw27Oewe-gtRM7-ljHyZ4a4RxtYjHkqrVj-_Kz5F5tB61szdurpG-ogrXEw=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://freecancellationscdn-hsbgcwfragasdpfe.z01.azurefd.net/remote/media.vrbo.com/lodging/34000000/33090000/33086300/33086273/e6aa291e.jpg?impolicy=ccrop&w=1000&h=666&q=medium&w=1024&h=683&mode=crop&scale=both&anchor=middlecenter&quality=80"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3pqlNS36gAdYrUA-TSfxkDp_7q8l1H6dJ9X2iPpU0sWdF_Dp3LisHwxyYqGrL9f0ffufvQIQ0HpYbDGZvVoxj9PL-7Wsv0Z-ZarcSxpOkhXALY696aBo_f4ZXO5UH_JshHLO0nzS-Mp95Z67wloKBPxPmztkaBe4cQrPi2cYRXz4O4z3IMnzip=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://ws.icnea.net/img1/E1506/imgs/E1067F5x2100_imgs_637378715157907873.jpg"
+    }
+   ],
+   "overall_rating": 4.6749997,
+   "reviews": 112,
+   "location_rating": 4.7,
+   "amenities": [
+    "Ar-condicionado",
+    "Berço",
+    "Elevador",
+    "Aquecimento",
+    "Tábua de passar roupa",
+    "Cozinha",
+    "Microondas",
+    "Quintal",
+    "Proibido fumar",
+    "TV a cabo",
+    "Máquina de lavar roupas",
+    "Wi-Fi gratuito"
+   ],
+   "excluded_amenities": [
+    "Sem traslado do aeroporto",
+    "Sem sacada",
+    "Sem acesso à praia",
+    "Não é ideal para crianças",
+    "Café da manhã não incluído",
+    "Sem banheira de hidromassagem externa",
+    "Sem churrasqueira",
+    "Não aceita animais de estimação",
+    "Sem estacionamento"
+   ],
+   "health_and_safety": {
+    "groups": [
+     {
+      "title": "Enhanced cleaning",
+      "list": [
+       {
+        "title": "Disinfectant used to clean the property",
+        "available": true
+       }
+      ]
+     },
+     {
+      "title": "Minimized contact",
+      "list": [
+       {
+        "title": "No-contact check-in and check-out",
+        "available": true
+       }
+      ]
+     }
+    ]
+   },
+   "essential_info": [
+    "Todo o apartamento",
+    "Acomodação para: 4",
+    "2 quartos",
+    "1 banheiro",
+    "3 camas",
+    "60 m²"
+   ],
+   "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkQ1vbB-b-u_ZJTGg0vZy8xMXZ3d3I4eGY1EAI",
+   "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkQ1vbB-b-u_ZJTGg0vZy8xMXZ3d3I4eGY1EAI"
+  },
+  {
+   "type": "vacation rental",
+   "name": "Apartamento acolhedor com pátio em Málaga - TCM - Two-Bedroom Apartment",
+   "property_token": "ChkQlsbAmq-rvcUEGg0vZy8xMXlscHN5MmprEAI",
+   "serpapi_property_details_link": "https://serpapi.com/search.json?adults=4&bedrooms=2&check_in_date=2027-03-12&check_out_date=2027-03-15&children=0&currency=EUR&engine=google_hotels&gl=pt&hl=pt&property_token=ChkQlsbAmq-rvcUEGg0vZy8xMXlscHN5MmprEAI&q=M%C3%A1laga%2C+Espanha&sort_by=3&vacation_rentals=true",
+   "gps_coordinates": {
+    "latitude": 36.725650787353516,
+    "longitude": -4.431210041046143
+   },
+   "check_in_time": "15:00",
+   "check_out_time": "11:00",
+   "rate_per_night": {
+    "display_price": "€ 110",
+    "extracted_display_price": 110,
+    "lowest": "€ 110",
+    "extracted_lowest": 110
+   },
+   "total_rate": {
+    "display_price": "€ 330",
+    "extracted_display_price": 330,
+    "lowest": "€ 330",
+    "extracted_lowest": 330
+   },
+   "prices": [
+    {
+     "source": "casamundo.com",
+     "logo": "https://www.gstatic.com/travel-hotels/branding/398a7cad-8a56-4425-864d-2bbeafca5448.png",
+     "num_guests": 4,
+     "rate_per_night": {
+      "display_price": "€ 110",
+      "extracted_display_price": 110,
+      "lowest": "€ 110",
+      "extracted_lowest": 110
+     },
+     "free_cancellation": true,
+     "free_cancellation_until_date": "15 de jun.",
+     "free_cancellation_until_time": "02:00"
+    }
+   ],
+   "nearby_places": [
+    {
+     "name": "Barcelona - Hospital Civil",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "1 min"
+      }
+     ]
+    },
+    {
+     "name": "Aeroporto de Málaga",
+     "transportations": [
+      {
+       "type": "Taxi",
+       "duration": "21 min"
+      },
+      {
+       "type": "Public transport",
+       "duration": "31 min"
+      }
+     ]
+    },
+    {
+     "name": "IL PECCATO",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "3 min"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2biJD5X6MBcQtw5BOUvrC1L_j5Ki_VBx7jja9jMRboHaGcJEbL5ebDUxpAjH-nqG1tqVXnUTThhbGd0eJCI99keUNRGDG0Qa2rYXqInrYBYT8DyWsGj5Wdk6D7t3anf3fLAa8Q3zuHEQiDUjBmM7QMXw_U9gCLYyL4SJBqa_OcQS5MVVulK--i=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://freecancellationscdn-hsbgcwfragasdpfe.z01.azurefd.net/remote/static.cupid.travel/hotels/517989620.jpg?w=1024&h=683&mode=crop&scale=both&anchor=middlecenter&quality=80"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1UN1Zvonymc6N6HLmdqSmu1NjQOWn-J2Ng_Cnmzl1PXO7ozER6XK3cvczp-cj8ZogwvNsfvI3FVVwB8HHVpk_NSEa27bEmbJpYi4lbBiG1eWWOM2sJCS5lKmTSa8qOZe5K4stCx2QoWn_nEo5Nkp8kGs8DXKiZ4UiqpaCH-0oD2lBBZpbIQpmB=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://freecancellationscdn-hsbgcwfragasdpfe.z01.azurefd.net/remote/q-xx.bstatic.com/xdata/images/hotel/max1024x683/693270361.jpg?k=3f393514923e3ebe9799f6fc04272f86f898228b3b571c0c40d244e8f08a96c6&o=&a=2344045&w=1024&h=683&mode=crop&scale=both&anchor=middlecenter&quality=80"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2Lp3jnq2KWIWtx6nczMi9uQWYdR_37Q3OsH9tLRFEtlAbt9lXWt_Wd_GY1LJzOcl4Jgp48RWskr1OT9L6MnrWc3EIIsPMSEReFkTCA8Kl0HgXBqcqIrwL7cYLMv0aCCDjFbzPesMnTl2xaLHWFAfakMhkX6CO3Kwrkqi8P0PSIt64btBif5UIp=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://cdn.hometogo.net/large/v1/c8d/139/2ba92e530c15200c220490a6ce.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW38HeAFNJlhtvfcXLuJuAEC6YzKbaE33Sue9tmWRYz7TxUMO0xIKhxZkgrjKe1RA14XiJm9w0-EoEEC_7COrm86vJANHqeVVu9IGn5-HvgH3s0jETmeqVPp8hdD96ABLV1Nlu4Gl-ar-p38ODzJkopGondt5AxVlYvvwns2AFyhRImjknAEphB4WA=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://cdn.hometogo.net/large/v1/f27/329/326b8a84add168d505e2b133de.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2jGuOf0xs2o-p9eapi0pf_BncqR6dFhsYd2OYVrtziTaA4h3DOs7NCqZpJ46ru0c_1gWsQtFqmGqYmlaEd5N7BCfGNuO70dkFTRXR6DHCm1uW1Z3gHih6xssD_jSvvAGplK8Tu0qWEMAE2mON3eQYiziT9hi9h78j1TPBHYtOco875R8qS7jpH=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard/UlaMSN6C-2uMwHpvtQxr-4vi4JjCG_644RRtzL2HqE9Cb1PaVeKm2HJOm0ibSc0TavXJb5ZcfPHaMlM_ozwxYLzh9MJJ5ltiyv3v9oDvhLacvZaMF8PTEA==.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0k4kQLZH68sVTGLDiDbg8wwI6gtht2W_KQ-ZPkiWekeWQ1JEtiZeFYR-yQ-AZbCW3uOuZ1kX7f4j7xMHCID_JqQEPPRjWnACgJGaMxv-dgTfMUsyNyWzrgDF6v-2fOuy5gaz639rHxzO4qtN7Q-RY9IPSovxb0IeSKkhu0j36GP_mszs_w2lO8=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://freecancellationscdn-hsbgcwfragasdpfe.z01.azurefd.net/remote/static.cupid.travel/hotels/517989616.jpg?w=1024&h=683&mode=crop&scale=both&anchor=middlecenter&quality=80"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2WaUVVPutG7BhyxG9jNL7dqXQBXtUiUJvRi0KfUvsF03aKqCtlyjkriLGPsaAHbr3eZ9_tobVGXxXQDXC3Wgeorc20PwKO_etn5UGyVAFUc_r3zrAjp1rSjpwhYAwmgkHyEySioy4Tv_6omU0soBzDbNnIP-atC0vFDMKjMsW5XaX0ASoTa0QR=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://cdn.hometogo.net/large/v1/b43/41b/961b819016a3201d07e0c45757.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1-aU_beldy2LM6yPPO7tLIgKzeUvisEKuehCoFO9vERMsj7_7QygaQnaYgPorQ7zeQWQi-2XuQ7pPwGPR4UG-jHAmjIZYTfBfS-R3JDlwoWtWDLH_nguaH0wmG0upmJX1R1wsEzRSTvtwDBiKg8kdTXI1fOBcU9lPFA1z9mTo2ViWMGMJGKDNSEg=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://cdn.hometogo.net/large/v1/412/c77/18b2e5f66d77a8cbc6920e5974.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0w4p0ZEhBhiQtKJs0KeRsGPXgyepNWWIOJH5Ey8LGZF6DM3uNGi5ByM1lQpMQIQAUwje4ufbui8UwWMnzq5P17XEbn1ncMreAlIvlGWHq-MPzU5mMvCTe0GIQzGjef1zg14Ic0BBLnVJl6RzLg2pRSFDPhwpZD9ObNK6ure8sM540oiFHahPZUQA=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://freecancellationscdn-hsbgcwfragasdpfe.z01.azurefd.net/remote/static.cupid.travel/hotels/517989672.jpg?w=1024&h=683&mode=crop&scale=both&anchor=middlecenter&quality=80"
+    }
+   ],
+   "overall_rating": 4.25,
+   "reviews": 16,
+   "location_rating": 3.9,
+   "amenities": [
+    "Ar-condicionado",
+    "Sacada",
+    "Aquecimento",
+    "Tábua de passar roupa",
+    "Cozinha",
+    "Microondas",
+    "Fogão (com forno)",
+    "Quintal",
+    "Proibido fumar",
+    "TV a cabo",
+    "Máquina de lavar roupas",
+    "Estacionamento grátis",
+    "Wi-Fi pago"
+   ],
+   "excluded_amenities": [
+    "Sem traslado do aeroporto",
+    "Não aceita animais de estimação"
+   ],
+   "health_and_safety": {
+    "groups": [
+     {
+      "title": "Enhanced cleaning",
+      "list": [
+       {
+        "title": "Enhanced cleaning of the property",
+        "available": true
+       }
+      ]
+     }
+    ]
+   },
+   "essential_info": [
+    "Todo o apartamento",
+    "Acomodação para: 4",
+    "2 quartos",
+    "1 banheiro",
+    "2 camas",
+    "59 m²"
+   ],
+   "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkQlsbAmq-rvcUEGg0vZy8xMXlscHN5MmprEAI",
+   "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkQlsbAmq-rvcUEGg0vZy8xMXlscHN5MmprEAI"
+  },
+  {
+   "type": "vacation rental",
+   "name": "Piso 2 habitaciones en Málaga a 190m de la playa",
+   "link": "https://www.holidu.es/d/64359156?ref_source=google_vr&utm_source=google_vr_holidu",
+   "property_token": "ChoQ1cqJ8ZOQu4KLARoNL2cvMTF5cDY4eGIxbhAC",
+   "serpapi_property_details_link": "https://serpapi.com/search.json?adults=4&bedrooms=2&check_in_date=2027-03-12&check_out_date=2027-03-15&children=0&currency=EUR&engine=google_hotels&gl=pt&hl=pt&property_token=ChoQ1cqJ8ZOQu4KLARoNL2cvMTF5cDY4eGIxbhAC&q=M%C3%A1laga%2C+Espanha&sort_by=3&vacation_rentals=true",
+   "gps_coordinates": {
+    "latitude": 36.70130920410156,
+    "longitude": -4.43636417388916
+   },
+   "check_in_time": "15:00",
+   "rate_per_night": {
+    "display_price": "€ 110",
+    "extracted_display_price": 110,
+    "lowest": "€ 110",
+    "extracted_lowest": 110
+   },
+   "total_rate": {
+    "display_price": "€ 330",
+    "extracted_display_price": 330,
+    "lowest": "€ 330",
+    "extracted_lowest": 330
+   },
+   "prices": [
+    {
+     "source": "Holidu",
+     "logo": "https://www.gstatic.com/travel-hotels/branding/11990325038571485069.png",
+     "official": true,
+     "num_guests": 4,
+     "rate_per_night": {
+      "display_price": "€ 110",
+      "extracted_display_price": 110,
+      "lowest": "€ 110",
+      "extracted_lowest": 110
+     }
+    }
+   ],
+   "nearby_places": [
+    {
+     "name": "Princesa - Huelin",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "8 min"
+      }
+     ]
+    },
+    {
+     "name": "Aeroporto de Málaga",
+     "transportations": [
+      {
+       "type": "Taxi",
+       "duration": "18 min"
+      },
+      {
+       "type": "Public transport",
+       "duration": "23 min"
+      }
+     ]
+    },
+    {
+     "name": "La GÜERTA - Restaurante de Carne a la Brasa en Málaga",
+     "transportations": [
+      {
+       "type": "Walking",
+       "duration": "1 min"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0tptDXC9wZUYC0CNwhj2xHUZG8twsvJYYkXf3VLct7Hv52eZwVNMxXbRfHpNYA9Zlua0IcKz0IHEWcZsJlXV2QRXmDh1fEj1CQPrjiw7tT7jicQ4ShmpYgOH1Osqwo4A7eT6eTVXLRvRjjNwbiTVzhMQ95KT7qVNgFQ0UfULRA2PmDEMOfqlPt=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/717190609.jpg?k=4429cd254d888c023a269c96b28965594acad9006e8b39b6cd3205dbbf78561e&o=&s=312x"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1Q-Cme5QXfr01Q9VTNqfXc8_VJypJsPqsdT4lQzRnjHhLSR1ePqle2jyEWeJinwI5KLQoSYA7d6p2DdHv4nrwiYjv0LPafSfU2oEyaWas-oDhB4UnTXlKE6CkPC4JIKOYINp7wWpjnge9uaAD556EPBebd_X8NJ8DMvKNCiP8eoKFlxJ5hKDEK=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/fa52eb04-fbf2-40cb-8e5b-149796a5e001/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1OXRs2Oxss4QtrwE67juGKIpybVhvR8HxeKCKV_k5Be6RNZzihlud1FinNIZepQu4cf4v-IJoMzePM2IHGih4H5yhp-tAYlkFfCJHwB_mm9Qwku_8vIv4FGWL4hBrIQFIABUjG-Wk14czFkjY-Lbwr0F0jr0PYH7Zf3f3yGxHews-pFCliaiQf=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/741234fa-92b6-4c90-a520-d33e4ea3f210/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1jm_B7AFlD5NO6MYkdh09xmjUGhw7uDA_ETIwFkocOAeE1WnnogzybQnKbLlZzX6T6-UcTUO2iF_CKt-ELv2TBJOMH1BHQ3_oUJ0fo9oifDlvn2UMao4xLAGMqmfDOXCb8p9WLNqRCDoIBzG6qVm94B5GEoPjXijMqRLZzvLqP1buQ_ZakwQXKag=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/d003c2ef-dbe5-48e7-a128-7d191ae82b72/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1Q3ZziYnHkUqdUM825WM1MUtQJjV9Zlk1WQcYT-XZal2vUpVVUkuFgz-DKjlulq47bkB8FfB1r4UB5Kh5-ryj3VZd-l1moL1zzMBg5vypF2Q9kOerpvdzOeNSm3gr1zjdKdu8j0mw-Dxr0qo6ya_URlOnUrX6OGqQDcLEji0fYjuy6AN-iq5mK_g=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/f7bbea2a-8031-4b3b-a820-26e746f8243d/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1uEZ8R1nfVjPhrS11xgoY3XZiIBTZnRE06CD6wRIxukqHhRtd_W-7Lf3ZllG39zcOHBiqbQUFPyMR-UQbbRFiJ_7rhBIAtiXsZdvAa7IiOVKlq3Fuh4enYmzwdHP71zIMXTYKteJZDG_AtFVtjc8kpJGjgy9nNTT2tVQ76Nmv75FsmQRYNN6jq=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/b2ab5437-799f-4f0a-8b50-8d89718dd9f8/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2OX6nw1-4JnqMln9yZw15_NqUQFw7lrHevT0L1I130v23wYywRwvlC1QfRkAqgEghwXdmy59AkStpG0r36Az3NCe9GgbPYfcMhTRlCqfBi9cxl_Tqhj5QBL6NTUnXW8Uwj_LtREzlahoy_KrzUSMixz-YKKJ6HR2x5hWh1WTaRfzuklt6eT0iR=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/27bedd81-aa89-43b8-b974-7ae6756fd800/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2WzQquysFrRckZgNpXGEkdrE0wagBOg5XzBOyWQRMMyj9H0qFSwdUR228mMKNtuAT5JQwdRMpDkdatrxloVG5uvF7WbrlqAN5JwL38GA4-GfypVHXkwfmQy3pYaMDm3iWatHnnU9WN9uL7Uns5C45sPj4uvvnHSMkm3-kTXkwIVQrrJjuwTNBsgg=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/3cb970c3-a2db-4e04-b859-d3066a0d76e3/l.jpg"
+    },
+    {
+     "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3_Lg9OXbjd6WYj7LEWRCY5HsF6s5MyaZtj6IPz5LIXzCH1IWMVleUtZySuL4Z-hOVCstZdpIQo3aZWTjKvAVEl-gFpNnF3t8lCl1Cdxv4F6FwkTUPkQl4rBCTC71PaN6HRXLY6m5AbWijBFM3QGHkLjLMzJHOoZoASVWdEABYOL6GvVLpWqZRO=s287-w287-h192-n-k-no-v1",
+     "original_image": "https://img.holidu.com/images/cbcdbe27-50b5-4c07-83e4-4425617f2b3e/l.jpg"
+    }
+   ],
+   "location_rating": 3.6,
+   "amenities": [
+    "Ar-condicionado",
+    "Sacada",
+    "Academia",
+    "Aquecimento",
+    "Tábua de passar roupa",
+    "Cozinha",
+    "Microondas",
+    "Máquina de lavar roupas",
+    "Acessível para pessoas em cadeira de rodas",
+    "Estacionamento grátis"
+   ],
+   "excluded_amenities": [
+    "Sem traslado do aeroporto",
+    "Sem acesso à praia",
+    "Não é ideal para crianças",
+    "Café da manhã não incluído",
+    "Sem banheira de hidromassagem externa",
+    "Sem piscina coberta",
+    "Sem churrasqueira",
+    "Sem piscina externa",
+    "Não aceita animais de estimação",
+    "Sem área para não fumantes",
+    "Sem TV a cabo",
+    "Sem Wi-Fi"
+   ],
+   "essential_info": [
+    "Todo o apartamento",
+    "Acomodação para: 4",
+    "2 quartos",
+    "1 banheiro",
+    "2 camas",
+    "66 m²"
+   ],
+   "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoQ1cqJ8ZOQu4KLARoNL2cvMTF5cDY4eGIxbhAC",
+   "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoQ1cqJ8ZOQu4KLARoNL2cvMTF5cDY4eGIxbhAC"
+  }
+ ],
+ "serpapi_pagination": {
+  "current_from": 1,
+  "current_to": 18,
+  "next_page_token": "CBI=",
+  "next": "https://serpapi.com/search.json?adults=4&bedrooms=2&check_in_date=2027-03-12&check_out_date=2027-03-15&children=0&currency=EUR&engine=google_hotels&gl=pt&hl=pt&next_page_token=CBI%3D&q=M%C3%A1laga%2C+Espanha&sort_by=3&vacation_rentals=true"
+ }
+}
