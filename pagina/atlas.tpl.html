@@ -62,7 +62,7 @@ button{font:inherit;color:inherit}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 #probe{position:absolute;visibility:hidden;pointer-events:none;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 
-.app{position:relative;height:100%;height:100dvh;overflow:hidden;overflow:clip;background:var(--sea);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.app{position:fixed;inset:0;overflow:hidden;overflow:clip;background:var(--sea);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 
 /* mapa: mar, baixios junto à costa, terra, fronteiras, nomes */
 .map{position:absolute;inset:0;z-index:0;isolation:isolate;contain:paint;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;cursor:grab;overflow:hidden;background:var(--sea)}
@@ -110,7 +110,7 @@ button{font:inherit;color:inherit}
 @keyframes spark{0%{opacity:1;transform:rotate(var(--a)) translateY(-9px) scaleY(.3)}55%{opacity:1}100%{opacity:0;transform:rotate(var(--a)) translateY(-34px) scaleY(1)}}
 
 /* topo: o título vive no mar, as ferramentas à direita */
-.top{position:absolute;z-index:2;top:0;left:0;right:0;pointer-events:none;padding:calc(env(safe-area-inset-top,0px) + 10px) max(12px,env(safe-area-inset-right,0px)) 0 max(14px,env(safe-area-inset-left,0px));display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.top{position:absolute;z-index:2;top:0;left:0;right:0;pointer-events:none;padding:calc(max(env(safe-area-inset-top,0px),var(--fbT,0px)) + 10px) max(12px,env(safe-area-inset-right,0px)) 0 max(14px,env(safe-area-inset-left,0px));display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
 .top::before{content:"";position:absolute;z-index:-1;left:0;right:0;top:0;height:calc(100% + 18px);background:linear-gradient(var(--sea) 55%,transparent);opacity:.92;pointer-events:none}
 .brand{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-shadow:0 0 6px var(--sea),0 0 12px var(--sea),0 0 2px var(--sea)}
 .brand h1{margin:0;font:400 27px/1.05 var(--disp);letter-spacing:-.005em;white-space:nowrap}
@@ -136,7 +136,7 @@ button{font:inherit;color:inherit}
 .zoom button:active{background:var(--soft)}
 @media(hover:none),(pointer:coarse){.zoom .zb{display:none}.zoom button+button{border-top:0}}
 .app[data-snap="full"] .top,.app[data-snap="full"] #pins,.app[data-snap="full"] #ov{visibility:hidden}
-.bpop{pointer-events:auto;position:absolute;top:calc(env(safe-area-inset-top,0px) + 62px);right:max(12px,env(safe-area-inset-right,0px));left:max(12px,env(safe-area-inset-left,0px));max-width:420px;margin-left:auto;padding:14px 16px 6px;background:var(--card);border-radius:20px;box-shadow:var(--shadow),inset 0 0 0 .5px var(--line);transform-origin:top right;animation:pop .18s ease-out}
+.bpop{pointer-events:auto;position:absolute;top:calc(max(env(safe-area-inset-top,0px),var(--fbT,0px)) + 62px);right:max(12px,env(safe-area-inset-right,0px));left:max(12px,env(safe-area-inset-left,0px));max-width:420px;margin-left:auto;padding:14px 16px 6px;background:var(--card);border-radius:20px;box-shadow:var(--shadow),inset 0 0 0 .5px var(--line);transform-origin:top right;animation:pop .18s ease-out}
 .bh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:15px;color:var(--mut)}
 .bh output{font:400 23px/1 var(--disp);color:var(--ink);font-variant-numeric:tabular-nums}
 .bpop input{display:block;width:100%;height:44px;margin:0;accent-color:var(--acc);cursor:pointer}
@@ -145,7 +145,7 @@ button{font:inherit;color:inherit}
 .bf button{border:0;background:none;color:var(--ink);text-decoration:underline;text-underline-offset:3px;font-weight:600;font-size:15px;min-height:44px;padding:0 2px;cursor:pointer}
 
 /* painel */
-.sheet{position:absolute;z-index:3;left:0;right:0;bottom:0;top:calc(env(safe-area-inset-top,0px) + 10px);display:flex;flex-direction:column;background:var(--card);border-radius:22px 22px 0 0;box-shadow:var(--sheet-shadow);transform:translate3d(0,100%,0);transition:transform .38s cubic-bezier(.2,.9,.25,1);will-change:transform}
+.sheet{position:absolute;z-index:3;left:0;right:0;bottom:0;top:calc(max(env(safe-area-inset-top,0px),var(--fbT,0px)) + 10px);display:flex;flex-direction:column;background:var(--card);border-radius:22px 22px 0 0;box-shadow:var(--sheet-shadow);transform:translate3d(0,100%,0);transition:transform .38s cubic-bezier(.2,.9,.25,1);will-change:transform}
 .sheet.dragging,.sheet.still{transition:none}
 .grab{flex:none;position:relative;z-index:1;background:var(--card);border-radius:22px 22px 0 0;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;padding:0 max(16px,env(safe-area-inset-right,0px)) 12px max(16px,env(safe-area-inset-left,0px));transition:box-shadow .2s}
 .grab.sc{box-shadow:0 .5px 0 var(--line),0 10px 14px -12px rgba(14,26,43,.4)}
@@ -294,9 +294,9 @@ button{font:inherit;color:inherit}
 .btn:active,.tchip:active,.nseg button:not(:disabled):active{scale:.96}
 .x:active span{scale:.88}
 .rb:active{background:var(--soft)}
-.standalone .top{padding-top:calc(max(env(safe-area-inset-top,0px),20px) + 10px)}
-.standalone .sheet{top:calc(max(env(safe-area-inset-top,0px),20px) + 10px)}
-.standalone .bpop{top:calc(max(env(safe-area-inset-top,0px),20px) + 62px)}
+.standalone .top{padding-top:calc(max(env(safe-area-inset-top,0px),var(--fbT,0px),20px) + 10px)}
+.standalone .sheet{top:calc(max(env(safe-area-inset-top,0px),var(--fbT,0px),20px) + 10px)}
+.standalone .bpop{top:calc(max(env(safe-area-inset-top,0px),var(--fbT,0px),20px) + 62px)}
 @media(min-width:760px){.sheet{left:16px;right:auto;width:400px}.top{padding-left:432px}}
 @media(max-width:350px){.brand h1{font-size:22px}.dtop h2,.chd h2{font-size:30px}.acts{grid-template-columns:1fr 1fr}.acts .btn.p{grid-column:1/-1}}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]) #arc{filter:drop-shadow(0 0 5px var(--acc))}}
@@ -537,7 +537,13 @@ if(navigator.standalone||matchMedia("(display-mode:standalone)").matches)documen
 const view={x:0,y:0,s:1};let minS=.3;const maxS=7;
 
 let obst=[],fitS=1;
-function metrics(){W=app.clientWidth;H=app.clientHeight;safeB=parseFloat(getComputedStyle($("probe")).paddingBottom)||0;sheetH=sheet.offsetHeight;
+/* reserva das margens: no modo app do iPhone o env() pode chegar a 0 (Simulator, 6/12); num iPhone sem botão
+   de início (ecrã de 812 pt ou mais, ao alto) usa-se a barra de estado e a barra de início habituais até o env() chegar */
+const IOS=/iPhone|iPod/.test(navigator.userAgent),APPIOS=IOS&&navigator.standalone===true;let fbB=0;
+function saFix(){const cs=getComputedStyle($("probe")),t=parseFloat(cs.paddingTop)||0,b=parseFloat(cs.paddingBottom)||0,r=document.documentElement.style;
+const alto=innerHeight>=innerWidth,sh=Math.max(screen.width,screen.height);
+if(APPIOS&&alto&&sh>=812&&!t&&!b){r.setProperty("--fbT",(sh>=852?59:47)+"px");fbB=34}else{r.removeProperty("--fbT");fbB=0}return b}
+function metrics(){const envB=saFix();W=app.clientWidth;H=app.clientHeight;safeB=Math.max(envB,fbB);sheetH=sheet.offsetHeight;
 peekH=Math.min(sheetH,grab.offsetHeight+safeB);
 const a=app.getBoundingClientRect();topH=$("lrow").getBoundingClientRect().bottom-a.top+4;wide=W>=760;
 obst=[$("zoom"),$("b-chip"),$("b-pop")].filter(e=>!e.hidden).map(e=>{const r=e.getBoundingClientRect();return[r.left-a.left-4,r.top-a.top-4,r.right-a.left+4,r.bottom-a.top+4]})}
