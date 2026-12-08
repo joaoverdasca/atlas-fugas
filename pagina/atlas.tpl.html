@@ -297,7 +297,18 @@ button{font:inherit;color:inherit}
 .standalone .top{padding-top:calc(max(env(safe-area-inset-top,0px),var(--fbT,0px),20px) + 10px)}
 .standalone .sheet{top:calc(max(env(safe-area-inset-top,0px),var(--fbT,0px),20px) + 10px)}
 .standalone .bpop{top:calc(max(env(safe-area-inset-top,0px),var(--fbT,0px),20px) + 62px)}
-@media(min-width:760px){.sheet{left:16px;right:auto;width:400px}.top{padding-left:432px}}
+/* ecrãs largos (PC, app no computador): painel fixo à esquerda com a altura toda, o mapa no resto;
+   o título e a legenda ficam no topo do painel, a conta abre logo inteira */
+@media(min-width:760px){
+.app{--sw:clamp(384px,30vw,440px)}
+.brand{text-shadow:none}
+.sheet{left:0;right:auto;top:0!important;bottom:0;width:var(--sw);border-radius:0;transform:none!important;transition:none;padding-top:var(--hdr,96px);box-shadow:1px 0 0 var(--line),var(--sheet-shadow)}
+.grab{border-radius:0}.handle,#d-more{display:none}
+.sheet[data-snap] .body{visibility:visible;overflow-y:auto;touch-action:pan-y;transition:none}
+.app[data-snap="full"] .top,.app[data-snap="full"] #pins,.app[data-snap="full"] #ov{visibility:visible}
+.top{z-index:4;padding-left:max(16px,env(safe-area-inset-left,0px))}
+.top::before{display:none}
+}
 @media(max-width:350px){.brand h1{font-size:22px}.dtop h2,.chd h2{font-size:30px}.acts{grid-template-columns:1fr 1fr}.acts .btn.p{grid-column:1/-1}}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]) #arc{filter:drop-shadow(0 0 5px var(--acc))}}
 :root[data-theme="dark"] #arc{filter:drop-shadow(0 0 5px var(--acc))}
@@ -545,7 +556,7 @@ const alto=innerHeight>=innerWidth,sh=Math.max(screen.width,screen.height);
 if(APPIOS&&alto&&sh>=812&&!t&&!b){r.setProperty("--fbT",(sh>=852?59:47)+"px");fbB=34}else{r.removeProperty("--fbT");fbB=0}return b}
 function metrics(){const envB=saFix();W=app.clientWidth;H=app.clientHeight;safeB=Math.max(envB,fbB);sheetH=sheet.offsetHeight;
 peekH=Math.min(sheetH,grab.offsetHeight+safeB);
-const a=app.getBoundingClientRect();topH=$("lrow").getBoundingClientRect().bottom-a.top+4;wide=W>=760;
+const a=app.getBoundingClientRect();topH=$("lrow").getBoundingClientRect().bottom-a.top+4;wide=W>=760;app.style.setProperty("--hdr",Math.round(topH+14)+"px");
 obst=[$("zoom"),$("b-chip"),$("b-pop")].filter(e=>!e.hidden).map(e=>{const r=e.getBoundingClientRect();return[r.left-a.left-4,r.top-a.top-4,r.right-a.left+4,r.bottom-a.top+4]})}
 const offs=sn=>sn==="full"?0:sn==="half"?Math.max(0,sheetH-Math.max(peekH+120,Math.round(H*.6))):Math.max(0,sheetH-peekH);
 function win(sn){sn=sn||snap;if(sn==="full")sn="half";if(wide)return{l:sheet.offsetLeft+sheet.offsetWidth+8,r:W-8,t:topH,b:H-8};return{l:0,r:W,t:topH,b:H-sheetH+offs(sn)}}
@@ -570,14 +581,14 @@ const f={s:view.s,cx:view.x+px/view.s,cy:view.y+py/view.s};
 const set=k=>{view.s=f.s*Math.pow(to.s/f.s,k);view.x=f.cx+(to.cx-f.cx)*k-px/view.s;view.y=f.cy+(to.cy-f.cy)*k-py/view.s};
 if(RM.matches||ms<=0){set(1);clampView();render();done&&done();return}
 const t0=performance.now();const step=now=>{const k=Math.min(1,(now-t0)/ms);set(1-Math.pow(1-k,3));if(k===1)clampView();render();if(k<1)raf=requestAnimationFrame(step);else done&&done()};raf=requestAnimationFrame(step)}
-function fitTarget(sn,all){const w=win(sn),ok=cur.items.filter(p=>!over(p)).slice(0,12),its=all||!ok.length?cur.all:ok;let x0=LP[0],x1=LP[0],y0=LP[1],y1=LP[1];
+function fitTarget(sn,all){const w=win(sn),ok=cur.items.filter(p=>!over(p)).slice(0,wide?40:12),its=all||!ok.length?cur.all:ok;let x0=LP[0],x1=LP[0],y0=LP[1],y1=LP[1];
 for(const p of its){x0=Math.min(x0,p.x);x1=Math.max(x1,p.x);y0=Math.min(y0,p.y);y1=Math.max(y1,p.y)}
 const pl=x0===LP[0]?72:38,pr=34,pt=34,pb=30,s=Math.min(2.4,(w.r-w.l-pl-pr)/(x1-x0),(w.b-w.t-pt-pb)/(y1-y0)),slack=Math.max(0,(w.b-w.t-pt-pb)-(y1-y0)*s);
 return{s,cx:(x0+x1)/2+((pr-pl)/2)/s,cy:(y0+y1)/2+((pb-pt)/2)/s-slack*.15/s}}
 function fit(ms,all){const wp=win("peek"),B=G.box;minS=Math.max((wp.r-wp.l)/(B[2]-B[0]),wp.b/(B[3]-B[1]))*1.02;const t=fitTarget(undefined,all);t.s=Math.max(t.s,minS);fitS=all?Math.max(fitTarget().s,minS):t.s;tween(t,ms,()=>layout(ms>0))}
 /* voo até ao destino: o mapa enquadra Lisboa e o destino, para a linha se ver inteira */
 function centre(key,ms){const p=BY[key];if(!p)return;const w=win(),x0=Math.min(LP[0],p.x),x1=Math.max(LP[0],p.x),y1=Math.max(LP[1],p.y),y0=Math.min(LP[1],p.y)-(x1-x0)*.2,pl=64,pr=64,pt=58,pb=40;
-const s=Math.max(minS,Math.min(fitS*2.3,(w.r-w.l-pl-pr)/Math.max(1,x1-x0),(w.b-w.t-pt-pb)/Math.max(1,y1-y0)));
+const s=Math.max(minS,Math.min(fitS*(wide?1.6:2.3),(w.r-w.l-pl-pr)/Math.max(1,x1-x0),(w.b-w.t-pt-pb)/Math.max(1,y1-y0)));
 tween({s,cx:(x0+x1)/2+((pr-pl)/2)/s,cy:(y0+y1)/2+((pb-pt)/2)/s},ms==null?560:ms,()=>layout(true))}
 function zoomAt(px,py,f){const s2=Math.min(maxS,Math.max(minS,view.s*f)),mx=view.x+px/view.s,my=view.y+py/view.s;view.s=s2;view.x=mx-px/s2;view.y=my-py/s2;clampView()}
 function zoomBy(f){const w=win(),px=(w.l+w.r)/2,py=(w.t+w.b)/2,s=Math.min(maxS,Math.max(minS,view.s*f));tween({s,cx:view.x+px/view.s,cy:view.y+py/view.s},240,()=>layout(true))}
@@ -588,7 +599,7 @@ function layout(anim){const s=view.s,b=win(),all=cur.items,G=2.5;if(!all.length|
 const B={l:b.l+4,r:b.r-4,t:b.t+2,b:b.b-4};
 const posA=all.map(p=>[(p.x-view.x)*s,(p.y-view.y)*s]);
 /* na vista geral só levam etiqueta os 12 mais baratos (dentro do limite, se houver), o escolhido e os marcados; ao aproximar levam todos */
-const near=s>=fitS*1.45;map.classList.toggle("near",s>=fitS*1.25);const cm=[],top=all.filter(p=>!over(p)).slice(0,12),nm5=top.slice(0,5);
+const near=s>=fitS*1.45;map.classList.toggle("near",s>=fitS*1.25);const cm=[],top=all.filter(p=>!over(p)).slice(0,wide?40:12),nm5=wide?top:top.slice(0,5);
 all.forEach((p,i)=>{const on=p.key===sel,q=posA[i],vis=q[0]>B.l+6&&q[0]<B.r-6&&q[1]>B.t+4&&q[1]<B.b;p.lab=on||vis&&(near||cm.includes(p.key)||top.includes(p));p.el.classList.toggle("mini",!p.lab);p.named=p.lab&&!on&&(near||nm5.includes(p));p.el.classList.toggle("nmd",p.named);p.ln.style.display=p.lab?"":"none";p.dot.setAttribute("r",on?"5.5":p.lab?"3.6":"3.4")});
 const idx=[];all.forEach((p,i)=>{if(p.lab)idx.push(i)});const its=idx.map(i=>all[i]),pos=idx.map(i=>posA[i]),n=its.length;
 const lx=(LP[0]-view.x)*s,ly=(LP[1]-view.y)*s,fixed=[[lx-54,ly-10,lx+8,ly+10]].concat(obst);
@@ -645,12 +656,12 @@ function renderMiss(){const s=view.s;for(const p of cur.miss)if(p.md){const x=(p
 
 /* ---------- painel ---------- */
 function pad(){body.style.paddingBottom=(curOff+safeB+20+0)+"px"}
-function setSnap(sn,still){snap=sn;curOff=offs(sn);if(still){sheet.classList.add("still");requestAnimationFrame(()=>requestAnimationFrame(()=>sheet.classList.remove("still")))}
+function setSnap(sn,still){if(wide)sn="full";snap=sn;curOff=offs(sn);if(still){sheet.classList.add("still");requestAnimationFrame(()=>requestAnimationFrame(()=>sheet.classList.remove("still")))}
 sheet.dataset.snap=sn;sheet.style.transform=`translate3d(0,${curOff}px,0)`;sheet.style.setProperty("--off",curOff+"px");pad();body.inert=sn==="peek";
 $("handle").setAttribute("aria-label",sn==="peek"?"Abrir o painel a meio":sn==="half"?"Abrir o painel todo":"Recolher o painel");
 $("d-more").textContent=sn==="full"?"Ver mapa":"Detalhes";app.dataset.snap=sn}
 let drag=null;
-function dragStart(y){try{const s=getSelection();if(s&&s.rangeCount)s.removeAllRanges()}catch(_){}drag={y0:y,o0:curOff,tr:[[performance.now(),y]]};sheet.classList.add("dragging")}
+function dragStart(y){if(wide)return;try{const s=getSelection();if(s&&s.rangeCount)s.removeAllRanges()}catch(_){}drag={y0:y,o0:curOff,tr:[[performance.now(),y]]};sheet.classList.add("dragging")}
 function dragMove(y){if(!drag)return;let o=drag.o0+(y-drag.y0);const mx=offs("peek");if(o<0)o=o/3;if(o>mx)o=mx+(o-mx)/3;curOff=o;sheet.style.transform=`translate3d(0,${o.toFixed(1)}px,0)`;sheet.style.setProperty("--off",Math.max(0,o).toFixed(0)+"px");
 const now=performance.now();drag.tr.push([now,y]);while(drag.tr.length>2&&now-drag.tr[0][0]>120)drag.tr.shift()}
 function dragEnd(){if(!drag)return;const tr=drag.tr,a=tr[0],z=tr[tr.length-1],v=z[0]>a[0]?(z[1]-a[1])/(z[0]-a[0]):0;drag=null;sheet.classList.remove("dragging");
@@ -659,7 +670,7 @@ if(Math.abs(v)>.35){if(v>0){t=2;for(let i=0;i<3;i++)if(os[i]>curOff+4){t=i;break
 else{let bd=1e9;os.forEach((o,i)=>{const d=Math.abs(o-curOff);if(d<bd){bd=d;t=i}})}
 setSnap(sn[t]);afterSnap()}
 let touched=false;
-function afterSnap(){if(sel&&BY[sel]&&BY[sel].avail)centre(sel);else if(!touched&&snap!=="full")fit(380);else{clampView();render()}}
+function afterSnap(){if(sel&&BY[sel]&&BY[sel].avail)centre(sel);else if(!touched&&(snap!=="full"||wide))fit(380);else{clampView();render()}}
 let supp=false;
 function bindDrag(el,can){let g=null;
 el.addEventListener("pointerdown",e=>{supp=false;if(e.pointerType==="mouse"&&e.button)return;if(!can())return;g={id:e.pointerId,y:e.clientY,on:false}});
@@ -857,7 +868,7 @@ document.addEventListener("keydown",e=>{if((e.key==="+"||e.key==="-")&&snap!=="f
 /* a página nunca faz scroll: se o foco tentar puxá-la, volta ao sítio */
 app.addEventListener("scroll",()=>{app.scrollTop=0;app.scrollLeft=0});
 window.addEventListener("scroll",()=>{if(window.scrollX||window.scrollY)window.scrollTo(0,0)});
-let rz=0;const onResize=()=>{clearTimeout(rz);rz=setTimeout(()=>{if(!started)return;const w=W,h=H,sb=safeB;metrics();if(w===W&&h===H&&sb===safeB)return;setSnap(snap,true);if(sel&&BY[sel]&&BY[sel].avail)centre(sel,0);else fit(0)},80)};
+let rz=0;const onResize=()=>{clearTimeout(rz);rz=setTimeout(()=>{if(!started)return;const w=W,h=H,sb=safeB,ww=wide;metrics();if(w===W&&h===H&&sb===safeB)return;setSnap(ww&&!wide?"peek":snap,true);if(sel&&BY[sel]&&BY[sel].avail)centre(sel,0);else fit(0)},80)};
 window.addEventListener("resize",onResize);if(window.visualViewport)visualViewport.addEventListener("resize",onResize);
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{if(!started)return;const p=peekH;metrics();if(Math.abs(p-peekH)>1){setSnap(snap,true);if(!sel&&cur.items.length)fit(0)}});
 

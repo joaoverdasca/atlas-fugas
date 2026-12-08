@@ -1,5 +1,5 @@
 /* Atlas de fugas: rede primeiro, cache como reserva (offline com os últimos dados). */
-const CACHE = "atlas-b0207607ce";
+const CACHE = "atlas-042577138a";
 const BASE = ["./", "./index.html", "./atlas.json", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(BASE.map(u => c.add(u).catch(() => null)))).then(() => self.skipWaiting()));
