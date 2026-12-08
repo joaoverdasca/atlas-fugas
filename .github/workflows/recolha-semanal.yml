@@ -10,6 +10,9 @@ on:
       so_destinos:
         description: "Só estes destinos nas casas (ex.: MAD,LON); vazio = todos"
         default: ""
+      max_1q:
+        description: "Pesquisas de casas de 1 quarto (2 adultos), em rotação"
+        default: "20"
 permissions:
   contents: write
 concurrency: recolha
@@ -28,13 +31,18 @@ jobs:
         run: python scripts/recolher_voos.py
         env:
           TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
+      - name: Quota da SerpApi (antes)
+        if: ${{ !cancelled() }}
+        run: python scripts/quota_serpapi.py
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
       - name: Casas (SerpApi)
         if: ${{ !cancelled() }}
         run: python scripts/recolher_casas.py
         env:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           MAX_CASAS: ${{ inputs.max_casas || '40' }}
-          MAX_1Q: "20"
+          MAX_1Q: ${{ inputs.max_1q || '20' }}
           SO_DESTINOS: ${{ inputs.so_destinos || '' }}
       - name: Gerar atlas.json
         if: ${{ !cancelled() }}
