@@ -16,7 +16,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from atlas.base import abrir, destinos, fechar_recolha, nova_recolha  # noqa: E402
 
 ORIGEM = "LIS"
-MESES = int(os.environ.get("MESES", "6"))
+MESES = int(os.environ.get("MESES", "12"))  # 12 meses desde 8/12 (decisão do João); depois de 6 há poucos preços
 FONTE = "Travelpayouts (Aviasales Data API, cache)"
 
 
@@ -68,7 +68,7 @@ def main():
                 continue
             for x in r.get("data") or []:
                 nn = noites(x.get("departure_at"), x.get("return_at"))
-                if nn is None or not 1 <= nn <= 7:
+                if nn is None or not 1 <= nn <= 14:
                     continue
                 link = "https://www.aviasales.com" + x["link"] if x.get("link") else None
                 con.execute("""INSERT INTO voos (recolha_id,destino,aeroporto,ida,volta,noites,preco_eur,companhia,

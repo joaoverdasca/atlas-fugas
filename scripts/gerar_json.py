@@ -15,7 +15,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from atlas.base import RAIZ, abrir  # noqa: E402
 
 JANELA_DIAS = int(os.environ.get("JANELA_DIAS", "56"))  # só preços vistos nas últimas 8 semanas
-NOITES = (1, 2, 3, 4)
+NOITES = tuple(range(1, 15))  # 1 a 14 noites desde 8/12
 
 
 def quantis(v):
@@ -28,6 +28,15 @@ def quantis(v):
     return {"med": round(q[1], 2), "p25": round(q[0], 2), "p75": round(q[2], 2), "min": v[0], "n": len(v)}
 
 
+def dias_baratos(vs, k=3):
+    melhor = {}
+    for v in vs:
+        ida = (v["ida"] or "")[:10]
+        if ida and ida > dt.date.today().isoformat() and (ida not in melhor or v["preco_eur"] < melhor[ida][2]):
+            melhor[ida] = (ida, (v["volta"] or "")[:10], v["preco_eur"])
+    return [{"ida": a, "volta": b, "voo": round(p)} for a, b, p in sorted(melhor.values(), key=lambda x: (x[2], x[0]))[:k]]
+
+
 def main():
     con = abrir()
     desde = (dt.date.today() - dt.timedelta(days=JANELA_DIAS)).isoformat()
@@ -38,7 +47,7 @@ def main():
                "SELECT tipo, MAX(quando) AS ultima, SUM(registos) AS registos FROM recolhas GROUP BY tipo")],
            "destinos": []}
     for d in con.execute("SELECT * FROM destinos ORDER BY cidade"):
-        voos = con.execute("""SELECT mes, noites, preco_eur, companhia, semana FROM voos_mes
+        voos = con.execute("""SELECT mes, noites, ida, volta, preco_eur, companhia, semana FROM voos_mes
                               WHERE destino=? AND semana>=strftime('%Y-%W', ?) AND mes>=?""", (d["codigo"], desde, hoje_mes)).fetchall()
         casas = con.execute("""SELECT mes, noite_eur FROM casas_noite WHERE destino=? AND visto_em>=?
                                AND ((nota_escala=5 AND nota>=4.3) OR (nota_escala=10 AND nota>=8.0) OR nota IS NULL)""",
@@ -65,6 +74,8 @@ def main():
                     "voo": qv, "ryanair": round(fr / len(pv), 2),
                     "casa_noite": {**qc, "do_mes": proprio} if qc else None,
                     "fixo": round(fixo, 2),
+                    # os 3 dias de partida mais baratos que se viram, cada um com o voo mais barato desse dia
+                    "dias": dias_baratos([v for v in voos if v["mes"] == mes and v["noites"] == n]),
                 }
             if por_n:
                 meses[mes] = por_n

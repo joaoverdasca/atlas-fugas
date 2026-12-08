@@ -164,6 +164,15 @@ button{font:inherit;color:inherit}
 .nseg button{border:0;border-radius:10px;min-height:44px;padding:0;background:none;font:600 17px/1 var(--body);font-variant-numeric:tabular-nums;color:var(--mut);cursor:pointer;transition:background-color .15s,color .15s,box-shadow .15s,scale .12s ease-out}
 .nseg button[aria-pressed="true"]{background:var(--thumb);color:var(--ink);box-shadow:0 0 0 .5px var(--line),0 2px 6px rgba(14,26,43,.14)}
 .nseg button:disabled{opacity:.3;cursor:default}
+.mseg button small{display:block;margin-top:3px;font:500 10.5px/1 var(--body);letter-spacing:.02em;opacity:.75}
+.nseg .nb.step{grid-auto-flow:row;grid-template-columns:64px minmax(0,1fr) 64px;align-items:center}
+.nb.step button{color:var(--ink);font-size:24px;font-weight:500}
+.nb.step output{text-align:center;font:600 17px/1 var(--body);font-variant-numeric:tabular-nums;color:var(--ink)}
+.days{list-style:none;margin:6px 0 4px;padding:0}
+.days li+li{border-top:1px solid var(--line)}
+.days a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:46px;color:var(--ink);text-decoration:none;font-size:16px}
+.days a b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.days a:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:6px}
 .chev{width:16px;height:16px;fill:none;stroke:var(--mut);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
 
 /* cartão do destino */
@@ -447,6 +456,8 @@ const BUILD="/*BUILD*/";
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const nts=n=>n+" noite"+(n>1?"s":"");
+const NOITES=[1,2,3,4,5,6,7,8,9,10,11,12,13,14];
+const dDay=s=>{const d=new Date(s+"T12:00:00");return `${WDS[d.getDay()]} ${d.getDate()} ${MC[d.getMonth()]}`};
 const r0=v=>String(Math.round(v)).replace(/\B(?=(\d{3})+$)/g," ")+" €";
 const nm=p=>p.city;
 const MES=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
@@ -492,7 +503,7 @@ for(const k in BY)if(!DEST.includes(BY[k]))delete BY[k];
 MONTHS=[...ms].sort();RANGE=hi?[Math.ceil(lo/10)*10,Math.ceil(hi/10)*10]:[0,0];cur.all=DEST}
 load(EMB);
 const nightsOK=n=>DEST.some(p=>entry(p,mon,n));
-function fixPick(){if(!MONTHS.includes(mon))mon=MONTHS[0]||"";if(!mon)return;if(!nightsOK(NB)){const o=[NB,NB+1,NB-1,NB+2,NB-2,NB+3,NB-3].filter(n=>n>=1&&n<=4);NB=o.find(nightsOK)||NB}}
+function fixPick(){if(!MONTHS.includes(mon))mon=MONTHS[0]||"";if(!mon)return;if(!nightsOK(NB)){const o=[NB,NB+1,NB-1,NB+2,NB-2,NB+3,NB-3,NB+4,NB-4,NB+5,NB-5,NB+6,NB-6,NB+7].filter(n=>n>=1&&n<=14);NB=o.find(nightsOK)||NB}}
 
 /* ---------- a conta de um destino: as partes arredondadas somam o total do atlas.json ---------- */
 function parts(p,e){const n=NB,c=p.cab,X=[["voo",e.voo.med],["casa",e.casa_noite.med*n/4],["transportes",c.transporte||0],["comida",(c.comida_dia||0)*(n+.5)]];if((c.eta||0)>0)X.push(["ETA",c.eta]);
@@ -529,6 +540,9 @@ const info=[
 return `<h3>A conta, por pessoa</h3>
 <p class="eq">${L.map(x=>`<span>${esc(x[0])} ${r0(x[1])}</span>`).join(" + ")} <span class="tot">= ${r0(t.med)} por pessoa</span></p>
 <p class="lead">Para os 4, ${r0(t.med*4)}. Valores arredondados ao euro.</p>
+${(e.dias||[]).length?`<h3>Dias mais baratos que vimos</h3>
+<ul class="days">${e.dias.map(x=>`<li><a href="${gf(p.id,x.ida,x.volta)}" target="_blank" rel="noopener"><span>${esc(dDay(x.ida))} a ${esc(dDay(x.volta))}</span><b>voo ${r0(x.voo)}</b></a></li>`).join("")}</ul>
+<p class="lead">Só o voo, ida e volta por pessoa. Cada linha abre o Google Voos nessas datas, com o preço de agora.</p>`:""}
 <h3>Baixo, típico, alto</h3>
 ${rangeHTML(t)}
 <p class="lead">${t.p75<=t.p25?"Ainda só há um preço por parte, por isso não há intervalo.":`Abaixo de ${r0(t.p25)} é barato para este destino, acima de ${r0(t.p75)} é caro. Somam o P25 e o P75 de cada parte.`}</p>
@@ -550,7 +564,7 @@ let W=0,H=0,safeB=0,sheetH=0,peekH=0,curOff=0,topH=96,wide=false;
 let mode="list",sel=null,snap="peek",listSnap="peek",listScroll=0,fromList=false;
 const FRAMED=(()=>{try{return window.self!==window.top}catch(_){return true}})();
 const HTTP=/^https?:$/.test(location.protocol);
-try{const s=JSON.parse(localStorage.getItem("atlas-fugas")||"{}");if(s.b>0)BUD=+s.b||0;if(s.n>=1&&s.n<=4)NB=+s.n}catch(_){}
+try{const s=JSON.parse(localStorage.getItem("atlas-fugas")||"{}");if(s.b>0)BUD=+s.b||0;if(s.n>=1&&s.n<=14)NB=+s.n}catch(_){}
 if(navigator.standalone||matchMedia("(display-mode:standalone)").matches)document.documentElement.classList.add("standalone");
 
 const view={x:0,y:0,s:1};let minS=.3;const maxS=7;
@@ -732,16 +746,18 @@ if(mode==="list"){listSnap=snap;listScroll=body.scrollTop;fromList=!!fl;opener=d
 mode="dest";fillDest(p);showHead();body.scrollTop=0;setSel(key);metrics();setSnap(sn);if(sn!=="full")centre(key);else render();hpush(noPush);foc($("d-name"))}
 function destTags(p){$("d-tags").innerHTML=(over(p)?'<span class="badge lim">Acima do limite</span>':"")+(p.pass?'<span class="badge pp">Passaporte</span>':"")}
 function fillDest(p){$("d-eye").textContent=p.n===1?`O mais barato de ${cur.items.length}`:`${p.n}.º mais barato de ${cur.items.length}`;
-$("d-name").textContent=nm(p);$("d-v").textContent=r0(p.total);$("d-d1").textContent=r0(p.total*4);$("d-d2").textContent=mName(mon);$("dh").className="dh "+p.cls;destTags(p);
+$("d-name").textContent=nm(p);$("d-v").textContent=r0(p.total);$("d-d1").textContent=r0(p.total*4);$("d-d2").textContent=MC[+mon.slice(5)-1]+" "+mon.slice(0,4);$("dh").className="dh "+p.cls;destTags(p);
 const lk=links(p);$("d-go").href=lk.gf;$("d-bk").href=lk.bk;$("dv").innerHTML=detailHTML(p);paintPick()}
 function head(){$("legend").innerHTML=`<span class="lp"></span><span class="lk">${cur.legend.map((t,i)=>`<span><i class="d${i+1}"></i>${esc(t)}</span>`).join("")}</span>`;paintPick()}
 /* seletores de mês e de noites; desligam o que não tem preço */
-function paintPick(){const one=(id,opts,on,ok,lab,aria,cls)=>{$(id).innerHTML=`<span class="nl" aria-hidden="true">${lab}</span><div class="nb">`+opts.map(k=>`<button type="button" ${cls}="${k}" aria-label="${aria(k)}" aria-pressed="${k===on}"${ok(k)?"":" disabled"}>${k===+k?k:MC[+k.slice(5)-1]}</button>`).join("")+"</div>"};
+function paintPick(){const one=(id,opts,on,ok,lab,aria,cls)=>{$(id).innerHTML=`<span class="nl" aria-hidden="true">${lab}</span><div class="nb">`+opts.map(k=>`<button type="button" ${cls}="${k}" aria-label="${aria(k)}" aria-pressed="${k===on}"${ok(k)?"":" disabled"}>${k===+k?k:MC[+k.slice(5)-1]+`<small>${k.slice(0,4)}</small>`}</button>`).join("")+"</div>"};
 const okD=n=>!sel||!!entry(BY[sel],mon,n);
 $("months").hidden=!MONTHS.length;$("nights").hidden=!MONTHS.length;
-if(MONTHS.length){one("months",MONTHS,mon,m=>DEST.some(p=>[1,2,3,4].some(n=>entry(p,m,n))),"Mês",mFull,"data-m");
-one("nights",[1,2,3,4],NB,nightsOK,"Noites",nts,"data-n")}
-one("d-nights",[1,2,3,4],NB,okD,"Noites",nts,"data-n");
+/* noites de 1 a 14: − e + saltam para o número de noites seguinte que tem preços */
+const step=(id,ok)=>{const nx=d=>{for(let n=NB+d;n>=1&&n<=14;n+=d)if(ok(n))return n;return 0},a=nx(-1),b=nx(1);
+$(id).innerHTML=`<span class="nl" aria-hidden="true">Noites</span><div class="nb step"><button type="button" ${a?`data-n="${a}" aria-label="Menos noites, ${nts(a)}"`:'disabled aria-label="Menos noites"'}>−</button><output aria-live="polite">${nts(NB)}</output><button type="button" ${b?`data-n="${b}" aria-label="Mais noites, ${nts(b)}"`:'disabled aria-label="Mais noites"'}>+</button></div>`};
+if(MONTHS.length){one("months",MONTHS,mon,m=>DEST.some(p=>NOITES.some(n=>entry(p,m,n))),"Mês",mFull,"data-m");step("nights",nightsOK)}
+step("d-nights",okD);
 const mb=$("months").querySelector("[aria-pressed=true]");if(mb&&mb.scrollIntoView){const nb=mb.parentNode;nb.scrollLeft=Math.max(0,mb.offsetLeft-nb.clientWidth/2+mb.offsetWidth/2)}}
 /* muda o mês ou as noites (ou chegam dados novos): refaz a lista e o mapa, e mantém o destino aberto se ainda tiver preço */
 function refresh(msg){introEnd();fixPick();apply();const keep=sel&&BY[sel]&&BY[sel].avail?sel:null;cancelAnimationFrame(raf2);head();buildMap();
@@ -771,7 +787,7 @@ document.querySelectorAll("#list .row").forEach(r=>r.classList.toggle("over",ove
 const txt=BUD?`Até ${r0(BUD)}`:"Sem limite";
 $("b-lbl").textContent=BUD?txt:"Orçamento";$("b-chip").classList.toggle("on",!!BUD);$("b-out").textContent=txt;rng.setAttribute("aria-valuetext",txt);
 $("b-cnt").textContent=!BUD?n===1?"Cabe o único destino":`Cabem os ${n} destinos`:ok===1?`Cabe 1 de ${n} ${n===1?"destino":"destinos"}`:`Cabem ${ok} de ${n} destinos`;$("b-off").hidden=!BUD;
-$("psum").innerHTML=!n?(MONTHS.length?`Sem preços para ${nts(NB)} em ${esc(mName(mon))}`:"Ainda sem preços"):BUD?`<b>${ok} de ${n}</b> destinos até ${esc(r0(BUD))} em ${esc(mName(mon))}`:`<b>${n} ${n===1?"destino":"destinos"}</b> com preço em ${esc(mName(mon))}, ${nts(NB)}`;
+$("psum").innerHTML=!n?(MONTHS.length?`Sem preços para ${nts(NB)} em ${esc(mFull(mon))}`:"Ainda sem preços"):BUD?`<b>${ok} de ${n}</b> destinos até ${esc(r0(BUD))} em ${esc(mFull(mon))}`:`<b>${n} ${n===1?"destino":"destinos"}</b> com preço em ${esc(mFull(mon))}, ${nts(NB)}`;
 const lp=document.querySelector("#legend .lp");if(lp)lp.textContent=BUD?`Habitual por pessoa. Acima de ${r0(BUD)} fica esbatido`:"Habitual por pessoa, tudo incluído";
 $("b-lo").textContent=r0(lo);
 if(mode==="dest"&&sel)destTags(BY[sel])}
@@ -799,7 +815,7 @@ function toast(msg,act){const t=$("toast"),b=$("t-act");$("t-msg").textContent=m
 t.style.bottom=(snap!=="full"&&!wide?sheetH-curOff+10:safeB+14)+"px";t.hidden=true;t.getBoundingClientRect();t.hidden=false;clearTimeout(tT);tT=setTimeout(hideToast,act?5200:3200)}
 
 /* ---------- ligações e histórico: #2027-01-3 escolhe mês e noites, #MAD-2027-01-3 abre o destino; voltar atrás fecha ---------- */
-const parseHash=h=>{const m=/^(?:([A-Za-z]{3})-)?(\d{4}-\d\d)-([1-4])$/.exec(h||"");return m?{id:(m[1]||"").toUpperCase(),mon:m[2],n:+m[3]}:null};
+const parseHash=h=>{const m=/^(?:([A-Za-z]{3})-)?(\d{4}-\d\d)-(1[0-4]|[1-9])$/.exec(h||"");return m?{id:(m[1]||"").toUpperCase(),mon:m[2],n:+m[3]}:null};
 const hashStr=()=>mon?"#"+(mode==="dest"&&sel?sel+"-":"")+mon+"-"+NB:"#";
 let depth=0,skipPop=0;
 function setHash(){if(!mon)return;try{history.replaceState(history.state,"",hashStr())}catch(_){}}
@@ -905,7 +921,7 @@ try{new ResizeObserver(reSafe).observe($("probe"),{box:"border-box"})}catch(_){}
 ["orientationchange","pageshow"].forEach(t=>window.addEventListener(t,()=>setTimeout(reSafe,80)));
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)setTimeout(reSafe,80)});
 function start(d){if(started)return;started=true;
-if(d&&MONTHS.includes(d.mon)){mon=d.mon;if(d.n>=1&&d.n<=4)NB=d.n;BUD=+d.bud||0}
+if(d&&MONTHS.includes(d.mon)){mon=d.mon;if(d.n>=1&&d.n<=14)NB=d.n;BUD=+d.bud||0}
 const h=parseHash(location.hash.slice(1));if(!d&&h&&MONTHS.includes(h.mon)){mon=h.mon;NB=h.n}
 fixPick();apply();paintSrc();head();showHead();buildMap();decorate();metrics();setSnap("peek",true);fit(0);
 if(d){const sn=["peek","half","full"].includes(d.snap)?d.snap:"peek",p=BY[d.dest];
