@@ -64,6 +64,15 @@ def quartos(info):
     return None
 
 
+def sobram(chave):
+    """Pesquisas grátis que ainda sobram no ciclo (a consulta da conta não gasta nenhuma); None se falhar."""
+    try:
+        with urllib.request.urlopen("https://serpapi.com/account.json?api_key=" + chave, timeout=30) as r:
+            return int(json.load(r).get("plan_searches_left"))
+    except Exception:
+        return None
+
+
 def main():
     chave = os.environ["SERPAPI_KEY"]
     con = abrir()
@@ -71,9 +80,17 @@ def main():
     semana = hoje.isocalendar()[1]
     todos = [d for d in destinos(con) if not SO or d["codigo"] in SO.split(",")]
     lista = [(d, 4, 2) for d in todos[:MAX]]
+    # quota: as casas de 2 quartos primeiro; as de 1 quarto só com o que sobra depois de guardar uma
+    # recolha completa de reserva (o ciclo da SerpApi não coincide com as semanas)
+    left = sobram(chave)
+    k1 = MAX_1Q
+    if left is not None:
+        lista = lista[:max(0, left - 2)]
+        k1 = max(0, min(MAX_1Q, left - 2 - len(lista) - len(todos[:MAX])))
+        print(f"SerpApi: sobram {left}; {len(lista)} pesquisas de 2 quartos e {min(k1, len(todos))} de 1 quarto.")
     # casas de 1 quarto: MAX_1Q cidades por semana, a rodar, para todas passarem a cada ~2 semanas
-    if todos and MAX_1Q > 0:
-        k = min(MAX_1Q, len(todos))
+    if todos and k1 > 0:
+        k = min(k1, len(todos))
         ini = (semana * k) % len(todos)
         lista += [(todos[(ini + j) % len(todos)], 2, 1) for j in range(k)]
     rid = nova_recolha(con, "casas", FONTE)
