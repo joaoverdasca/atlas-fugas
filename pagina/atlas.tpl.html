@@ -286,7 +286,8 @@ button{font:inherit;color:inherit}
 .row:not(.over) .ov{display:none}
 .row.cm .n{width:24px;height:24px;line-height:24px;margin:0 1px;border-radius:50%;background:var(--ink);color:var(--card);font-size:13px;font-weight:600}
 .btn.ic{padding:0}
-.pin.mini{width:26px;height:26px;padding:0;background:none!important;box-shadow:none}
+.pin.mini{width:26px;height:26px;padding:0;background:none!important;box-shadow:none;pointer-events:none;z-index:0}
+.pin:not(.mini){z-index:1}
 .pin.mini>*{display:none}
 .pin.mini::after{content:none}
 
@@ -318,7 +319,8 @@ button{font:inherit;color:inherit}
 .brand{text-shadow:none}
 .sheet{left:0;right:auto;top:0!important;bottom:0;width:var(--sw);border-radius:0;transform:none!important;transition:none;padding-top:var(--hdr,96px);box-shadow:1px 0 0 var(--line),var(--sheet-shadow)}
 .grab{border-radius:0}.handle,#d-more{display:none}
-.sheet[data-snap] .body{visibility:visible;overflow-y:auto;touch-action:pan-y;transition:none}
+.sheet[data-snap] .body{visibility:visible;overflow-y:auto;touch-action:pan-y;transition:none;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.sheet .body::-webkit-scrollbar{width:8px}.sheet .body::-webkit-scrollbar-thumb{background:var(--line);border-radius:4px}.sheet .body::-webkit-scrollbar-track{background:transparent}
 .app[data-snap="full"] .top,.app[data-snap="full"] #pins,.app[data-snap="full"] #ov{visibility:visible}
 .top{z-index:4;padding-left:max(16px,env(safe-area-inset-left,0px))}
 .top::before{display:none}
@@ -405,12 +407,13 @@ button{font:inherit;color:inherit}
 <p class="psum" id="psum"></p>
 <div class="nseg mseg" id="months" role="group" aria-label="Mês da viagem"></div>
 <div class="nseg" id="nights" role="group" aria-label="Número de noites"></div>
+<div class="nseg" id="people" role="group" aria-label="Número de pessoas"></div>
 </div>
 <div id="hd" hidden>
 <div class="dh" id="dh">
 <div class="dtop"><h2 id="d-name" tabindex="-1"></h2><div class="dtools"><button type="button" class="x" id="d-share" aria-label="Partilhar este destino"><span><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M8 7.500 12 3.500l4 4M7 11H5.500A1.500 1.500 0 0 0 4 12.500v6A1.500 1.500 0 0 0 5.500 20h13a1.500 1.500 0 0 0 1.500-1.500v-6a1.500 1.500 0 0 0-1.500-1.500H17"/></svg></span></button><button type="button" class="x" id="d-x" aria-label="Fechar destino"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span></button></div></div>
 <p class="dmeta"><span id="d-eye"></span><span id="d-tags"></span></p>
-<dl class="strip"><div><dt>Habitual por pessoa</dt><dd class="v" id="d-v"></dd></div><div><dt>Para os 4</dt><dd id="d-d1"></dd></div><div><dt>Mês</dt><dd id="d-d2"></dd></div></dl>
+<dl class="strip"><div><dt>Habitual por pessoa</dt><dd class="v" id="d-v"></dd></div><div><dt id="d-g">Para os 4</dt><dd id="d-d1"></dd></div><div><dt>Mês</dt><dd id="d-d2"></dd></div></dl>
 </div>
 <div class="nseg" id="d-nights" role="group" aria-label="Número de noites"></div>
 <div class="acts" id="acts"><a class="btn p" id="d-go" target="_blank" rel="noopener">Ver voos</a><a class="btn" id="d-bk" target="_blank" rel="noopener">Casas no Google</a><button type="button" class="btn" id="d-more">Detalhes</button></div>
@@ -422,7 +425,7 @@ button{font:inherit;color:inherit}
 <h2 class="lcount" id="cnt"></h2>
 <ol class="list" id="list"></ol>
 <h3>Sobre o Atlas</h3>
-<p class="lead">Quanto custa, habitualmente, uma fuga a partir de Lisboa para 4 amigos numa casa com 2 quartos. Cada número é a mediana dos preços vistos nas últimas <span id="jan-sem">8 semanas</span>, não um preço ao vivo. Toca num destino para ver a conta.</p>
+<p class="lead">Quanto custa, habitualmente, uma fuga a partir de Lisboa para um grupo de amigos (4 por defeito, numa casa com 2 quartos; para outro número de pessoas a casa é estimada com um quarto por cada 2). Cada número é a mediana dos preços vistos nas últimas <span id="jan-sem">8 semanas</span>, não um preço ao vivo. Toca num destino para ver a conta.</p>
 <details class="fold"><summary>Como se faz a conta<svg class="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></summary><ul>
 <li id="f-formula"></li>
 <li>Voo de ida e volta para 1 pessoa, mediana dos preços vistos para esse mês e esse número de noites (Travelpayouts). Cada um compra o seu.</li>
@@ -473,7 +476,7 @@ const gf=(code,a,b)=>"https://www.google.com/travel/flights?q="+encodeURICompone
 /* casas: Google Hotéis, separador das casas de férias, com a cidade e as datas (visto a 8/12; abre com 2 viajantes, muda-se lá para 4) */
 const MESG=["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
 const dtxt=d=>{const [y,m,dd]=d.split("-");return `${+dd} ${MESG[+m-1]} ${y}`};
-const bk=(city,a,b)=>`https://www.google.com/travel/search?q=${encodeURIComponent(`alugueres de férias em ${city} ${dtxt(a)} a ${dtxt(b)} para 4 pessoas`)}&hl=pt-PT&gl=pt&curr=EUR`;
+const bk=(city,a,b)=>`https://www.google.com/travel/search?q=${encodeURIComponent(`alugueres de férias em ${city} ${dtxt(a)} a ${dtxt(b)} para ${PP} ${PP===1?"pessoa":"pessoas"}`)}&hl=pt-PT&gl=pt&curr=EUR`;
 /* datas de exemplo para as ligações: a primeira sexta-feira do mês que ainda dá (a partir de daqui a 2 dias) */
 function dates(m,n){const y=+m.slice(0,4),mo=+m.slice(5)-1,min=new Date();min.setHours(12,0,0,0);min.setDate(min.getDate()+2);
 let d=new Date(y,mo,1,12);if(d<min)d=new Date(min);let k=0;while(d.getDay()!==5&&k<7){d.setDate(d.getDate()+1);k++}
@@ -490,9 +493,13 @@ const LAB=[["Portugal",39.9,-8.1,"lc"],["Espanha",40.1,-3.9,"lc"],["França",46.
 const SRCN={voos:"Voos (Travelpayouts)",casas:"Casas (Google Hotels, pela SerpApi)",semente:"Primeira medição, vista à mão"};
 
 /* ---------- dados: o atlas.json embutido; o do site, se for mais recente, substitui-o ---------- */
-let DATA=null,DEST=[],MONTHS=[],RANGE=[0,0],mon="",NB=2,BUD=0;
+let DATA=null,DEST=[],MONTHS=[],RANGE=[0,0],mon="",NB=2,BUD=0,PP=4;
 const BY={},cur={items:[],all:[],miss:[],legend:[]};
-const entry=(p,m,n)=>{const x=p.meses[m]&&p.meses[m][n];return x&&x.total&&x.voo&&x.casa_noite?x:null};
+const entry0=(p,m,n)=>{const x=p.meses[m]&&p.meses[m][n];return x&&x.total&&x.voo&&x.casa_noite?x:null};
+/* a casa dos dados é para 4 com 2 quartos; para outro número de pessoas conta-se um quarto por cada 2 (estimativa) */
+const HF=()=>Math.ceil(PP/2)/2;
+const entry=(p,m,n)=>{const x=entry0(p,m,n);if(!x||PP===4)return x;const f=HF(),t={};
+for(const k of ["med","p25","p75"])t[k]=Math.round(x.voo[k]+x.casa_noite[k]*n*f/PP+x.fixo);return{...x,total:t}};
 function load(d){DATA=d;const cm=thisMonth(),ms=new Set();DEST=[];let lo=1e9,hi=0;
 for(const x of (d&&d.destinos)||[]){if(!x||typeof x.lat!=="number"||typeof x.lon!=="number"||!x.codigo)continue;
 const p=BY[x.codigo]||{key:x.codigo,ox:0,oy:-19,tx:0,ty:-19,fresh:true};
@@ -506,7 +513,7 @@ const nightsOK=n=>DEST.some(p=>entry(p,mon,n));
 function fixPick(){if(!MONTHS.includes(mon))mon=MONTHS[0]||"";if(!mon)return;if(!nightsOK(NB)){const o=[NB,NB+1,NB-1,NB+2,NB-2,NB+3,NB-3,NB+4,NB-4,NB+5,NB-5,NB+6,NB-6,NB+7].filter(n=>n>=1&&n<=14);NB=o.find(nightsOK)||NB}}
 
 /* ---------- a conta de um destino: as partes arredondadas somam o total do atlas.json ---------- */
-function parts(p,e){const n=NB,c=p.cab,X=[["voo",e.voo.med],["casa",e.casa_noite.med*n/4],["transportes",c.transporte||0],["comida",(c.comida_dia||0)*(n+.5)]];if((c.eta||0)>0)X.push(["ETA",c.eta]);
+function parts(p,e){const n=NB,c=p.cab,X=[["voo",e.voo.med],["casa",e.casa_noite.med*n*HF()/PP],["transportes",c.transporte||0],["comida",(c.comida_dia||0)*(n+.5)]];if((c.eta||0)>0)X.push(["ETA",c.eta]);
 /* arredonda cada parte e acerta a diferença para o total pelo maior resto, um euro de cada vez */
 const L=X.map(x=>[x[0],Math.round(x[1]),x[1]]);let d=e.total.med-L.reduce((s,x)=>s+x[1],0);
 for(let k=0;d&&k<4;k++){const r=L.slice().sort((a,b)=>d>0?(b[2]-b[1])-(a[2]-a[1]):(a[2]-a[1])-(b[2]-b[1]))[0];r[1]+=d>0?1:-1;d+=d>0?-1:1}return L}
@@ -533,13 +540,13 @@ const fr=Math.round((e.ryanair||0)*v.n),last=rec.filter(r=>r.tipo==="voos"||r.ti
 const food=(cb.comida_dia||0)*(NB+.5);
 const info=[
 ["Voo",[`${r0(v.med)} ida e volta, mediana de ${v.n} ${v.n===1?"preço visto":"preços vistos"}`,`O mais barato visto foi ${r0(v.min)}`,v.n?(fr?`Ryanair em ${fr} de ${v.n}`:`Nenhum da Ryanair`):""]],
-["Casa",[`${r0(c.med)} por noite para os 4, mediana de ${c.n} ${c.n===1?"casa vista":"casas vistas"}`,c.do_mes?`Casas vistas para ${mName(mon)}`:`Estimativa do destino, com as casas vistas em todos os meses (poucas para ${mName(mon)})`,`A mais barata vista, ${r0(c.min)} por noite`]],
+["Casa",[PP===4?`${r0(c.med)} por noite para os 4, mediana de ${c.n} ${c.n===1?"casa vista":"casas vistas"}`:`${r0(c.med*HF())} por noite para ${PP===1?"1 pessoa":`os ${PP}`}, estimativa com ${Math.ceil(PP/2)} ${PP>2?"quartos":"quarto"} a partir de ${c.n} ${c.n===1?"casa vista":"casas vistas"} de 2 quartos`,c.do_mes?`Casas vistas para ${mName(mon)}`:`Estimativa do destino, com as casas vistas em todos os meses (poucas para ${mName(mon)})`,`A mais barata vista, ${r0(c.min*HF())} por noite`]],
 ["Transportes e comida",[`Transportes ${r0(cb.transporte||0)}, comida ${r0(cb.comida_dia||0)} por dia (${r0(food)} em ${nts(NB)} e meio dia)`,`Estimativa por cidade${cb.fonte||cb.data?` (${[cb.fonte,dmy(cb.data)].filter(Boolean).join(", ")})`:""}`]]]
 .concat(p.pass?[["Documentos",["Passaporte"+(cb.eta>0?" e ETA, já contada":"")],1]]:cb.eta>0?[["Documentos",["ETA, já contada"]]]:[])
 .concat([["Última recolha",[dmy(last)]]]);
 return `<h3>A conta, por pessoa</h3>
 <p class="eq">${L.map(x=>`<span>${esc(x[0])} ${r0(x[1])}</span>`).join(" + ")} <span class="tot">= ${r0(t.med)} por pessoa</span></p>
-<p class="lead">Para os 4, ${r0(t.med*4)}. Valores arredondados ao euro.</p>
+<p class="lead">${PP===1?"Para 1 pessoa":`Para os ${PP}`}, ${r0(t.med*PP)}. Valores arredondados ao euro.</p>
 ${(e.dias||[]).length?`<h3>Dias mais baratos que vimos</h3>
 <ul class="days">${e.dias.map(x=>`<li><a href="${gf(p.id,x.ida,x.volta)}" target="_blank" rel="noopener"><span>${esc(dDay(x.ida))} a ${esc(dDay(x.volta))}</span><b>voo ${r0(x.voo)}</b></a></li>`).join("")}</ul>
 <p class="lead">Só o voo, ida e volta por pessoa. Cada linha abre o Google Voos nessas datas, com o preço de agora.</p>`:""}
@@ -548,7 +555,7 @@ ${rangeHTML(t)}
 <p class="lead">${t.p75<=t.p25?"Ainda só há um preço por parte, por isso não há intervalo.":`Abaixo de ${r0(t.p25)} é barato para este destino, acima de ${r0(t.p75)} é caro. Somam o P25 e o P75 de cada parte.`}</p>
 <ul class="info">${info.map(x=>[x[0],x[1].filter(Boolean),x[2]]).filter(x=>x[1].length).map(x=>`<li${x[2]?' class="warn"':""}><b>${esc(x[0])}</b>${x[1].map(l=>`<span class="il">${esc(l)}</span>`).join("")}</li>`).join("")}</ul>
 <div class="btns"><a class="btn" href="${lk.gf}" target="_blank" rel="noopener">Ver voos</a><a class="btn" href="${lk.bk}" target="_blank" rel="noopener">Casas no Google</a><button type="button" class="btn full" data-share>${IC.sh}Partilhar com o grupo</button></div>
-<p class="src">As ligações abrem com datas de exemplo, ${esc(lk.d[2])} a ${esc(lk.d[3])}. Muda-as lá, e nas casas põe 4 viajantes. Preços vistos nas últimas ${Math.round((DATA.janela_dias||56)/7)} semanas, nada foi reservado.</p>`}
+<p class="src">As ligações abrem com datas de exemplo, ${esc(lk.d[2])} a ${esc(lk.d[3])}. Muda-as lá, e nas casas põe ${PP} ${PP===1?"viajante":"viajantes"}. Preços vistos nas últimas ${Math.round((DATA.janela_dias||56)/7)} semanas, nada foi reservado.</p>`}
 
 /* ---------- estado ---------- */
 document.querySelectorAll(".fold .chev").forEach(s=>s.setAttribute("aria-hidden","true"));
@@ -564,7 +571,7 @@ let W=0,H=0,safeB=0,sheetH=0,peekH=0,curOff=0,topH=96,wide=false;
 let mode="list",sel=null,snap="peek",listSnap="peek",listScroll=0,fromList=false;
 const FRAMED=(()=>{try{return window.self!==window.top}catch(_){return true}})();
 const HTTP=/^https?:$/.test(location.protocol);
-try{const s=JSON.parse(localStorage.getItem("atlas-fugas")||"{}");if(s.b>0)BUD=+s.b||0;if(s.n>=1&&s.n<=14)NB=+s.n}catch(_){}
+try{const s=JSON.parse(localStorage.getItem("atlas-fugas")||"{}");if(s.b>0)BUD=+s.b||0;if(s.n>=1&&s.n<=14)NB=+s.n;if(s.p>=1&&s.p<=8)PP=+s.p}catch(_){}
 if(navigator.standalone||matchMedia("(display-mode:standalone)").matches)document.documentElement.classList.add("standalone");
 
 const view={x:0,y:0,s:1};let minS=.3;const maxS=7;
@@ -614,7 +621,7 @@ const f={s:view.s,cx:view.x+px/view.s,cy:view.y+py/view.s};
 const set=k=>{view.s=f.s*Math.pow(to.s/f.s,k);view.x=f.cx+(to.cx-f.cx)*k-px/view.s;view.y=f.cy+(to.cy-f.cy)*k-py/view.s};
 if(RM.matches||ms<=0){set(1);clampView();render();done&&done();return}
 const t0=performance.now();const step=now=>{const k=Math.min(1,(now-t0)/ms);set(1-Math.pow(1-k,3));if(k===1)clampView();render();if(k<1)raf=requestAnimationFrame(step);else done&&done()};raf=requestAnimationFrame(step)}
-function fitTarget(sn,all){const w=win(sn),ok=cur.items.filter(p=>!over(p)).slice(0,wide?40:12),its=all||!ok.length?cur.all:ok;let x0=LP[0],x1=LP[0],y0=LP[1],y1=LP[1];
+function fitTarget(sn,all){const w=win(sn),ok=cur.items.filter(p=>!over(p)).slice(0,wide?16:12),its=all||!ok.length?cur.all:ok;let x0=LP[0],x1=LP[0],y0=LP[1],y1=LP[1];
 for(const p of its){x0=Math.min(x0,p.x);x1=Math.max(x1,p.x);y0=Math.min(y0,p.y);y1=Math.max(y1,p.y)}
 const pl=x0===LP[0]?72:38,pr=34,pt=34,pb=30,s=Math.min(2.4,(w.r-w.l-pl-pr)/(x1-x0),(w.b-w.t-pt-pb)/(y1-y0)),slack=Math.max(0,(w.b-w.t-pt-pb)-(y1-y0)*s);
 return{s,cx:(x0+x1)/2+((pr-pl)/2)/s,cy:(y0+y1)/2+((pb-pt)/2)/s-slack*.15/s}}
@@ -666,7 +673,8 @@ let win_=null;for(const o of orders){const r=solve(o);if(!win_||r.cost<win_.cost
 its.forEach((p,i)=>{p.tx=win_.pl[i].o[0];p.ty=win_.pl[i].o[1]});
 /* etiqueta que só caberia a tapar outra fica só com o ponto; o escolhido e os mais baratos ficam com a sua */
 const keep=[],drop=new Set(),ordr=its.map((_,i)=>i).sort((a,b)=>(its[b].key===sel)-(its[a].key===sel)||a-b);
-for(const i of ordr){const r=win_.pl[i].r,p=its[i];if(p.key!==sel&&keep.some(q=>hit(r,q))){drop.add(i);p.lab=p.named=false;p.el.classList.add("mini");p.el.classList.remove("nmd");p.ln.style.display="none";p.dot.setAttribute("r","3.4")}else keep.push(r)}
+const far=wide?80:130;
+for(const i of ordr){const r=win_.pl[i].r,p=its[i],o=win_.pl[i].o;if(p.key!==sel&&(keep.some(q=>hit(r,q))||Math.hypot(o[0],o[1])>far)){drop.add(i);p.lab=p.named=false;p.el.classList.add("mini");p.el.classList.remove("nmd");p.ln.style.display="none";p.dot.setAttribute("r","3.4")}else keep.push(r)}
 /* os nomes do mapa cedem o lugar: some o que ficaria por baixo de um preço, de um ponto ou de outro nome */
 const busy=win_.pl.filter((_,i)=>!drop.has(i)).map(q=>q.r).concat(fixed,[[0,0,W,b.t]],posA.map(q=>[q[0]-7,q[1]-7,q[0]+7,q[1]+7])),nl=s>=fitS*1.25;
 for(const L of labs){const cx=(L.x-view.x)*s,cy=(L.y-view.y)*s-L.h*.3,r=[cx-L.w/2,cy-L.h/2,cx+L.w/2,cy+L.h/2],h=(L.l2&&!nl)||r[0]<3||r[2]>W-3||busy.some(q=>hit(r,q));L.el.classList.toggle("hid",h);if(!h)busy.push(r)}
@@ -746,7 +754,7 @@ if(mode==="list"){listSnap=snap;listScroll=body.scrollTop;fromList=!!fl;opener=d
 mode="dest";fillDest(p);showHead();body.scrollTop=0;setSel(key);metrics();setSnap(sn);if(sn!=="full")centre(key);else render();hpush(noPush);foc($("d-name"))}
 function destTags(p){$("d-tags").innerHTML=(over(p)?'<span class="badge lim">Acima do limite</span>':"")+(p.pass?'<span class="badge pp">Passaporte</span>':"")}
 function fillDest(p){$("d-eye").textContent=p.n===1?`O mais barato de ${cur.items.length}`:`${p.n}.º mais barato de ${cur.items.length}`;
-$("d-name").textContent=nm(p);$("d-v").textContent=r0(p.total);$("d-d1").textContent=r0(p.total*4);$("d-d2").textContent=MC[+mon.slice(5)-1]+" "+mon.slice(0,4);$("dh").className="dh "+p.cls;destTags(p);
+$("d-name").textContent=nm(p);$("d-v").textContent=r0(p.total);$("d-d1").textContent=r0(p.total*PP);$("d-g").textContent=PP===1?"Para 1 pessoa":`Para os ${PP}`;$("d-d2").textContent=MC[+mon.slice(5)-1]+" "+mon.slice(0,4);$("dh").className="dh "+p.cls;destTags(p);
 const lk=links(p);$("d-go").href=lk.gf;$("d-bk").href=lk.bk;$("dv").innerHTML=detailHTML(p);paintPick()}
 function head(){$("legend").innerHTML=`<span class="lp"></span><span class="lk">${cur.legend.map((t,i)=>`<span><i class="d${i+1}"></i>${esc(t)}</span>`).join("")}</span>`;paintPick()}
 /* seletores de mês e de noites; desligam o que não tem preço */
@@ -756,7 +764,9 @@ $("months").hidden=!MONTHS.length;$("nights").hidden=!MONTHS.length;
 /* noites de 1 a 14: − e + saltam para o número de noites seguinte que tem preços */
 const step=(id,ok)=>{const nx=d=>{for(let n=NB+d;n>=1&&n<=14;n+=d)if(ok(n))return n;return 0},a=nx(-1),b=nx(1);
 $(id).innerHTML=`<span class="nl" aria-hidden="true">Noites</span><div class="nb step"><button type="button" ${a?`data-n="${a}" aria-label="Menos noites, ${nts(a)}"`:'disabled aria-label="Menos noites"'}>−</button><output aria-live="polite">${nts(NB)}</output><button type="button" ${b?`data-n="${b}" aria-label="Mais noites, ${nts(b)}"`:'disabled aria-label="Mais noites"'}>+</button></div>`};
-if(MONTHS.length){one("months",MONTHS,mon,m=>DEST.some(p=>NOITES.some(n=>entry(p,m,n))),"Mês",mFull,"data-m");step("nights",nightsOK)}
+if(MONTHS.length){one("months",MONTHS,mon,m=>DEST.some(p=>NOITES.some(n=>entry(p,m,n))),"Mês",mFull,"data-m");step("nights",nightsOK);
+const pl=n=>n+(n===1?" pessoa":" pessoas");$("people").innerHTML=`<span class="nl" aria-hidden="true">Pessoas</span><div class="nb step"><button type="button" ${PP>1?`data-p="${PP-1}"`:"disabled"} aria-label="Menos pessoas">−</button><output aria-live="polite">${pl(PP)}</output><button type="button" ${PP<8?`data-p="${PP+1}"`:"disabled"} aria-label="Mais pessoas">+</button></div>`}
+$("people").hidden=true;PP=4;
 step("d-nights",okD);
 const mb=$("months").querySelector("[aria-pressed=true]");if(mb&&mb.scrollIntoView){const nb=mb.parentNode;nb.scrollLeft=Math.max(0,mb.offsetLeft-nb.clientWidth/2+mb.offsetWidth/2)}}
 /* muda o mês ou as noites (ou chegam dados novos): refaz a lista e o mapa, e mantém o destino aberto se ainda tiver preço */
@@ -765,6 +775,7 @@ if(mode==="dest"){if(keep)fillDest(BY[keep]);else{mode="list";showHead()}}
 sel=null;decorate();setSel(keep);paintPick();if(mode==="list")body.scrollTop=0;metrics();setSnap(snap,true);if(!keep&&!touched)fit(0);else layout(true);setHash();
 if(msg)say(`${mFull(mon)}, ${nts(NB)}, ${cur.items.length} destinos`)}
 function setNights(n){if(n===NB)return;NB=n;save();refresh(true)}
+function setPeople(n){if(n===PP||n<1||n>8)return;PP=n;save();load(DATA);refresh(true)}
 function setMonth(m){if(m===mon)return;mon=m;refresh(true)}
 function closeDest(fromPop){if(mode!=="dest")return;
 mode="list";showHead();if(!fromList)setSel(null);metrics();setSnap(listSnap);body.scrollTop=listScroll;if(sel)centre(sel);
@@ -774,7 +785,7 @@ function pickRow(key){if(sel===key){setSel(null);return}setSel(key);if(snap!=="h
 
 /* ---------- orçamento: esbate o que passa do limite; nunca deixa zero destinos ---------- */
 const over=p=>BUD>0&&Math.round(p.total)>BUD;
-const save=()=>{try{localStorage.setItem("atlas-fugas",JSON.stringify({b:BUD,n:NB}))}catch(_){}};
+const save=()=>{try{localStorage.setItem("atlas-fugas",JSON.stringify({b:BUD,n:NB,p:PP}))}catch(_){}};
 const curMin=()=>Math.ceil(Math.round(cur.items[0].total)/10)*10;
 function budPop(open){const was=!$("b-pop").hidden;$("b-pop").hidden=!open;app.classList.toggle("bud",!!open);$("b-chip").setAttribute("aria-expanded",String(open));if(was!==!!open&&started){metrics();layout(true)}}
 function fixBud(){if(!BUD||!cur.items.length||BUD>=Math.round(cur.items[0].total))return;
@@ -882,7 +893,7 @@ pinsEl.addEventListener("click",e=>{if(e.detail!==0)return;const b=e.target.clos
 $("z-in").addEventListener("click",()=>{touched=true;zoomBy(1.7)});
 $("z-out").addEventListener("click",()=>{touched=true;zoomBy(1/1.7)});
 $("z-fit").addEventListener("click",()=>{touched=true;fit(380,true)});
-grab.addEventListener("click",e=>{const b=e.target.closest(".nseg button");if(!b||b.disabled)return;if(b.dataset.n)setNights(+b.dataset.n);else if(b.dataset.m)setMonth(b.dataset.m)});
+grab.addEventListener("click",e=>{const b=e.target.closest(".nseg button");if(!b||b.disabled)return;if(b.dataset.n)setNights(+b.dataset.n);else if(b.dataset.p)setPeople(+b.dataset.p);else if(b.dataset.m)setMonth(b.dataset.m)});
 body.addEventListener("scroll",()=>grab.classList.toggle("sc",body.scrollTop>2),{passive:true});
 app.addEventListener("selectstart",e=>{if($("shr").contains(e.target))return;if(drag||snap!=="full"||!body.contains(e.target))e.preventDefault()});
 $("d-x").addEventListener("click",()=>closeDest());
