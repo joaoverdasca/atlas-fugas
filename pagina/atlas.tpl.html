@@ -68,6 +68,7 @@ button{font:inherit;color:inherit}
 .map{position:absolute;inset:0;z-index:0;isolation:isolate;contain:paint;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;cursor:grab;overflow:hidden;background:var(--sea)}
 .map.pan{cursor:grabbing}
 .map>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+#land{inset:-25%;width:150%;height:150%;transform-origin:16.667% 16.667%;will-change:transform}
 #land path,#land use{fill:none;vector-effect:non-scaling-stroke;stroke-linejoin:round;stroke-linecap:round}
 #land .grat{stroke:var(--grat);stroke-width:1}
 #land .b1{stroke:var(--shal);stroke-width:22;opacity:.45}
@@ -122,7 +123,7 @@ button{font:inherit;color:inherit}
 .legend .lp{display:block}
 .app.bud .legend .lk{visibility:hidden}
 .tools{display:flex;flex-direction:column;align-items:flex-end;gap:8px;flex:none}
-.tchip,.zoom{background:var(--glass);-webkit-backdrop-filter:blur(16px) saturate(1.7);backdrop-filter:blur(16px) saturate(1.7);box-shadow:var(--shadow),inset 0 0 0 .5px var(--line)}
+.tchip,.zoom{background:var(--card);box-shadow:var(--shadow),inset 0 0 0 .5px var(--line)}
 .tchip{pointer-events:auto;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 14px 0 12px;border:0;border-radius:22px;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap;cursor:pointer}
 .tchip .st{width:17px;height:17px}
 .tchip.on{background:var(--ink);color:var(--card)}
@@ -294,6 +295,10 @@ button{font:inherit;color:inherit}
 .btn:active,.tchip:active,.nseg button:not(:disabled):active{scale:.96}
 .x:active span{scale:.88}
 .rb:active{background:var(--soft)}
+.standalone{background:var(--card)}
+/* iPhone, app no ecrã principal: o iOS às vezes dá à página menos altura do que o ecrã (falta a altura da
+   barra de estado, visto no Simulator a 6/12 e no iPhone do João a 8/12); a app passa a ter a altura do ecrã */
+.standalone .app{bottom:auto;height:var(--appH,100%)}
 .standalone .top{padding-top:calc(max(env(safe-area-inset-top,0px),var(--fbT,0px),20px) + 10px)}
 .standalone .sheet{top:calc(max(env(safe-area-inset-top,0px),var(--fbT,0px),20px) + 10px)}
 .standalone .bpop{top:calc(max(env(safe-area-inset-top,0px),var(--fbT,0px),20px) + 62px)}
@@ -399,7 +404,7 @@ button{font:inherit;color:inherit}
 <dl class="strip"><div><dt>Habitual por pessoa</dt><dd class="v" id="d-v"></dd></div><div><dt>Para os 4</dt><dd id="d-d1"></dd></div><div><dt>Mês</dt><dd id="d-d2"></dd></div></dl>
 </div>
 <div class="nseg" id="d-nights" role="group" aria-label="Número de noites"></div>
-<div class="acts" id="acts"><a class="btn p" id="d-go" target="_blank" rel="noopener">Ver voos</a><a class="btn" id="d-bk" target="_blank" rel="noopener">Casas no Booking</a><button type="button" class="btn" id="d-more">Detalhes</button></div>
+<div class="acts" id="acts"><a class="btn p" id="d-go" target="_blank" rel="noopener">Ver voos</a><a class="btn" id="d-bk" target="_blank" rel="noopener">Casas no Google</a><button type="button" class="btn" id="d-more">Detalhes</button></div>
 </div>
 </div>
 
@@ -454,7 +459,10 @@ const dmy=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)/.exec(s||"");return m?`${+m[3]}/${
 const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 const thisMonth=()=>iso(new Date()).slice(0,7);
 const gf=(code,a,b)=>"https://www.google.com/travel/flights?q="+encodeURIComponent(`Flights from LIS to ${code} on ${a} through ${b}`)+"&curr=EUR&hl=pt-PT&gl=PT";
-const bk=(city,a,b)=>`https://www.booking.com/searchresults.pt-pt.html?ss=${encodeURIComponent(city)}&checkin=${a}&checkout=${b}&group_adults=4&no_rooms=2&nflt=review_score%3D80&selected_currency=EUR`;
+/* casas: Google Hotéis, separador das casas de férias, com a cidade e as datas (visto a 8/12; abre com 2 viajantes, muda-se lá para 4) */
+const MESG=["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+const dtxt=d=>{const [y,m,dd]=d.split("-");return `${+dd} ${MESG[+m-1]} ${y}`};
+const bk=(city,a,b)=>`https://www.google.com/travel/search?q=${encodeURIComponent(`alugueres de férias em ${city} ${dtxt(a)} a ${dtxt(b)} para 4 pessoas`)}&hl=pt-PT&gl=pt&curr=EUR`;
 /* datas de exemplo para as ligações: a primeira sexta-feira do mês que ainda dá (a partir de daqui a 2 dias) */
 function dates(m,n){const y=+m.slice(0,4),mo=+m.slice(5)-1,min=new Date();min.setHours(12,0,0,0);min.setDate(min.getDate()+2);
 let d=new Date(y,mo,1,12);if(d<min)d=new Date(min);let k=0;while(d.getDay()!==5&&k<7){d.setDate(d.getDate()+1);k++}
@@ -525,8 +533,8 @@ return `<h3>A conta, por pessoa</h3>
 ${rangeHTML(t)}
 <p class="lead">${t.p75<=t.p25?"Ainda só há um preço por parte, por isso não há intervalo.":`Abaixo de ${r0(t.p25)} é barato para este destino, acima de ${r0(t.p75)} é caro. Somam o P25 e o P75 de cada parte.`}</p>
 <ul class="info">${info.map(x=>[x[0],x[1].filter(Boolean),x[2]]).filter(x=>x[1].length).map(x=>`<li${x[2]?' class="warn"':""}><b>${esc(x[0])}</b>${x[1].map(l=>`<span class="il">${esc(l)}</span>`).join("")}</li>`).join("")}</ul>
-<div class="btns"><a class="btn" href="${lk.gf}" target="_blank" rel="noopener">Ver voos</a><a class="btn" href="${lk.bk}" target="_blank" rel="noopener">Casas no Booking</a><button type="button" class="btn full" data-share>${IC.sh}Partilhar com o grupo</button></div>
-<p class="src">As ligações abrem com datas de exemplo, ${esc(lk.d[2])} a ${esc(lk.d[3])}. Muda-as lá. Preços vistos nas últimas ${Math.round((DATA.janela_dias||56)/7)} semanas, nada foi reservado.</p>`}
+<div class="btns"><a class="btn" href="${lk.gf}" target="_blank" rel="noopener">Ver voos</a><a class="btn" href="${lk.bk}" target="_blank" rel="noopener">Casas no Google</a><button type="button" class="btn full" data-share>${IC.sh}Partilhar com o grupo</button></div>
+<p class="src">As ligações abrem com datas de exemplo, ${esc(lk.d[2])} a ${esc(lk.d[3])}. Muda-as lá, e nas casas põe 4 viajantes. Preços vistos nas últimas ${Math.round((DATA.janela_dias||56)/7)} semanas, nada foi reservado.</p>`}
 
 /* ---------- estado ---------- */
 document.querySelectorAll(".fold .chev").forEach(s=>s.setAttribute("aria-hidden","true"));
@@ -553,7 +561,8 @@ let obst=[],fitS=1;
 const IOS=/iPhone|iPod/.test(navigator.userAgent),APPIOS=IOS&&navigator.standalone===true;let fbB=0;
 function saFix(){const cs=getComputedStyle($("probe")),t=parseFloat(cs.paddingTop)||0,b=parseFloat(cs.paddingBottom)||0,r=document.documentElement.style;
 const alto=innerHeight>=innerWidth,sh=Math.max(screen.width,screen.height);
-if(APPIOS&&alto&&sh>=812&&!t&&!b){r.setProperty("--fbT",(sh>=852?59:47)+"px");fbB=34}else{r.removeProperty("--fbT");fbB=0}return b}
+if(APPIOS&&alto&&sh>=812&&!t&&!b){r.setProperty("--fbT",(sh>=852?59:47)+"px");fbB=34}else{r.removeProperty("--fbT");fbB=0}
+const eh=alto?sh:Math.min(screen.width,screen.height);if(APPIOS&&innerHeight<eh-1)r.setProperty("--appH",eh+"px");else r.removeProperty("--appH");return b}
 function metrics(){const envB=saFix();W=app.clientWidth;H=app.clientHeight;safeB=Math.max(envB,fbB);sheetH=sheet.offsetHeight;
 peekH=Math.min(sheetH,grab.offsetHeight+safeB);
 const a=app.getBoundingClientRect();topH=$("lrow").getBoundingClientRect().bottom-a.top+4;wide=W>=760;app.style.setProperty("--hdr",Math.round(topH+14)+"px");
@@ -566,7 +575,7 @@ function win(sn){sn=sn||snap;if(sn==="full")sn="half";if(wide)return{l:sheet.off
 function clampView(){view.s=Math.min(maxS,Math.max(minS,view.s));const w=win(),s=view.s,B=G.box,cl=(v,lo,hi)=>lo>hi?(lo+hi)/2:Math.min(hi,Math.max(lo,v));
 view.x=cl(view.x,B[0]-w.l/s,B[2]-w.r/s);view.y=cl(view.y,B[1],B[3]-w.b/s)}
 function render(){const s=view.s;renderMiss();
-land.setAttribute("viewBox",`${view.x.toFixed(2)} ${view.y.toFixed(2)} ${(W/s).toFixed(2)} ${(H/s).toFixed(2)}`);mlab.style.setProperty("--is",(1/s).toFixed(4));
+landMove();
 const lx=(LP[0]-view.x)*s,ly=(LP[1]-view.y)*s;lisG.setAttribute("transform",`translate(${lx.toFixed(1)},${ly.toFixed(1)})`);
 for(const p of cur.items){const x=(p.x-view.x)*s,y=(p.y-view.y)*s;p.sx=x;p.sy=y;
 p.dot.setAttribute("cx",x.toFixed(1));p.dot.setAttribute("cy",y.toFixed(1));
@@ -575,6 +584,16 @@ p.ln.setAttribute("x1",x.toFixed(1));p.ln.setAttribute("y1",y.toFixed(1));p.ln.s
 p.el.style.transform=`translate(${(x+p.rx).toFixed(1)}px,${(y+p.ry).toFixed(1)}px) translate(-50%,-50%)`}
 const p=sel&&BY[sel];
 if(p&&p.avail){const mx=(lx+p.sx)/2,my=Math.min(ly,p.sy)-Math.abs(p.sx-lx)*.2-10*Math.min(1,Math.abs(p.sy-ly)/40+.4);arc.setAttribute("d",`M${lx.toFixed(1)},${ly.toFixed(1)}Q${mx.toFixed(1)},${my.toFixed(1)} ${p.sx.toFixed(1)},${p.sy.toFixed(1)}`)}else arc.removeAttribute("d")}
+/* o fundo do mapa (costas, terra, fronteiras) só se redesenha quando o gesto para: durante o gesto
+   desliza e aumenta como uma camada já pintada, que é o que custa pouco num telemóvel */
+let LB=null,lT=0;
+function landCommit(){clearTimeout(lT);const s=view.s,ox=W*.25/s,oy=H*.25/s;
+land.setAttribute("viewBox",`${(view.x-ox).toFixed(2)} ${(view.y-oy).toFixed(2)} ${(W*1.5/s).toFixed(2)} ${(H*1.5/s).toFixed(2)}`);
+mlab.style.setProperty("--is",(1/s).toFixed(4));land.style.transform="";LB={x:view.x,y:view.y,s,W,H}}
+function landMove(){if(!LB||LB.W!==W||LB.H!==H){landCommit();return}const s=view.s,k=s/LB.s;
+if(k>2.5||k<.4){landCommit();return}
+land.style.transform=`translate3d(${((LB.x-view.x)*s).toFixed(1)}px,${((LB.y-view.y)*s).toFixed(1)}px,0) scale(${k.toFixed(4)})`;
+clearTimeout(lT);lT=setTimeout(landCommit,160)}
 let raf=0;
 function tween(to,ms,done){cancelAnimationFrame(raf);const w=win(),px=(w.l+w.r)/2,py=(w.t+w.b)/2;
 const f={s:view.s,cx:view.x+px/view.s,cy:view.y+py/view.s};
