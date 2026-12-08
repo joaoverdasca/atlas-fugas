@@ -167,6 +167,7 @@ button{font:inherit;color:inherit}
 .mseg button small{display:block;margin-top:3px;font:500 10.5px/1 var(--body);letter-spacing:.02em;opacity:.75}
 .nseg .nb.step{grid-auto-flow:row;grid-template-columns:64px minmax(0,1fr) 64px;align-items:center}
 .nb.step button{color:var(--ink);font-size:24px;font-weight:500}
+#people{gap:6px}#people .nb.step{grid-template-columns:34px minmax(0,1fr) 34px;padding:3px 2px}#people .nb.step button{font-size:22px}#people .nb.step output{font-size:15px;white-space:nowrap}
 .nb.step output{text-align:center;font:600 17px/1 var(--body);font-variant-numeric:tabular-nums;color:var(--ink)}
 .days{list-style:none;margin:6px 0 4px;padding:0}
 .days li+li{border-top:1px solid var(--line)}
@@ -425,7 +426,7 @@ button{font:inherit;color:inherit}
 <h2 class="lcount" id="cnt"></h2>
 <ol class="list" id="list"></ol>
 <h3>Sobre o Atlas</h3>
-<p class="lead">Quanto custa, habitualmente, uma fuga a partir de Lisboa para um grupo de amigos (4 por defeito, numa casa com 2 quartos; para outro número de pessoas a casa é estimada com um quarto por cada 2). Cada número é a mediana dos preços vistos nas últimas <span id="jan-sem">8 semanas</span>, não um preço ao vivo. Toca num destino para ver a conta.</p>
+<p class="lead">Quanto custa, habitualmente, uma fuga a partir de Lisboa para um grupo à tua escolha: dizes quantas pessoas são e quantos quartos querem (por defeito 4 pessoas numa casa de 2 quartos). As casas de 1 e de 2 quartos são vistas todas as semanas; as de 3 ou mais aparecem nas pesquisas de 2 quartos, e o que ainda não foi visto aparece marcado como estimativa. Cada número é a mediana dos preços vistos nas últimas <span id="jan-sem">8 semanas</span>, não um preço ao vivo. Toca num destino para ver a conta.</p>
 <details class="fold"><summary>Como se faz a conta<svg class="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></summary><ul>
 <li id="f-formula"></li>
 <li>Voo de ida e volta para 1 pessoa, mediana dos preços vistos para esse mês e esse número de noites (Travelpayouts). Cada um compra o seu.</li>
@@ -476,7 +477,7 @@ const gf=(code,a,b)=>"https://www.google.com/travel/flights?q="+encodeURICompone
 /* casas: Google Hotéis, separador das casas de férias, com a cidade e as datas (visto a 8/12; abre com 2 viajantes, muda-se lá para 4) */
 const MESG=["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
 const dtxt=d=>{const [y,m,dd]=d.split("-");return `${+dd} ${MESG[+m-1]} ${y}`};
-const bk=(city,a,b)=>`https://www.google.com/travel/search?q=${encodeURIComponent(`alugueres de férias em ${city} ${dtxt(a)} a ${dtxt(b)} para ${PP} ${PP===1?"pessoa":"pessoas"}`)}&hl=pt-PT&gl=pt&curr=EUR`;
+const bk=(city,a,b)=>`https://www.google.com/travel/search?q=${encodeURIComponent(`alugueres de férias em ${city} ${dtxt(a)} a ${dtxt(b)} para ${PP} ${PP===1?"pessoa":"pessoas"} com ${QQ} ${QQ===1?"quarto":"quartos"}`)}&hl=pt-PT&gl=pt&curr=EUR`;
 /* datas de exemplo para as ligações: a primeira sexta-feira do mês que ainda dá (a partir de daqui a 2 dias) */
 function dates(m,n){const y=+m.slice(0,4),mo=+m.slice(5)-1,min=new Date();min.setHours(12,0,0,0);min.setDate(min.getDate()+2);
 let d=new Date(y,mo,1,12);if(d<min)d=new Date(min);let k=0;while(d.getDay()!==5&&k<7){d.setDate(d.getDate()+1);k++}
@@ -493,27 +494,30 @@ const LAB=[["Portugal",39.9,-8.1,"lc"],["Espanha",40.1,-3.9,"lc"],["França",46.
 const SRCN={voos:"Voos (Travelpayouts)",casas:"Casas (Google Hotels, pela SerpApi)",semente:"Primeira medição, vista à mão"};
 
 /* ---------- dados: o atlas.json embutido; o do site, se for mais recente, substitui-o ---------- */
-let DATA=null,DEST=[],MONTHS=[],RANGE=[0,0],mon="",NB=2,BUD=0,PP=4;
+let DATA=null,DEST=[],MONTHS=[],RANGE=[0,0],mon="",NB=2,BUD=0,PP=4,QQ=2;
 const BY={},cur={items:[],all:[],miss:[],legend:[]};
 const entry0=(p,m,n)=>{const x=p.meses[m]&&p.meses[m][n];return x&&x.total&&x.voo&&x.casa_noite?x:null};
-/* a casa dos dados é para 4 com 2 quartos; para outro número de pessoas conta-se um quarto por cada 2 (estimativa) */
-const HF=()=>Math.ceil(PP/2)/2;
-const entry=(p,m,n)=>{const x=entry0(p,m,n);if(!x||PP===4)return x;const f=HF(),t={};
-for(const k of ["med","p25","p75"])t[k]=Math.round(x.voo[k]+x.casa_noite[k]*n*f/PP+x.fixo);return{...x,total:t}};
+/* a casa vem do tipo pedido (1, 2 ou 3+ quartos), vista na recolha; 4 quartos estima-se a partir dos 3+
+   com a proporção 3/2 medida nos dados, e um tipo ainda sem casas vistas fica sem preço */
+const QSUG=n=>n<=2?1:n<=4?2:n<=6?3:4;
+function casaDe(p,m){const cs=p.casas&&p.casas[m];if(!cs)return null;let c=cs[QQ>=3?"3":String(QQ)];if(!c)return null;
+if(QQ===4){const r=(DATA.proporcao_quartos||{})["3"];if(!r)return null;c={...c,med:c.med*r,p25:c.p25*r,p75:c.p75*r,min:c.min*r,est:true}}return c}
+const entry=(p,m,n)=>{const x=entry0(p,m,n);if(!x)return null;if(PP===4&&QQ===2)return x;const c=casaDe(p,m);if(!c)return null;const t={};
+for(const k of ["med","p25","p75"])t[k]=Math.round(x.voo[k]+c[k]*n/PP+x.fixo);return{...x,total:t,casa_noite:c}};
 function load(d){DATA=d;const cm=thisMonth(),ms=new Set();DEST=[];let lo=1e9,hi=0;
 for(const x of (d&&d.destinos)||[]){if(!x||typeof x.lat!=="number"||typeof x.lon!=="number"||!x.codigo)continue;
 const p=BY[x.codigo]||{key:x.codigo,ox:0,oy:-19,tx:0,ty:-19,fresh:true};
-Object.assign(p,{id:x.codigo,city:x.cidade||x.codigo,pais:x.pais||"",pass:!!x.passaporte,cab:x.cabaz||{},meses:x.meses||{}});
+Object.assign(p,{id:x.codigo,city:x.cidade||x.codigo,pais:x.pais||"",pass:!!x.passaporte,cab:x.cabaz||{},meses:x.meses||{},casas:x.casas||{}});
 const q=prj(x.lat,x.lon);p.x=q[0];p.y=q[1];BY[p.key]=p;DEST.push(p);
 for(const m in p.meses){if(m<cm)continue;for(const n in p.meses[m]){const e=entry(p,m,n);if(e){ms.add(m);lo=Math.min(lo,e.total.med);hi=Math.max(hi,e.total.med)}}}}
 for(const k in BY)if(!DEST.includes(BY[k]))delete BY[k];
 MONTHS=[...ms].sort();RANGE=hi?[Math.ceil(lo/10)*10,Math.ceil(hi/10)*10]:[0,0];cur.all=DEST}
 load(EMB);
 const nightsOK=n=>DEST.some(p=>entry(p,mon,n));
-function fixPick(){if(!MONTHS.includes(mon))mon=MONTHS[0]||"";if(!mon)return;if(!nightsOK(NB)){const o=[NB,NB+1,NB-1,NB+2,NB-2,NB+3,NB-3,NB+4,NB-4,NB+5,NB-5,NB+6,NB-6,NB+7].filter(n=>n>=1&&n<=14);NB=o.find(nightsOK)||NB}}
+function fixPick(){if(!MONTHS.includes(mon))mon=MONTHS[0]||"";if(!mon)return;if(!nightsOK(NB)){const o=[NB,NB+1,NB-1,NB+2,NB-2,NB+3,NB-3,NB+4,NB-4,NB+5,NB-5,NB+6,NB-6,NB+7].filter(n=>n>=1&&n<=14);NB=o.find(nightsOK)||NB}fixRooms()}
 
 /* ---------- a conta de um destino: as partes arredondadas somam o total do atlas.json ---------- */
-function parts(p,e){const n=NB,c=p.cab,X=[["voo",e.voo.med],["casa",e.casa_noite.med*n*HF()/PP],["transportes",c.transporte||0],["comida",(c.comida_dia||0)*(n+.5)]];if((c.eta||0)>0)X.push(["ETA",c.eta]);
+function parts(p,e){const n=NB,c=p.cab,X=[["voo",e.voo.med],["casa",e.casa_noite.med*n/PP],["transportes",c.transporte||0],["comida",(c.comida_dia||0)*(n+.5)]];if((c.eta||0)>0)X.push(["ETA",c.eta]);
 /* arredonda cada parte e acerta a diferença para o total pelo maior resto, um euro de cada vez */
 const L=X.map(x=>[x[0],Math.round(x[1]),x[1]]);let d=e.total.med-L.reduce((s,x)=>s+x[1],0);
 for(let k=0;d&&k<4;k++){const r=L.slice().sort((a,b)=>d>0?(b[2]-b[1])-(a[2]-a[1]):(a[2]-a[1])-(b[2]-b[1]))[0];r[1]+=d>0?1:-1;d+=d>0?-1:1}return L}
@@ -540,7 +544,7 @@ const fr=Math.round((e.ryanair||0)*v.n),last=rec.filter(r=>r.tipo==="voos"||r.ti
 const food=(cb.comida_dia||0)*(NB+.5);
 const info=[
 ["Voo",[`${r0(v.med)} ida e volta, mediana de ${v.n} ${v.n===1?"preço visto":"preços vistos"}`,`O mais barato visto foi ${r0(v.min)}`,v.n?(fr?`Ryanair em ${fr} de ${v.n}`:`Nenhum da Ryanair`):""]],
-["Casa",[PP===4?`${r0(c.med)} por noite para os 4, mediana de ${c.n} ${c.n===1?"casa vista":"casas vistas"}`:`${r0(c.med*HF())} por noite para ${PP===1?"1 pessoa":`os ${PP}`}, estimativa com ${Math.ceil(PP/2)} ${PP>2?"quartos":"quarto"} a partir de ${c.n} ${c.n===1?"casa vista":"casas vistas"} de 2 quartos`,c.do_mes?`Casas vistas para ${mName(mon)}`:`Estimativa do destino, com as casas vistas em todos os meses (poucas para ${mName(mon)})`,`A mais barata vista, ${r0(c.min*HF())} por noite`]],
+["Casa",[`${r0(c.med)} por noite para ${PP===1?"1 pessoa":`os ${PP}`}, casa com ${QQ>=3?QQ+" quartos"+(QQ===3?" ou mais":""):QQ+(QQ===1?" quarto":" quartos")}, mediana de ${c.n} ${c.n===1?"casa vista":"casas vistas"}`,c.est?`Estimativa: ainda não há casas deste tamanho vistas aqui; conta a partir das de ${QQ===4?"3":"2"} quartos`:c.do_mes?`Casas vistas para ${mName(mon)}`:`Estimativa do destino, com as casas vistas em todos os meses (poucas para ${mName(mon)})`,`A mais barata vista, ${r0(c.min)} por noite`]],
 ["Transportes e comida",[`Transportes ${r0(cb.transporte||0)}, comida ${r0(cb.comida_dia||0)} por dia (${r0(food)} em ${nts(NB)} e meio dia)`,`Estimativa por cidade${cb.fonte||cb.data?` (${[cb.fonte,dmy(cb.data)].filter(Boolean).join(", ")})`:""}`]]]
 .concat(p.pass?[["Documentos",["Passaporte"+(cb.eta>0?" e ETA, já contada":"")],1]]:cb.eta>0?[["Documentos",["ETA, já contada"]]]:[])
 .concat([["Última recolha",[dmy(last)]]]);
@@ -571,7 +575,7 @@ let W=0,H=0,safeB=0,sheetH=0,peekH=0,curOff=0,topH=96,wide=false;
 let mode="list",sel=null,snap="peek",listSnap="peek",listScroll=0,fromList=false;
 const FRAMED=(()=>{try{return window.self!==window.top}catch(_){return true}})();
 const HTTP=/^https?:$/.test(location.protocol);
-try{const s=JSON.parse(localStorage.getItem("atlas-fugas")||"{}");if(s.b>0)BUD=+s.b||0;if(s.n>=1&&s.n<=14)NB=+s.n;if(s.p>=1&&s.p<=8)PP=+s.p}catch(_){}
+try{const s=JSON.parse(localStorage.getItem("atlas-fugas")||"{}");if(s.b>0)BUD=+s.b||0;if(s.n>=1&&s.n<=14)NB=+s.n;if(s.p>=1&&s.p<=8)PP=+s.p;if(s.q>=1&&s.q<=4)QQ=+s.q}catch(_){}
 if(navigator.standalone||matchMedia("(display-mode:standalone)").matches)document.documentElement.classList.add("standalone");
 
 const view={x:0,y:0,s:1};let minS=.3;const maxS=7;
@@ -765,8 +769,10 @@ $("months").hidden=!MONTHS.length;$("nights").hidden=!MONTHS.length;
 const step=(id,ok)=>{const nx=d=>{for(let n=NB+d;n>=1&&n<=14;n+=d)if(ok(n))return n;return 0},a=nx(-1),b=nx(1);
 $(id).innerHTML=`<span class="nl" aria-hidden="true">Noites</span><div class="nb step"><button type="button" ${a?`data-n="${a}" aria-label="Menos noites, ${nts(a)}"`:'disabled aria-label="Menos noites"'}>−</button><output aria-live="polite">${nts(NB)}</output><button type="button" ${b?`data-n="${b}" aria-label="Mais noites, ${nts(b)}"`:'disabled aria-label="Mais noites"'}>+</button></div>`};
 if(MONTHS.length){one("months",MONTHS,mon,m=>DEST.some(p=>NOITES.some(n=>entry(p,m,n))),"Mês",mFull,"data-m");step("nights",nightsOK);
-const pl=n=>n+(n===1?" pessoa":" pessoas");$("people").innerHTML=`<span class="nl" aria-hidden="true">Pessoas</span><div class="nb step"><button type="button" ${PP>1?`data-p="${PP-1}"`:"disabled"} aria-label="Menos pessoas">−</button><output aria-live="polite">${pl(PP)}</output><button type="button" ${PP<8?`data-p="${PP+1}"`:"disabled"} aria-label="Mais pessoas">+</button></div>`}
-$("people").hidden=true;PP=4;
+const pl=n=>n+(n===1?" pessoa":" pessoas"),ql=n=>n+(n===1?" quarto":" quartos"),okQ=q=>{const o=QQ;QQ=q;const r=DEST.some(p=>NOITES.some(n=>entry(p,mon,n)));QQ=o;return r};
+const qd=d=>{for(let q=QQ+d;q>=1&&q<=Math.min(4,PP);q+=d)if(okQ(q))return q;return 0},qa=qd(-1),qb=qd(1);
+$("people").innerHTML=`<span class="nl" aria-hidden="true">Grupo</span><div class="nb step"><button type="button" ${PP>1?`data-p="${PP-1}"`:"disabled"} aria-label="Menos pessoas">−</button><output aria-live="polite">${pl(PP)}</output><button type="button" ${PP<8?`data-p="${PP+1}"`:"disabled"} aria-label="Mais pessoas">+</button></div><div class="nb step"><button type="button" ${qa?`data-q="${qa}"`:"disabled"} aria-label="Menos quartos">−</button><output aria-live="polite">${ql(QQ)}</output><button type="button" ${qb?`data-q="${qb}"`:"disabled"} aria-label="Mais quartos">+</button></div>`}
+$("people").hidden=!MONTHS.length;
 step("d-nights",okD);
 const mb=$("months").querySelector("[aria-pressed=true]");if(mb&&mb.scrollIntoView){const nb=mb.parentNode;nb.scrollLeft=Math.max(0,mb.offsetLeft-nb.clientWidth/2+mb.offsetWidth/2)}}
 /* muda o mês ou as noites (ou chegam dados novos): refaz a lista e o mapa, e mantém o destino aberto se ainda tiver preço */
@@ -775,7 +781,11 @@ if(mode==="dest"){if(keep)fillDest(BY[keep]);else{mode="list";showHead()}}
 sel=null;decorate();setSel(keep);paintPick();if(mode==="list")body.scrollTop=0;metrics();setSnap(snap,true);if(!keep&&!touched)fit(0);else layout(true);setHash();
 if(msg)say(`${mFull(mon)}, ${nts(NB)}, ${cur.items.length} destinos`)}
 function setNights(n){if(n===NB)return;NB=n;save();refresh(true)}
-function setPeople(n){if(n===PP||n<1||n>8)return;PP=n;save();load(DATA);refresh(true)}
+/* ao mudar as pessoas, os quartos passam ao sugerido (1 por cada 2 pessoas), ou ao mais perto que tenha preços */
+function fixRooms(){const ok=q=>{const o=QQ;QQ=q;const r=DEST.some(p=>NOITES.some(n=>entry(p,mon,n)));QQ=o;return r};if(QQ>PP)QQ=Math.min(4,PP);if(ok(QQ))return;
+for(const q of [QQ+1,QQ-1,QQ+2,QQ-2,QQ+3])if(q>=1&&q<=Math.min(4,PP)&&ok(q)){QQ=q;return}}
+function setPeople(n){if(n===PP||n<1||n>8)return;PP=n;QQ=Math.min(QSUG(n),4);fixRooms();save();load(DATA);refresh(true)}
+function setRooms(q){if(q===QQ||q<1||q>4)return;QQ=q;save();load(DATA);refresh(true)}
 function setMonth(m){if(m===mon)return;mon=m;refresh(true)}
 function closeDest(fromPop){if(mode!=="dest")return;
 mode="list";showHead();if(!fromList)setSel(null);metrics();setSnap(listSnap);body.scrollTop=listScroll;if(sel)centre(sel);
@@ -785,7 +795,7 @@ function pickRow(key){if(sel===key){setSel(null);return}setSel(key);if(snap!=="h
 
 /* ---------- orçamento: esbate o que passa do limite; nunca deixa zero destinos ---------- */
 const over=p=>BUD>0&&Math.round(p.total)>BUD;
-const save=()=>{try{localStorage.setItem("atlas-fugas",JSON.stringify({b:BUD,n:NB,p:PP}))}catch(_){}};
+const save=()=>{try{localStorage.setItem("atlas-fugas",JSON.stringify({b:BUD,n:NB,p:PP,q:QQ}))}catch(_){}};
 const curMin=()=>Math.ceil(Math.round(cur.items[0].total)/10)*10;
 function budPop(open){const was=!$("b-pop").hidden;$("b-pop").hidden=!open;app.classList.toggle("bud",!!open);$("b-chip").setAttribute("aria-expanded",String(open));if(was!==!!open&&started){metrics();layout(true)}}
 function fixBud(){if(!BUD||!cur.items.length||BUD>=Math.round(cur.items[0].total))return;
@@ -893,7 +903,7 @@ pinsEl.addEventListener("click",e=>{if(e.detail!==0)return;const b=e.target.clos
 $("z-in").addEventListener("click",()=>{touched=true;zoomBy(1.7)});
 $("z-out").addEventListener("click",()=>{touched=true;zoomBy(1/1.7)});
 $("z-fit").addEventListener("click",()=>{touched=true;fit(380,true)});
-grab.addEventListener("click",e=>{const b=e.target.closest(".nseg button");if(!b||b.disabled)return;if(b.dataset.n)setNights(+b.dataset.n);else if(b.dataset.p)setPeople(+b.dataset.p);else if(b.dataset.m)setMonth(b.dataset.m)});
+grab.addEventListener("click",e=>{const b=e.target.closest(".nseg button");if(!b||b.disabled)return;if(b.dataset.n)setNights(+b.dataset.n);else if(b.dataset.p)setPeople(+b.dataset.p);else if(b.dataset.q)setRooms(+b.dataset.q);else if(b.dataset.m)setMonth(b.dataset.m)});
 body.addEventListener("scroll",()=>grab.classList.toggle("sc",body.scrollTop>2),{passive:true});
 app.addEventListener("selectstart",e=>{if($("shr").contains(e.target))return;if(drag||snap!=="full"||!body.contains(e.target))e.preventDefault()});
 $("d-x").addEventListener("click",()=>closeDest());

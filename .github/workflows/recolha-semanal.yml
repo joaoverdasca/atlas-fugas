@@ -34,6 +34,7 @@ jobs:
         env:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           MAX_CASAS: ${{ inputs.max_casas || '40' }}
+          MAX_1Q: "20"
           SO_DESTINOS: ${{ inputs.so_destinos || '' }}
       - name: Gerar atlas.json
         if: ${{ !cancelled() }}

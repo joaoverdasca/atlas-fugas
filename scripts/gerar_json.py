@@ -28,6 +28,13 @@ def quantis(v):
     return {"med": round(q[1], 2), "p25": round(q[0], 2), "p75": round(q[2], 2), "min": v[0], "n": len(v)}
 
 
+def tipo(q):
+    """Casa de 1 quarto (ou estúdio), 2 quartos, ou 3 e mais."""
+    if q is None:
+        return None
+    return "1" if q <= 1 else "2" if q == 2 else "3"
+
+
 def dias_baratos(vs, k=3):
     melhor = {}
     for v in vs:
@@ -45,15 +52,19 @@ def main():
            "janela_dias": JANELA_DIAS, "formula": "voo + casa ÷ 4 + transportes + comida × (noites + 0,5) + ETA",
            "recolhas": [dict(r) for r in con.execute(
                "SELECT tipo, MAX(quando) AS ultima, SUM(registos) AS registos FROM recolhas GROUP BY tipo")],
-           "destinos": []}
+           "destinos": [], "proporcao_quartos": {}}
+    pendentes = []
     for d in con.execute("SELECT * FROM destinos ORDER BY cidade"):
         voos = con.execute("""SELECT mes, noites, ida, volta, preco_eur, companhia, semana FROM voos_mes
                               WHERE destino=? AND semana>=strftime('%Y-%W', ?) AND mes>=?""", (d["codigo"], desde, hoje_mes)).fetchall()
-        casas = con.execute("""SELECT mes, noite_eur FROM casas_noite WHERE destino=? AND visto_em>=?
+        casas = con.execute("""SELECT mes, noite_eur, quartos FROM casas_noite WHERE destino=? AND visto_em>=?
                                AND ((nota_escala=5 AND nota>=4.3) OR (nota_escala=10 AND nota>=8.0) OR nota IS NULL)""",
                             (d["codigo"], desde)).fetchall()
         # casa: mediana por noite das 5 mais baratas de cada pesquisa seria o ideal; por agora, P25 de todas
-        casa_todas = sorted(c["noite_eur"] for c in casas)
+        # o total habitual (4 pessoas) usa as casas de 2 quartos; as de quartos desconhecidos também
+        # (vinham das pesquisas de "2 quartos ou mais"), as de 1 e de 3+ quartos não
+        casas4 = [c for c in casas if tipo(c["quartos"]) in ("2", None)]
+        casa_todas = sorted(c["noite_eur"] for c in casas4)
         meses = {}
         for mes in sorted({v["mes"] for v in voos}):
             por_n = {}
@@ -62,7 +73,7 @@ def main():
                 if not pv:
                     continue
                 qv = quantis(pv)
-                cm = sorted(c["noite_eur"] for c in casas if c["mes"] == mes)
+                cm = sorted(c["noite_eur"] for c in casas4 if c["mes"] == mes)
                 proprio = len(cm) >= 3
                 qc = quantis(cm if proprio else casa_todas)
                 fixo = (d["transporte_eur"] or 0) + (d["comida_dia_eur"] or 0) * (n + 0.5) + (d["eta_eur"] or 0)
@@ -79,13 +90,41 @@ def main():
                 }
             if por_n:
                 meses[mes] = por_n
+        # casas por tipo (1, 2 e 3+ quartos) e por mês; o mês usa as suas casas se tiver 3 ou mais
+        casas_mes = {}
+        for mes in meses:
+            por_tipo = {}
+            for t in ("1", "2", "3"):
+                tc = [c for c in casas if tipo(c["quartos"]) == t]
+                cm = [c["noite_eur"] for c in tc if c["mes"] == mes]
+                proprio = len(cm) >= 3
+                q = quantis(cm if proprio else [c["noite_eur"] for c in tc])
+                por_tipo[t] = {**q, "do_mes": proprio, "est": False} if q else None
+            casas_mes[mes] = por_tipo
+        pendentes.append(casas_mes)
         out["destinos"].append({
             "codigo": d["codigo"], "cidade": d["cidade"], "pais": d["pais"], "lat": d["lat"], "lon": d["lon"],
             "passaporte": bool(d["passaporte"]),
             "cabaz": {"transporte": d["transporte_eur"], "comida_dia": d["comida_dia_eur"], "eta": d["eta_eur"],
                       "fonte": d["fonte_cabaz"], "data": d["data_cabaz"]},
             "meses": meses,
+            "casas": casas_mes,
         })
+    # tipos sem casas vistas num destino: estimativa a partir dos 2 quartos, com a proporção medida nas
+    # cidades que têm os dois tipos (mediana das proporções); sem proporção medida fica sem preço
+    for t in ("1", "3"):
+        rs = []
+        for cm in pendentes:
+            for x in cm.values():
+                if x.get(t) and x.get("2") and not x[t]["est"]:
+                    rs.append(x[t]["med"] / x["2"]["med"])
+        r = st.median(rs) if len(rs) >= 3 else None
+        out["proporcao_quartos"][t] = round(r, 3) if r else None
+        for cm in pendentes:
+            for x in cm.values():
+                if not x.get(t) and x.get("2") and r:
+                    x[t] = {k: (round(v * r, 2) if k in ("med", "p25", "p75", "min") else v) for k, v in x["2"].items()}
+                    x[t]["est"] = True
     os.makedirs(os.path.join(RAIZ, "docs"), exist_ok=True)
     with open(os.path.join(RAIZ, "docs", "atlas.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))

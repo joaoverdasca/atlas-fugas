@@ -74,8 +74,10 @@ FROM voos
 WHERE volta IS NOT NULL AND noites BETWEEN 1 AND 14;
 
 -- Casa por noite, para os 4.
-CREATE VIEW IF NOT EXISTS casas_noite AS
-SELECT destino, substr(entrada, 1, 7) AS mes, noites, total_eur * 1.0 / noites AS noite_eur,
+-- quartos desde 8/12 (casas de 1, 2 e 3+ quartos)
+DROP VIEW IF EXISTS casas_noite;
+CREATE VIEW casas_noite AS
+SELECT destino, substr(entrada, 1, 7) AS mes, noites, total_eur * 1.0 / noites AS noite_eur, quartos,
        nota, nota_escala, fonte, visto_em
 FROM casas
 WHERE noites > 0;

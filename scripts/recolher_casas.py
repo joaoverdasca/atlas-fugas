@@ -2,7 +2,10 @@
 
 Uma pesquisa por destino e por semana (o plano grátis dá 250 por mês), rodando o mês
 (1 a 6 meses à frente) e o número de noites (1 a 3), sempre a entrar a uma sexta-feira.
-Filtros: 4 adultos, pelo menos 2 quartos, euros. Guarda todos os resultados; a escolha
+Desde 8/12 (decisão do João, dentro da quota grátis): todas as cidades com 4 adultos e pelo menos
+2 quartos, e mais MAX_1Q cidades (em rotação semanal) com 2 adultos e pelo menos 1 quarto, para as
+casas de 1 quarto. ~53 pesquisas por semana, ~230 por mês. O número de quartos de cada casa vem do
+essential_info ("2 quartos"; "Estúdio" conta como 1). Guarda todos os resultados; a escolha
 (casa inteira, nota mínima) faz-se depois em SQL.
 Precisa do segredo SERPAPI_KEY. Nunca imprime a chave.
 """
@@ -20,6 +23,7 @@ from atlas.base import RAIZ, abrir, destinos, fechar_recolha, nova_recolha  # no
 
 FONTE = "Google Hotels pela SerpApi (casas de férias)"
 MAX = int(os.environ.get("MAX_CASAS", "40"))
+MAX_1Q = int(os.environ.get("MAX_1Q", "20"))  # pesquisas de 1 quarto (2 adultos) por semana
 SO = os.environ.get("SO_DESTINOS", "")  # ex.: "MAD,LON" para testar
 
 
@@ -54,6 +58,9 @@ def quartos(info):
         m = re.search(r"(\d+)\s*(bedroom|quarto)", s, re.I)
         if m:
             return int(m.group(1))
+    for s in info or []:
+        if re.search(r"est[úu]dio|studio", s, re.I):
+            return 1
     return None
 
 
@@ -62,16 +69,22 @@ def main():
     con = abrir()
     hoje = dt.date.today()
     semana = hoje.isocalendar()[1]
-    lista = [d for d in destinos(con) if not SO or d["codigo"] in SO.split(",")][:MAX]
+    todos = [d for d in destinos(con) if not SO or d["codigo"] in SO.split(",")]
+    lista = [(d, 4, 2) for d in todos[:MAX]]
+    # casas de 1 quarto: MAX_1Q cidades por semana, a rodar, para todas passarem a cada ~2 semanas
+    if todos and MAX_1Q > 0:
+        k = min(MAX_1Q, len(todos))
+        ini = (semana * k) % len(todos)
+        lista += [(todos[(ini + j) % len(todos)], 2, 1) for j in range(k)]
     rid = nova_recolha(con, "casas", FONTE)
     n = erros = 0
     brutos = os.path.join(RAIZ, "dados", "brutos", "casas")
     os.makedirs(brutos, exist_ok=True)
-    for i, d in enumerate(lista):
+    for i, (d, adultos, min_q) in enumerate(lista):
         entrada, saida, nn = estadia(semana, i)
         r = pedir(chave, q=f"{d['cidade']}, {d['pais']}", check_in_date=entrada.isoformat(),
-                  check_out_date=saida.isoformat(), adults=4, currency="EUR", gl="pt", hl="pt",
-                  vacation_rentals="true", bedrooms=2, sort_by=3)
+                  check_out_date=saida.isoformat(), adults=adultos, currency="EUR", gl="pt", hl="pt",
+                  vacation_rentals="true", bedrooms=min_q, sort_by=3)
         if r.get("error"):
             erros += 1
             print(f"{d['codigo']} {entrada}: {r['error']}")
